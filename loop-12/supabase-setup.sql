@@ -1,4 +1,4 @@
--- Loop 20 shared leaderboard: one table, one top 10 per level.
+-- Loop 12 shared leaderboard: one table, one top 10 per level.
 -- Run this once in Supabase: SQL Editor → New query → paste → Run.
 -- Same project as Cipher 26; that game's "scores" table is not touched.
 

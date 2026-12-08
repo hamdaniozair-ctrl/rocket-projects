@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rocket Projects</title>
-  <meta name="description" content="Small timed puzzle games with shared leaderboards.">
+  <meta name="description" content="Small timed puzzle and strategy games with shared leaderboards.">
   <meta property="og:title" content="Rocket Projects">
-  <meta property="og:description" content="Small timed puzzle games. How fast can you solve them?">
+  <meta property="og:description" content="Small timed puzzle and strategy games. How fast can you win?">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2c5 4 7 10 6 17h-12c-1-7 1-13 6-17z' fill='%23ffd23f'/%3E%3Ccircle cx='16' cy='12' r='3' fill='%230b0d17'/%3E%3Cpath d='M10 15l-5 7h6zM22 15l5 7h-6z' fill='%233ee0cf'/%3E%3Cpath d='M13 21h6l-3 9z' fill='%23ff5d73'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,10 +74,10 @@
 <body>
   <main>
     <h1>ROCKET <em>PROJECTS</em></h1>
-    <p class="tagline">Small puzzle games against the clock. Each one has a shared top 10, so pick your three initials.</p>
+    <p class="tagline">Small puzzle and strategy games against the clock. Each one has a shared top 10, so pick your three initials.</p>
 
     <div class="games">
-      <a class="game" href="cipher-26/">
+      <a class="game" href="cipher-26/" data-game="cipher-26">
         <svg class="art" viewBox="0 0 280 120" aria-hidden="true">
           <g font-family="'Press Start 2P', monospace" font-size="16" text-anchor="middle">
             <rect x="34" y="22" width="44" height="62" rx="6" fill="#ffd23f"/><text x="56" y="61" fill="#1a1a1a">C</text>
@@ -94,7 +94,7 @@
         <span class="play">PLAY ▶</span>
       </a>
 
-      <a class="game" href="loop-20/">
+      <a class="game" href="loop-12/" data-game="loop-12">
         <svg class="art" viewBox="0 0 280 120" aria-hidden="true">
           <g fill="#c7cbe0">
             <circle cx="80" cy="15" r="3"/><circle cx="110" cy="15" r="3"/><circle cx="140" cy="15" r="3"/><circle cx="170" cy="15" r="3"/><circle cx="200" cy="15" r="3"/>
@@ -108,8 +108,27 @@
           </g>
         </svg>
         <div>
-          <p class="name">LOOP<em>20</em></p>
+          <p class="name">LOOP<em>12</em></p>
           <p class="desc">Draw one closed fence loop that fits every number. Three sizes from 5×5 to 12×12, each with its own leaderboard.</p>
+        </div>
+        <span class="play">PLAY ▶</span>
+      </a>
+      <a class="game" href="janggi-5/" data-game="janggi-5">
+        <svg class="art" viewBox="0 0 280 120" aria-hidden="true">
+          <rect x="62" y="8" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="83" y="8" width="19" height="19" rx="3" fill="#232846"/><rect x="104" y="8" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="125" y="8" width="19" height="19" rx="3" fill="#232846"/><rect x="146" y="8" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="62" y="29" width="19" height="19" rx="3" fill="#232846"/><rect x="83" y="29" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="104" y="29" width="19" height="19" rx="3" fill="#232846"/><rect x="125" y="29" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="146" y="29" width="19" height="19" rx="3" fill="#232846"/><rect x="62" y="50" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="83" y="50" width="19" height="19" rx="3" fill="#232846"/><rect x="104" y="50" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="125" y="50" width="19" height="19" rx="3" fill="#232846"/><rect x="146" y="50" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="62" y="71" width="19" height="19" rx="3" fill="#232846"/><rect x="83" y="71" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="104" y="71" width="19" height="19" rx="3" fill="#232846"/><rect x="125" y="71" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="146" y="71" width="19" height="19" rx="3" fill="#232846"/><rect x="62" y="92" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="83" y="92" width="19" height="19" rx="3" fill="#232846"/><rect x="104" y="92" width="19" height="19" rx="3" fill="#1b1f39"/><rect x="125" y="92" width="19" height="19" rx="3" fill="#232846"/><rect x="146" y="92" width="19" height="19" rx="3" fill="#1b1f39"/>
+          <circle cx="92.5" cy="101.5" r="5" fill="#f4f1e6"/><circle cx="134.5" cy="101.5" r="5" fill="#f4f1e6"/><circle cx="113.5" cy="80.5" r="5" fill="#f4f1e6"/><circle cx="113.5" cy="101.5" r="7.5" fill="#f4f1e6"/><circle cx="92.5" cy="17.5" r="5" fill="#2a2f52" stroke="#3ee0cf" stroke-width="1.5"/><circle cx="134.5" cy="17.5" r="5" fill="#2a2f52" stroke="#3ee0cf" stroke-width="1.5"/><circle cx="113.5" cy="38.5" r="5" fill="#2a2f52" stroke="#3ee0cf" stroke-width="1.5"/><circle cx="113.5" cy="17.5" r="7.5" fill="#2a2f52" stroke="#3ee0cf" stroke-width="1.5"/>
+          <text x="118.5" y="13.5" font-size="8" fill="#ffd23f">★</text>
+          <g transform="rotate(8 200 60)">
+            <rect x="176" y="22" width="50" height="72" rx="7" fill="#1d2240" stroke="#ffd23f" stroke-width="2.5"/>
+            <g fill="#2a3050"><rect x="184" y="44" width="6" height="6" rx="1"/><rect x="191" y="44" width="6" height="6" rx="1"/><rect x="198" y="44" width="6" height="6" rx="1"/><rect x="205" y="44" width="6" height="6" rx="1"/><rect x="212" y="44" width="6" height="6" rx="1"/><rect x="184" y="51" width="6" height="6" rx="1"/><rect x="191" y="51" width="6" height="6" rx="1"/><rect x="198" y="51" width="6" height="6" rx="1"/><rect x="205" y="51" width="6" height="6" rx="1"/><rect x="212" y="51" width="6" height="6" rx="1"/><rect x="184" y="58" width="6" height="6" rx="1"/><rect x="191" y="58" width="6" height="6" rx="1"/><rect x="198" y="58" width="6" height="6" rx="1"/><rect x="205" y="58" width="6" height="6" rx="1"/><rect x="212" y="58" width="6" height="6" rx="1"/><rect x="184" y="65" width="6" height="6" rx="1"/><rect x="191" y="65" width="6" height="6" rx="1"/><rect x="198" y="65" width="6" height="6" rx="1"/><rect x="205" y="65" width="6" height="6" rx="1"/><rect x="212" y="65" width="6" height="6" rx="1"/><rect x="184" y="72" width="6" height="6" rx="1"/><rect x="191" y="72" width="6" height="6" rx="1"/><rect x="198" y="72" width="6" height="6" rx="1"/><rect x="205" y="72" width="6" height="6" rx="1"/><rect x="212" y="72" width="6" height="6" rx="1"/></g>
+            <g fill="#ffd23f"><rect x="198" y="51" width="6" height="6" rx="1"/><rect x="191" y="58" width="6" height="6" rx="1"/><rect x="205" y="58" width="6" height="6" rx="1"/><rect x="198" y="65" width="6" height="6" rx="1"/></g>
+            <circle cx="201" cy="61" r="2.4" fill="#3ee0cf"/>
+            <text x="201" y="36" font-family="'Press Start 2P', monospace" font-size="6" fill="#e8eaf6" text-anchor="middle">MOUSE</text>
+          </g>
+        </svg>
+        <div>
+          <p class="name">JANGGI<em>5</em></p>
+          <p class="desc">A 5×5 strategy duel with the computer. Set your five movement cards in a secret order, then outthink it on Medium or Hard.</p>
         </div>
         <span class="play">PLAY ▶</span>
       </a>
@@ -117,5 +136,7 @@
 
     <footer>Made for fun, built with Claude Code.</footer>
   </main>
+  <script src="config.js"></script>
+  <script src="site.js?v=1"></script>
 </body>
 </html>

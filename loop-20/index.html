@@ -2,99 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Loop 20</title>
-  <meta name="description" content="Draw one closed fence loop that fits every number. A timed logic puzzle.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='6' width='20' height='20' rx='2' fill='none' stroke='%23ffd23f' stroke-width='4'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <title>Loop 12</title>
+  <!-- Loop 20 was renamed Loop 12. This page forwards old links (keeping ?seed=… and #…). -->
+  <link rel="canonical" href="../loop-12/">
+  <meta http-equiv="refresh" content="0; url=../loop-12/">
+  <script>location.replace('../loop-12/' + location.search + location.hash);</script>
 </head>
 <body>
-  <header class="topbar">
-    <a class="home-link" href="../">◀ All games</a>
-    <div class="logo">LOOP<em>20</em></div>
-    <div class="hud">
-      <div class="hud-item">
-        <span class="hud-label">Level</span>
-        <span id="level" class="hud-value small">Easy 5×5</span>
-      </div>
-      <div class="hud-item">
-        <span class="hud-label">Time</span>
-        <span id="timer" class="hud-value timer">00:00.0</span>
-      </div>
-    </div>
-  </header>
-
-  <main class="layout">
-    <section class="panel board-panel">
-      <div class="levels" role="group" aria-label="Level">
-        <button type="button" class="level-btn" data-level="easy" aria-pressed="false">Easy<small>5×5</small></button>
-        <button type="button" class="level-btn" data-level="medium" aria-pressed="false">Medium<small>8×8</small></button>
-        <button type="button" class="level-btn" data-level="hard" aria-pressed="false">Hard<small>12×12</small></button>
-      </div>
-      <div class="board-wrap">
-        <svg id="board" class="board" role="img" aria-label="Puzzle grid"></svg>
-        <div id="start-screen" class="start-screen">
-          <button id="start-btn" class="btn primary big">Press start</button>
-        </div>
-      </div>
-      <div class="toolbar">
-        <div class="seg" role="group" aria-label="Tool">
-          <button type="button" class="seg-btn active" data-tool="fence" aria-pressed="true"><span class="tool-fence"></span>Fence</button>
-          <button type="button" class="seg-btn" data-tool="cross" aria-pressed="false"><span class="tool-cross">✕</span>Cross</button>
-        </div>
-        <div class="toolbar-right">
-          <button type="button" id="undo" class="btn ghost" disabled>Undo</button>
-          <button type="button" id="clear" class="btn ghost" disabled>Clear</button>
-        </div>
-      </div>
-      <div id="actions" class="actions" hidden>
-        <button type="button" id="submit" class="btn primary">Submit</button>
-        <p id="msg" class="msg" role="status"></p>
-        <button type="button" id="giveup" class="btn ghost">Give up</button>
-      </div>
-
-      <div id="result" class="result" hidden>
-        <p id="result-title" class="result-title"></p>
-        <p id="result-detail" class="result-detail"></p>
-        <div id="initials-wrap" class="initials-wrap" hidden>
-          <p class="field-label">New high score! Enter your initials</p>
-          <div class="initials">
-            <input class="initial" aria-label="Initial 1" autocapitalize="characters" spellcheck="false">
-            <input class="initial" aria-label="Initial 2" autocapitalize="characters" spellcheck="false">
-            <input class="initial" aria-label="Initial 3" autocapitalize="characters" spellcheck="false">
-          </div>
-          <button type="button" id="save-score" class="btn primary" disabled>Save score</button>
-        </div>
-        <button type="button" id="next-btn" class="btn primary">New puzzle</button>
-      </div>
-      <p class="hint">Tap a line to add or remove a fence, or drag along lines to draw several. Use the Cross tool (or right-click) to mark lines that can't be fences.</p>
-    </section>
-
-    <aside class="side">
-      <section class="panel">
-        <h2>How to play</h2>
-        <ol class="rules">
-          <li><span>Pick a level, then draw <b>one closed loop</b> of fences along the grid lines.</span></li>
-          <li><span>A number shows how many of that square's <b>4 sides</b> are fences.</span></li>
-          <li><span>The loop can't branch or cross itself: every dot has <b>0 or 2</b> fences.</span></li>
-          <li><span>Hit <b>Submit</b> when you're done. A wrong answer adds <b>10 seconds</b>.</span></li>
-        </ol>
-
-      </section>
-
-      <section class="panel">
-        <h2 id="scores-title">High scores · Easy</h2>
-        <ol id="leaderboard" class="leaderboard"></ol>
-      </section>
-    </aside>
-  </main>
-
-  <script src="../config.js"></script>
-  <!-- Bump ?v= when these files change so browsers fetch the new copies. -->
-  <script src="loop.js?v=2"></script>
-  <script src="app.js?v=2"></script>
+  <p>Loop 20 is now <a href="../loop-12/">Loop 12</a>.</p>
 </body>
 </html>

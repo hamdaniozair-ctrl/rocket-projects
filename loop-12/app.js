@@ -1,4 +1,4 @@
-/* Loop 20 — page logic: levels, drawing on the grid, timer, submit and leaderboard. */
+/* Loop 12 — page logic: levels, drawing on the grid, timer, submit and leaderboard. */
 (() => {
   'use strict';
 

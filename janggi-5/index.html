@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Janggi 5</title>
+  <meta name="description" content="A 5×5 strategy game where hidden card orders decide how your pieces move. Play the computer.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='4' width='18' height='24' rx='3' fill='none' stroke='%23ffd23f' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%233ee0cf'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="topbar">
+    <a class="home-link" href="../">◀ All games</a>
+    <div class="logo">JANGGI<em>5</em></div>
+    <div class="hud">
+      <div class="hud-item">
+        <span class="hud-label">Computer</span>
+        <span id="hud-level" class="hud-value small">—</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Moves</span>
+        <span id="hud-moves" class="hud-value small">0 / 20</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Your time</span>
+        <span id="hud-time" class="hud-value timer">00:00.0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel board-panel">
+      <!-- Computer's cards -->
+      <div class="hand-row">
+        <div class="hand-label"><span class="dot black"></span>Computer <small id="ai-hand-note"></small></div>
+        <div id="ai-hand" class="hand"></div>
+      </div>
+
+      <div class="board-wrap">
+        <div id="board" class="board" role="grid" aria-label="Board"></div>
+        <div id="start-screen" class="overlay">
+          <div class="overlay-box">
+            <p class="overlay-title">New game</p>
+            <div class="field">
+              <span class="field-label">Computer level</span>
+              <div class="seg" role="group" aria-label="Computer level">
+                <button type="button" class="seg-btn" data-level="medium" aria-pressed="false">Medium</button>
+                <button type="button" class="seg-btn" data-level="hard" aria-pressed="true">Hard</button>
+              </div>
+            </div>
+            <div class="field">
+              <span class="field-label">First move</span>
+              <div class="seg" role="group" aria-label="First move">
+                <button type="button" class="seg-btn" data-first="coin" aria-pressed="true">Coin toss</button>
+                <button type="button" class="seg-btn" data-first="me" aria-pressed="false">Me</button>
+                <button type="button" class="seg-btn" data-first="ai" aria-pressed="false">Computer</button>
+              </div>
+            </div>
+            <button type="button" id="start-btn" class="btn primary big">Start</button>
+            <button type="button" class="link-btn" data-tutorial>New here? See how it works</button>
+          </div>
+        </div>
+      </div>
+
+      <p id="status" class="status" role="status">Pick a level and press Start.</p>
+      <div class="actions">
+        <button type="button" id="skip-btn" class="btn primary" hidden>No legal move — skip turn</button>
+        <button type="button" id="new-btn" class="btn ghost" hidden>New game</button>
+      </div>
+      <div id="score-entry" class="score-entry" hidden>
+        <p class="field-label">New top 10 time! Enter your initials</p>
+        <div class="initials">
+          <input class="initial" aria-label="Initial 1" maxlength="3" autocapitalize="characters" autocomplete="off" spellcheck="false">
+          <input class="initial" aria-label="Initial 2" maxlength="3" autocapitalize="characters" autocomplete="off" spellcheck="false">
+          <input class="initial" aria-label="Initial 3" maxlength="3" autocapitalize="characters" autocomplete="off" spellcheck="false">
+        </div>
+        <button type="button" id="save-score" class="btn primary" disabled>Save time</button>
+        <p id="score-msg" class="hint" role="status"></p>
+      </div>
+
+      <!-- Your cards -->
+      <div class="hand-row">
+        <div class="hand-label"><span class="dot white"></span>You <small id="my-hand-note"></small></div>
+        <div id="my-hand" class="hand"></div>
+      </div>
+
+      <!-- Arranging your cards -->
+      <div id="arrange" class="arrange" hidden>
+        <p class="arrange-title">Arrange your cards</p>
+        <p id="arrange-help" class="arrange-help"></p>
+        <div class="arrange-slots" id="arrange-slots"></div>
+        <div class="arrange-pool" id="arrange-pool"></div>
+        <div class="arrange-actions">
+          <button type="button" id="arrange-reset" class="btn ghost">Reset</button>
+          <button type="button" id="arrange-random" class="btn ghost">Random</button>
+          <button type="button" id="arrange-ok" class="btn primary" disabled>Lock in order</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="side">
+      <section class="panel">
+        <h2 id="scores-title">Top 10 wins</h2>
+        <div class="seg small" role="group" aria-label="Top 10 level">
+          <button type="button" class="seg-btn" data-board="medium" aria-pressed="false">Medium</button>
+          <button type="button" class="seg-btn" data-board="hard" aria-pressed="true">Hard</button>
+        </div>
+        <ol id="leaderboard" class="leaderboard"></ol>
+        <p class="hint">Ranked by your own thinking time: the clock stops while the computer thinks.</p>
+      </section>
+
+      <section class="panel">
+        <h2>The cards</h2>
+        <div id="card-guide" class="card-guide"></div>
+        <p class="hint">The dot is your piece; yellow squares are where it can land. Any of your pieces can use the card, including your King. You can't land on your own piece; landing on an enemy piece captures it.</p>
+      </section>
+
+      <section class="panel">
+        <h2>How to play <button type="button" class="link-btn small" data-tutorial>Walkthrough</button></h2>
+        <ol class="rules">
+          <li><span>Arrange your 5 cards in secret. You must play them <b>in that order</b>, one per turn.</span></li>
+          <li><span>Each turn, choose <b>which piece</b> moves; the card decides <b>how</b>.</span></li>
+          <li><span>Your <b>next card is face up</b>: the computer can see it, and you can see its next card.</span></li>
+          <li><span>After your last card, arrange all five again. Going second? Your first cycle is only <b>4 cards</b>.</span></li>
+          <li><span><b>Win</b> by capturing the enemy King or moving your King onto <b>its starting square</b> (★).</span></li>
+          <li><span>Draw after <b>20 moves each</b>.</span></li>
+        </ol>
+      </section>
+
+      <section class="panel">
+        <h2>Moves</h2>
+        <ol id="log" class="log"></ol>
+      </section>
+
+      <section id="thinking-panel" class="panel test-only" hidden>
+        <h2>Computer's thinking <span class="tag">test</span></h2>
+        <label class="reveal"><input type="checkbox" id="reveal-thinking"> Show it (spoils the computer's hidden cards)</label>
+        <div id="thinking" class="thinking" hidden><p class="hint">Shown here after the computer decides.</p></div>
+      </section>
+
+      <section id="notes-panel" class="panel test-only" hidden>
+        <h2>Test notes <span class="tag">test</span></h2>
+        <p class="hint">Write what you notice or any bug. Each note saves the current position, both card orders and the move list with it.</p>
+        <textarea id="note-text" class="note-text" rows="4" placeholder="e.g. Move 7: computer left its King open to my Horse — bug?"></textarea>
+        <div class="note-actions">
+          <button type="button" id="note-save" class="btn primary">Save note</button>
+          <button type="button" id="note-download" class="btn ghost">Download all</button>
+        </div>
+        <p id="note-msg" class="hint" role="status"></p>
+        <ol id="note-list" class="note-list"></ol>
+      </section>
+    </aside>
+  </main>
+
+  <!-- First-visit walkthrough (filled in by app.js) -->
+  <dialog id="tutorial" class="tutorial" aria-labelledby="tut-title">
+    <button type="button" id="tut-skip" class="tut-skip">Skip</button>
+    <div id="tut-pic" class="tut-pic" aria-hidden="true"></div>
+    <p id="tut-step" class="tut-step"></p>
+    <h2 id="tut-title" class="tut-title"></h2>
+    <p id="tut-text" class="tut-text"></p>
+    <div id="tut-dots" class="tut-dots" aria-hidden="true"></div>
+    <div class="tut-actions">
+      <button type="button" id="tut-back" class="btn ghost">Back</button>
+      <button type="button" id="tut-next" class="btn primary">Next</button>
+    </div>
+  </dialog>
+
+  <!-- Bump ?v= when these files change so browsers fetch the new copies. -->
+  <script src="../config.js"></script>
+  <script src="../site.js?v=1"></script>
+  <script src="engine.js?v=1"></script>
+  <script src="ai.js?v=1"></script>
+  <script src="opening-book.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>

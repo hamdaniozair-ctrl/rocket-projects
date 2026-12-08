@@ -1,5 +1,5 @@
 /*
- * Loop 20 — puzzle engine (no DOM code in here, so it also runs in a Web Worker).
+ * Loop 12 — puzzle engine (no DOM code in here, so it also runs in a Web Worker).
  *
  * The board is an n×n grid of squares. Fences go on the lines between the
  * dots. A solution is one closed loop of fences: every dot touches 0 or 2
