@@ -381,7 +381,9 @@
       const unplayed = [0, 1, 2, 3, 4].filter((c) => used.indexOf(c) < 0);
       opponent = {
         arranging: false,
-        faceUp: theirs.order[theirs.index],
+        // null once the cycle is used up: only possible when the game ended on its last card
+        // (otherwise the player would be rearranging).
+        faceUp: theirs.index < theirs.length ? theirs.order[theirs.index] : null,
         used: used,
         unplayed: unplayed, // includes the face-up card; in a 4-card cycle one of these is never played
         cycleLength: theirs.length,

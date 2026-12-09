@@ -182,15 +182,16 @@
       els.aiNote.textContent = game.result ? '' : game.hands[COMP].order ? '· order locked in' : '· arranging';
     } else {
       let html = o.used.map((c, i) => cardHtml(c, 'used', String(i + 1))).join('');
-      html += cardHtml(o.faceUp, 'next', String(o.used.length + 1));
-      const backs = o.cardsLeftThisCycle - 1;
+      // faceUp is null when the game ended on the computer's last card of a cycle.
+      if (o.faceUp !== null) html += cardHtml(o.faceUp, 'next', String(o.used.length + 1));
+      const backs = Math.max(0, o.cardsLeftThisCycle - 1);
       for (let i = 0; i < backs; i++) html += '<div class="card back"><span class="pos">' + (o.used.length + 2 + i) + '</span>?</div>';
       if (o.cycleLength === 4) html += '<div class="card back sitout">?</div>';
       els.aiHand.innerHTML = html;
       const rest = o.unplayed.filter((c) => c !== o.faceUp).map((c) => CARD_INFO[c].name);
-      els.aiNote.textContent = rest.length
-        ? '· still to come, order hidden: ' + rest.join(', ') + (o.cycleLength === 4 ? ' (one of these sits out)' : '')
-        : '· last card of this cycle';
+      if (o.faceUp === null) els.aiNote.textContent = '· played every card of this cycle';
+      else if (o.cardsLeftThisCycle === 1) els.aiNote.textContent = '· last card of this cycle';
+      else els.aiNote.textContent = '· still to come, order hidden: ' + rest.join(', ') + (o.cycleLength === 4 ? ' (one of these sits out)' : '');
     }
   }
 
@@ -260,7 +261,7 @@
 
   function initWorker() {
     try {
-      worker = new Worker('ai-worker.js?v=1');
+      worker = new Worker('ai-worker.js?v=2');
       worker.onmessage = ({ data }) => {
         const p = pending.get(data.id);
         if (!p) return;
@@ -363,12 +364,16 @@
       to: move.to < 0 ? null : CJ.squareName(move.to),
       capture: captured ? (Math.abs(captured) === CJ.KING ? 'King' : 'Pawn') : null,
     });
-    addLog(text, player === HUMAN ? '' : 'ai');
+    addLog(text, player === HUMAN ? '' : 'ai', game.ply);
     afterChange();
   }
 
   function afterChange() {
-    render();
+    try {
+      render();
+    } catch (err) {
+      console.error(err); // a drawing problem must never stop the game from finishing or being saved
+    }
     if (!game) return;
     if (game.result) { finish(); return; }
     const need = CJ.needsArrangement(game);
@@ -699,9 +704,10 @@
     els.status.innerHTML = s;
   }
 
-  function addLog(text, cls) {
-    log.push({ text: text, cls: cls || '' });
-    els.log.innerHTML = log.map((l) => '<li class="' + l.cls + '">' + escapeHtml(l.text) + '</li>').join('');
+  // n = move number. Grey info lines have none, so they don't shift the numbering.
+  function addLog(text, cls, n) {
+    log.push({ text: text, cls: cls || '', n: n });
+    els.log.innerHTML = log.map((l) => '<li class="' + l.cls + '"' + (l.n ? ' value="' + l.n + '"' : '') + '>' + escapeHtml(l.text) + '</li>').join('');
     els.log.scrollTop = els.log.scrollHeight;
   }
 
@@ -935,7 +941,18 @@
     document.querySelectorAll('.test-only').forEach((el) => { el.hidden = false; });
     $('reveal-thinking').addEventListener('change', (e) => { els.thinking.hidden = !e.target.checked; });
     // For automated play-testing from the browser console.
-    window.janggi5Test = { get game() { return game; } };
+    window.janggi5Test = {
+      get game() { return game; },
+      // Start a game, then jump to a position built with Janggi5.customGame and play on from it.
+      load(position) {
+        startGame();
+        gameId = 'test-' + Date.now(); // ignore the computer's answer for the replaced start
+        aiBusy = false;
+        game = position;
+        els.arrange.hidden = true;
+        afterChange();
+      },
+    };
     renderNotes();
   }
 

@@ -285,6 +285,31 @@
     eq(CJ.viewFor(g, WHITE).opponent.used, []);
   });
 
+  test('a game that ends on the last card of a cycle shows no face-up card', () => {
+    // From a real game: Black's 5th and last card (Baboon) captures the White King on D3.
+    let g = CJ.customGame({
+      pieces: { C5: 'k', D5: 'p', E4: 'p', D3: 'K', C3: 'P', D1: 'P' },
+      orders: [[GIRAFFE, MOUSE, HORSE, BABOON, ELEPHANT], [MOUSE, GIRAFFE, ELEPHANT, HORSE, BABOON]],
+      index: [0, 4], toMove: BLACK, first: BLACK, moves: [6, 6],
+    });
+    g = CJ.applyMove(g, { from: CJ.sq('E4'), to: CJ.sq('D3') });
+    eq(g.result, { winner: BLACK, reason: 'king-captured' });
+    const o = CJ.viewFor(g, WHITE).opponent;
+    eq(o.faceUp, null, 'no card left to show');
+    eq(o.cardsLeftThisCycle, 0);
+    eq(o.used, [MOUSE, GIRAFFE, ELEPHANT, HORSE, BABOON]);
+
+    // Same in a 4-card first cycle: the sitting-out 5th card must stay hidden.
+    let h = CJ.customGame({
+      pieces: { C5: 'k', E4: 'p', D3: 'K', D1: 'P' },
+      orders: [[GIRAFFE, MOUSE, HORSE, BABOON, ELEPHANT], [MOUSE, GIRAFFE, HORSE, BABOON, ELEPHANT]],
+      index: [0, 3], length: [5, 4], toMove: BLACK, first: WHITE, moves: [4, 3],
+    });
+    h = CJ.applyMove(h, { from: CJ.sq('E4'), to: CJ.sq('D3') });
+    eq(h.result, { winner: BLACK, reason: 'king-captured' });
+    eq(CJ.viewFor(h, WHITE).opponent.faceUp, null, 'the sitting-out Elephant is not revealed');
+  });
+
   test('second player: the 5th card sits out in the first cycle', () => {
     let g = started(); // Black's order ends with Mouse, which must never be played in cycle 1
     const blackCards = [];

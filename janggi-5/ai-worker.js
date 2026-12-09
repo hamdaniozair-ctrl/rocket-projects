@@ -3,7 +3,7 @@
  * while Hard is thinking. Receives { id, kind: 'order' | 'move', view, level }
  * and replies with { id, result } (or { id, error }).
  */
-importScripts('engine.js?v=1', 'ai.js?v=1', 'opening-book.js?v=1');
+importScripts('engine.js?v=2', 'ai.js?v=1', 'opening-book.js?v=1');
 
 self.onmessage = function (e) {
   const { id, kind, view, level } = e.data;

@@ -65,6 +65,8 @@
     .art { display: block; width: 100%; height: auto; border-radius: 10px; background: var(--bg2); }
     .name { font-family: var(--pixel); font-size: 16px; margin: 4px 0 10px; }
     .name em { font-style: normal; color: var(--accent); }
+    /* The pixel font's "1" has blank space on its left, which looks like a gap after LOOP. */
+    .name em.tight { margin-left: -0.25em; }
     .desc { margin: 0; color: #c3c7de; line-height: 1.55; font-size: 15px; }
     .play { font-family: var(--pixel); font-size: 11px; color: var(--accent2); }
     footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
@@ -108,7 +110,7 @@
           </g>
         </svg>
         <div>
-          <p class="name">LOOP<em>12</em></p>
+          <p class="name">LOOP<em class="tight">12</em></p>
           <p class="desc">Draw one closed fence loop that fits every number. Three sizes from 5×5 to 12×12, each with its own leaderboard.</p>
         </div>
         <span class="play">PLAY ▶</span>
