@@ -1,0 +1,1775 @@
+[
+ {
+  "code": "af",
+  "name": "Afghanistan",
+  "file": "flags/af.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "al",
+  "name": "Albania",
+  "file": "flags/al.svg",
+  "width": 700.0,
+  "height": 500.0,
+  "aspect": 1.4,
+  "status": "UN member"
+ },
+ {
+  "code": "dz",
+  "name": "Algeria",
+  "file": "flags/dz.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ad",
+  "name": "Andorra",
+  "file": "flags/ad.svg",
+  "width": 1000.0,
+  "height": 700.0,
+  "aspect": 1.4286,
+  "status": "UN member"
+ },
+ {
+  "code": "ao",
+  "name": "Angola",
+  "file": "flags/ao.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ag",
+  "name": "Antigua and Barbuda",
+  "file": "flags/ag.svg",
+  "width": 138.0,
+  "height": 92.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ar",
+  "name": "Argentina",
+  "file": "flags/ar.svg",
+  "width": 800.0,
+  "height": 500.0,
+  "aspect": 1.6,
+  "status": "UN member"
+ },
+ {
+  "code": "am",
+  "name": "Armenia",
+  "file": "flags/am.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "au",
+  "name": "Australia",
+  "file": "flags/au.svg",
+  "width": 10080.0,
+  "height": 5040.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "at",
+  "name": "Austria",
+  "file": "flags/at.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "az",
+  "name": "Azerbaijan",
+  "file": "flags/az.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "bs",
+  "name": "Bahamas",
+  "file": "flags/bs.svg",
+  "width": 6.0,
+  "height": 3.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "bh",
+  "name": "Bahrain",
+  "file": "flags/bh.svg",
+  "width": 100.0,
+  "height": 60.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "bd",
+  "name": "Bangladesh",
+  "file": "flags/bd.svg",
+  "width": 10.0,
+  "height": 6.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "bb",
+  "name": "Barbados",
+  "file": "flags/bb.svg",
+  "width": 24000.0,
+  "height": 16000.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "by",
+  "name": "Belarus",
+  "file": "flags/by.svg",
+  "width": 378.0,
+  "height": 189.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "be",
+  "name": "Belgium",
+  "file": "flags/be.svg",
+  "width": 900.0,
+  "height": 780.0,
+  "aspect": 1.1538,
+  "status": "UN member"
+ },
+ {
+  "code": "bz",
+  "name": "Belize",
+  "file": "flags/bz.svg",
+  "width": 1000.0,
+  "height": 600.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "bj",
+  "name": "Benin",
+  "file": "flags/bj.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "bt",
+  "name": "Bhutan",
+  "file": "flags/bt.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "bo",
+  "name": "Bolivia",
+  "file": "flags/bo.svg",
+  "width": 291.042,
+  "height": 198.438,
+  "aspect": 1.4667,
+  "status": "UN member"
+ },
+ {
+  "code": "ba",
+  "name": "Bosnia and Herzegovina",
+  "file": "flags/ba.svg",
+  "width": 16.0,
+  "height": 8.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "bw",
+  "name": "Botswana",
+  "file": "flags/bw.svg",
+  "width": 36.0,
+  "height": 24.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "br",
+  "name": "Brazil",
+  "file": "flags/br.svg",
+  "width": 4200.0,
+  "height": 2940.0,
+  "aspect": 1.4286,
+  "status": "UN member"
+ },
+ {
+  "code": "bn",
+  "name": "Brunei",
+  "file": "flags/bn.svg",
+  "width": 1440.0,
+  "height": 720.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "bg",
+  "name": "Bulgaria",
+  "file": "flags/bg.svg",
+  "width": 5.0,
+  "height": 3.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "bf",
+  "name": "Burkina Faso",
+  "file": "flags/bf.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "bi",
+  "name": "Burundi",
+  "file": "flags/bi.svg",
+  "width": 100.0,
+  "height": 60.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "kh",
+  "name": "Cambodia",
+  "file": "flags/kh.svg",
+  "width": 1000.0,
+  "height": 640.0,
+  "aspect": 1.5625,
+  "status": "UN member"
+ },
+ {
+  "code": "cm",
+  "name": "Cameroon",
+  "file": "flags/cm.svg",
+  "width": 9.0,
+  "height": 6.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ca",
+  "name": "Canada",
+  "file": "flags/ca.svg",
+  "width": 9600.0,
+  "height": 4800.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "cv",
+  "name": "Cape Verde",
+  "file": "flags/cv.svg",
+  "width": 1020.0,
+  "height": 600.0,
+  "aspect": 1.7,
+  "status": "UN member"
+ },
+ {
+  "code": "cf",
+  "name": "Central African Republic",
+  "file": "flags/cf.svg",
+  "width": 12.0,
+  "height": 8.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "td",
+  "name": "Chad",
+  "file": "flags/td.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "cl",
+  "name": "Chile",
+  "file": "flags/cl.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "cn",
+  "name": "China",
+  "file": "flags/cn.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "co",
+  "name": "Colombia",
+  "file": "flags/co.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "km",
+  "name": "Comoros",
+  "file": "flags/km.svg",
+  "width": 60.0,
+  "height": 36.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "cr",
+  "name": "Costa Rica",
+  "file": "flags/cr.svg",
+  "width": 1000.0,
+  "height": 600.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "hr",
+  "name": "Croatia",
+  "file": "flags/hr.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "cu",
+  "name": "Cuba",
+  "file": "flags/cu.svg",
+  "width": 30.0,
+  "height": 15.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "cy",
+  "name": "Cyprus",
+  "file": "flags/cy.svg",
+  "width": 1200.0,
+  "height": 800.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "cz",
+  "name": "Czechia",
+  "file": "flags/cz.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ci",
+  "name": "Côte d'Ivoire",
+  "file": "flags/ci.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "cd",
+  "name": "DR Congo",
+  "file": "flags/cd.svg",
+  "width": 800.0,
+  "height": 600.0,
+  "aspect": 1.3333,
+  "status": "UN member"
+ },
+ {
+  "code": "dk",
+  "name": "Denmark",
+  "file": "flags/dk.svg",
+  "width": 37.0,
+  "height": 28.0,
+  "aspect": 1.3214,
+  "status": "UN member"
+ },
+ {
+  "code": "dj",
+  "name": "Djibouti",
+  "file": "flags/dj.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "dm",
+  "name": "Dominica",
+  "file": "flags/dm.svg",
+  "width": 14400.0,
+  "height": 7200.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "do",
+  "name": "Dominican Republic",
+  "file": "flags/do.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ec",
+  "name": "Ecuador",
+  "file": "flags/ec.svg",
+  "width": 1440.0,
+  "height": 960.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "eg",
+  "name": "Egypt",
+  "file": "flags/eg.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "sv",
+  "name": "El Salvador",
+  "file": "flags/sv.svg",
+  "width": 1005.0,
+  "height": 567.0,
+  "aspect": 1.7725,
+  "status": "UN member"
+ },
+ {
+  "code": "gq",
+  "name": "Equatorial Guinea",
+  "file": "flags/gq.svg",
+  "width": 3600.0,
+  "height": 2400.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "er",
+  "name": "Eritrea",
+  "file": "flags/er.svg",
+  "width": 14400.0,
+  "height": 7200.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "ee",
+  "name": "Estonia",
+  "file": "flags/ee.svg",
+  "width": 990.0,
+  "height": 630.0,
+  "aspect": 1.5714,
+  "status": "UN member"
+ },
+ {
+  "code": "sz",
+  "name": "Eswatini",
+  "file": "flags/sz.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "et",
+  "name": "Ethiopia",
+  "file": "flags/et.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "fj",
+  "name": "Fiji",
+  "file": "flags/fj.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "fi",
+  "name": "Finland",
+  "file": "flags/fi.svg",
+  "width": 18.0,
+  "height": 11.0,
+  "aspect": 1.6364,
+  "status": "UN member"
+ },
+ {
+  "code": "fr",
+  "name": "France",
+  "file": "flags/fr.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ga",
+  "name": "Gabon",
+  "file": "flags/ga.svg",
+  "width": 1000.0,
+  "height": 750.0,
+  "aspect": 1.3333,
+  "status": "UN member"
+ },
+ {
+  "code": "gm",
+  "name": "Gambia",
+  "file": "flags/gm.svg",
+  "width": 27.0,
+  "height": 18.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ge",
+  "name": "Georgia",
+  "file": "flags/ge.svg",
+  "width": 30.0,
+  "height": 20.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "de",
+  "name": "Germany",
+  "file": "flags/de.svg",
+  "width": 5.0,
+  "height": 3.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "gh",
+  "name": "Ghana",
+  "file": "flags/gh.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "gr",
+  "name": "Greece",
+  "file": "flags/gr.svg",
+  "width": 27.0,
+  "height": 18.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "gd",
+  "name": "Grenada",
+  "file": "flags/gd.svg",
+  "width": 500.0,
+  "height": 300.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "gt",
+  "name": "Guatemala",
+  "file": "flags/gt.svg",
+  "width": 960.0,
+  "height": 600.0,
+  "aspect": 1.6,
+  "status": "UN member"
+ },
+ {
+  "code": "gn",
+  "name": "Guinea",
+  "file": "flags/gn.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "gw",
+  "name": "Guinea-Bissau",
+  "file": "flags/gw.svg",
+  "width": 12.0,
+  "height": 6.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "gy",
+  "name": "Guyana",
+  "file": "flags/gy.svg",
+  "width": 100.0,
+  "height": 60.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "ht",
+  "name": "Haiti",
+  "file": "flags/ht.svg",
+  "width": 1000.0,
+  "height": 600.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "hn",
+  "name": "Honduras",
+  "file": "flags/hn.svg",
+  "width": 72.0,
+  "height": 36.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "hu",
+  "name": "Hungary",
+  "file": "flags/hu.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "is",
+  "name": "Iceland",
+  "file": "flags/is.svg",
+  "width": 25.0,
+  "height": 18.0,
+  "aspect": 1.3889,
+  "status": "UN member"
+ },
+ {
+  "code": "in",
+  "name": "India",
+  "file": "flags/in.svg",
+  "width": 90.0,
+  "height": 60.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "id",
+  "name": "Indonesia",
+  "file": "flags/id.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ir",
+  "name": "Iran",
+  "file": "flags/ir.svg",
+  "width": 630.0,
+  "height": 360.0,
+  "aspect": 1.75,
+  "status": "UN member"
+ },
+ {
+  "code": "iq",
+  "name": "Iraq",
+  "file": "flags/iq.svg",
+  "width": 11880.0,
+  "height": 7920.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ie",
+  "name": "Ireland",
+  "file": "flags/ie.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "il",
+  "name": "Israel",
+  "file": "flags/il.svg",
+  "width": 1100.0,
+  "height": 800.0,
+  "aspect": 1.375,
+  "status": "UN member"
+ },
+ {
+  "code": "it",
+  "name": "Italy",
+  "file": "flags/it.svg",
+  "width": 3.0,
+  "height": 2.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "jm",
+  "name": "Jamaica",
+  "file": "flags/jm.svg",
+  "width": 12.0,
+  "height": 6.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "jp",
+  "name": "Japan",
+  "file": "flags/jp.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "jo",
+  "name": "Jordan",
+  "file": "flags/jo.svg",
+  "width": 10080.0,
+  "height": 5040.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "kz",
+  "name": "Kazakhstan",
+  "file": "flags/kz.svg",
+  "width": 1000.0,
+  "height": 500.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "ke",
+  "name": "Kenya",
+  "file": "flags/ke.svg",
+  "width": 240.0,
+  "height": 160.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ki",
+  "name": "Kiribati",
+  "file": "flags/ki.svg",
+  "width": 600.0,
+  "height": 300.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "xk",
+  "name": "Kosovo",
+  "file": "flags/xk.svg",
+  "width": 840.0,
+  "height": 600.0,
+  "aspect": 1.4,
+  "status": "partially recognised"
+ },
+ {
+  "code": "kw",
+  "name": "Kuwait",
+  "file": "flags/kw.svg",
+  "width": 12.0,
+  "height": 6.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "kg",
+  "name": "Kyrgyzstan",
+  "file": "flags/kg.svg",
+  "width": 550.469,
+  "height": 330.281,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "la",
+  "name": "Laos",
+  "file": "flags/la.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "lv",
+  "name": "Latvia",
+  "file": "flags/lv.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "lb",
+  "name": "Lebanon",
+  "file": "flags/lb.svg",
+  "width": 2880.0,
+  "height": 1920.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ls",
+  "name": "Lesotho",
+  "file": "flags/ls.svg",
+  "width": 84000.0,
+  "height": 56000.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "lr",
+  "name": "Liberia",
+  "file": "flags/lr.svg",
+  "width": 209.0,
+  "height": 110.0,
+  "aspect": 1.9,
+  "status": "UN member"
+ },
+ {
+  "code": "ly",
+  "name": "Libya",
+  "file": "flags/ly.svg",
+  "width": 960.0,
+  "height": 480.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "li",
+  "name": "Liechtenstein",
+  "file": "flags/li.svg",
+  "width": 1000.0,
+  "height": 600.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "lt",
+  "name": "Lithuania",
+  "file": "flags/lt.svg",
+  "width": 1000.0,
+  "height": 600.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "lu",
+  "name": "Luxembourg",
+  "file": "flags/lu.svg",
+  "width": 1000.0,
+  "height": 600.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "mg",
+  "name": "Madagascar",
+  "file": "flags/mg.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "mw",
+  "name": "Malawi",
+  "file": "flags/mw.svg",
+  "width": 450.0,
+  "height": 300.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "my",
+  "name": "Malaysia",
+  "file": "flags/my.svg",
+  "width": 13440.0,
+  "height": 6720.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "mv",
+  "name": "Maldives",
+  "file": "flags/mv.svg",
+  "width": 720.0,
+  "height": 480.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ml",
+  "name": "Mali",
+  "file": "flags/ml.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "mt",
+  "name": "Malta",
+  "file": "flags/mt.svg",
+  "width": 82944.0,
+  "height": 55296.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "mh",
+  "name": "Marshall Islands",
+  "file": "flags/mh.svg",
+  "width": 475.0,
+  "height": 250.0,
+  "aspect": 1.9,
+  "status": "UN member"
+ },
+ {
+  "code": "mr",
+  "name": "Mauritania",
+  "file": "flags/mr.svg",
+  "width": 3000.0,
+  "height": 2000.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "mu",
+  "name": "Mauritius",
+  "file": "flags/mu.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "mx",
+  "name": "Mexico",
+  "file": "flags/mx.svg",
+  "width": 980.0,
+  "height": 560.0,
+  "aspect": 1.75,
+  "status": "UN member"
+ },
+ {
+  "code": "fm",
+  "name": "Micronesia",
+  "file": "flags/fm.svg",
+  "width": 38.0,
+  "height": 20.0,
+  "aspect": 1.9,
+  "status": "UN member"
+ },
+ {
+  "code": "md",
+  "name": "Moldova",
+  "file": "flags/md.svg",
+  "width": 1800.0,
+  "height": 900.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "mc",
+  "name": "Monaco",
+  "file": "flags/mc.svg",
+  "width": 1000.0,
+  "height": 800.0,
+  "aspect": 1.25,
+  "status": "UN member"
+ },
+ {
+  "code": "mn",
+  "name": "Mongolia",
+  "file": "flags/mn.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "me",
+  "name": "Montenegro",
+  "file": "flags/me.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "ma",
+  "name": "Morocco",
+  "file": "flags/ma.svg",
+  "width": 90000.0,
+  "height": 60000.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "mz",
+  "name": "Mozambique",
+  "file": "flags/mz.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "mm",
+  "name": "Myanmar",
+  "file": "flags/mm.svg",
+  "width": 18.0,
+  "height": 12.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "na",
+  "name": "Namibia",
+  "file": "flags/na.svg",
+  "width": 90.0,
+  "height": 60.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "nr",
+  "name": "Nauru",
+  "file": "flags/nr.svg",
+  "width": 600.0,
+  "height": 300.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "np",
+  "name": "Nepal",
+  "file": "flags/np.svg",
+  "width": 71.571,
+  "height": 87.246,
+  "aspect": 0.8203,
+  "status": "UN member"
+ },
+ {
+  "code": "nl",
+  "name": "Netherlands",
+  "file": "flags/nl.svg",
+  "width": 9.0,
+  "height": 6.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "nz",
+  "name": "New Zealand",
+  "file": "flags/nz.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "ni",
+  "name": "Nicaragua",
+  "file": "flags/ni.svg",
+  "width": 1000.0,
+  "height": 600.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "ne",
+  "name": "Niger",
+  "file": "flags/ne.svg",
+  "width": 700.0,
+  "height": 600.0,
+  "aspect": 1.1667,
+  "status": "UN member"
+ },
+ {
+  "code": "ng",
+  "name": "Nigeria",
+  "file": "flags/ng.svg",
+  "width": 6.0,
+  "height": 3.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "kp",
+  "name": "North Korea",
+  "file": "flags/kp.svg",
+  "width": 72.0,
+  "height": 36.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "mk",
+  "name": "North Macedonia",
+  "file": "flags/mk.svg",
+  "width": 280.0,
+  "height": 140.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "no",
+  "name": "Norway",
+  "file": "flags/no.svg",
+  "width": 22.0,
+  "height": 16.0,
+  "aspect": 1.375,
+  "status": "UN member"
+ },
+ {
+  "code": "om",
+  "name": "Oman",
+  "file": "flags/om.svg",
+  "width": 1050.0,
+  "height": 600.0,
+  "aspect": 1.75,
+  "status": "UN member"
+ },
+ {
+  "code": "pk",
+  "name": "Pakistan",
+  "file": "flags/pk.svg",
+  "width": 120.0,
+  "height": 80.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "pw",
+  "name": "Palau",
+  "file": "flags/pw.svg",
+  "width": 800.0,
+  "height": 500.0,
+  "aspect": 1.6,
+  "status": "UN member"
+ },
+ {
+  "code": "ps",
+  "name": "Palestine",
+  "file": "flags/ps.svg",
+  "width": 6.0,
+  "height": 3.0,
+  "aspect": 2.0,
+  "status": "observer"
+ },
+ {
+  "code": "pa",
+  "name": "Panama",
+  "file": "flags/pa.svg",
+  "width": 12.0,
+  "height": 8.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "pg",
+  "name": "Papua New Guinea",
+  "file": "flags/pg.svg",
+  "width": 768.0,
+  "height": 576.0,
+  "aspect": 1.3333,
+  "status": "UN member"
+ },
+ {
+  "code": "py",
+  "name": "Paraguay",
+  "file": "flags/py.svg",
+  "width": 1200.0,
+  "height": 660.0,
+  "aspect": 1.8182,
+  "status": "UN member"
+ },
+ {
+  "code": "pe",
+  "name": "Peru",
+  "file": "flags/pe.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ph",
+  "name": "Philippines",
+  "file": "flags/ph.svg",
+  "width": 180.0,
+  "height": 90.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "pl",
+  "name": "Poland",
+  "file": "flags/pl.svg",
+  "width": 8.0,
+  "height": 5.0,
+  "aspect": 1.6,
+  "status": "UN member"
+ },
+ {
+  "code": "pt",
+  "name": "Portugal",
+  "file": "flags/pt.svg",
+  "width": 600.0,
+  "height": 400.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "qa",
+  "name": "Qatar",
+  "file": "flags/qa.svg",
+  "width": 75.0,
+  "height": 18.0,
+  "aspect": 4.1667,
+  "status": "UN member"
+ },
+ {
+  "code": "cg",
+  "name": "Republic of the Congo",
+  "file": "flags/cg.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ro",
+  "name": "Romania",
+  "file": "flags/ro.svg",
+  "width": 3.0,
+  "height": 2.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ru",
+  "name": "Russia",
+  "file": "flags/ru.svg",
+  "width": 9.0,
+  "height": 6.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "rw",
+  "name": "Rwanda",
+  "file": "flags/rw.svg",
+  "width": 1560.0,
+  "height": 1040.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "kn",
+  "name": "Saint Kitts and Nevis",
+  "file": "flags/kn.svg",
+  "width": 75.0,
+  "height": 50.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "lc",
+  "name": "Saint Lucia",
+  "file": "flags/lc.svg",
+  "width": 12.0,
+  "height": 6.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "vc",
+  "name": "Saint Vincent and the Grenadines",
+  "file": "flags/vc.svg",
+  "width": 240.0,
+  "height": 160.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ws",
+  "name": "Samoa",
+  "file": "flags/ws.svg",
+  "width": 288.0,
+  "height": 144.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "sm",
+  "name": "San Marino",
+  "file": "flags/sm.svg",
+  "width": 800.0,
+  "height": 600.0,
+  "aspect": 1.3333,
+  "status": "UN member"
+ },
+ {
+  "code": "sa",
+  "name": "Saudi Arabia",
+  "file": "flags/sa.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "sn",
+  "name": "Senegal",
+  "file": "flags/sn.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "rs",
+  "name": "Serbia",
+  "file": "flags/rs.svg",
+  "width": 1350.0,
+  "height": 900.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "sc",
+  "name": "Seychelles",
+  "file": "flags/sc.svg",
+  "width": 6.0,
+  "height": 3.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "sl",
+  "name": "Sierra Leone",
+  "file": "flags/sl.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "sg",
+  "name": "Singapore",
+  "file": "flags/sg.svg",
+  "width": 54.0,
+  "height": 36.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "sk",
+  "name": "Slovakia",
+  "file": "flags/sk.svg",
+  "width": 10800.0,
+  "height": 7200.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "si",
+  "name": "Slovenia",
+  "file": "flags/si.svg",
+  "width": 240.0,
+  "height": 120.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "sb",
+  "name": "Solomon Islands",
+  "file": "flags/sb.svg",
+  "width": 200.0,
+  "height": 100.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "so",
+  "name": "Somalia",
+  "file": "flags/so.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "za",
+  "name": "South Africa",
+  "file": "flags/za.svg",
+  "width": 90.0,
+  "height": 60.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "kr",
+  "name": "South Korea",
+  "file": "flags/kr.svg",
+  "width": 144.0,
+  "height": 96.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ss",
+  "name": "South Sudan",
+  "file": "flags/ss.svg",
+  "width": 1140.0,
+  "height": 570.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "es",
+  "name": "Spain",
+  "file": "flags/es.svg",
+  "width": 750.0,
+  "height": 500.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "lk",
+  "name": "Sri Lanka",
+  "file": "flags/lk.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "sd",
+  "name": "Sudan",
+  "file": "flags/sd.svg",
+  "width": 1200.0,
+  "height": 600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "sr",
+  "name": "Suriname",
+  "file": "flags/sr.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "se",
+  "name": "Sweden",
+  "file": "flags/se.svg",
+  "width": 8.0,
+  "height": 5.0,
+  "aspect": 1.6,
+  "status": "UN member"
+ },
+ {
+  "code": "ch",
+  "name": "Switzerland",
+  "file": "flags/ch.svg",
+  "width": 32.0,
+  "height": 32.0,
+  "aspect": 1.0,
+  "status": "UN member"
+ },
+ {
+  "code": "sy",
+  "name": "Syria",
+  "file": "flags/sy.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "st",
+  "name": "São Tomé and Príncipe",
+  "file": "flags/st.svg",
+  "width": 168.0,
+  "height": 84.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "tw",
+  "name": "Taiwan",
+  "file": "flags/tw.svg",
+  "width": 120.0,
+  "height": 80.0,
+  "aspect": 1.5,
+  "status": "partially recognised"
+ },
+ {
+  "code": "tj",
+  "name": "Tajikistan",
+  "file": "flags/tj.svg",
+  "width": 560.0,
+  "height": 280.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "tz",
+  "name": "Tanzania",
+  "file": "flags/tz.svg",
+  "width": 72.0,
+  "height": 48.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "th",
+  "name": "Thailand",
+  "file": "flags/th.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "tl",
+  "name": "Timor-Leste",
+  "file": "flags/tl.svg",
+  "width": 36.0,
+  "height": 18.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "tg",
+  "name": "Togo",
+  "file": "flags/tg.svg",
+  "width": 809.016,
+  "height": 500.0,
+  "aspect": 1.618,
+  "status": "UN member"
+ },
+ {
+  "code": "to",
+  "name": "Tonga",
+  "file": "flags/to.svg",
+  "width": 96.0,
+  "height": 48.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "tt",
+  "name": "Trinidad and Tobago",
+  "file": "flags/tt.svg",
+  "width": 30.0,
+  "height": 18.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "tn",
+  "name": "Tunisia",
+  "file": "flags/tn.svg",
+  "width": 120.0,
+  "height": 80.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "tr",
+  "name": "Turkey",
+  "file": "flags/tr.svg",
+  "width": 90000.0,
+  "height": 60000.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "tm",
+  "name": "Turkmenistan",
+  "file": "flags/tm.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "tv",
+  "name": "Tuvalu",
+  "file": "flags/tv.svg",
+  "width": 120.0,
+  "height": 60.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "ug",
+  "name": "Uganda",
+  "file": "flags/ug.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ua",
+  "name": "Ukraine",
+  "file": "flags/ua.svg",
+  "width": 1200.0,
+  "height": 800.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ae",
+  "name": "United Arab Emirates",
+  "file": "flags/ae.svg",
+  "width": 12.0,
+  "height": 6.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "gb",
+  "name": "United Kingdom",
+  "file": "flags/gb.svg",
+  "width": 60.0,
+  "height": 30.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "us",
+  "name": "United States",
+  "file": "flags/us.svg",
+  "width": 7410.0,
+  "height": 3900.0,
+  "aspect": 1.9,
+  "status": "UN member"
+ },
+ {
+  "code": "uy",
+  "name": "Uruguay",
+  "file": "flags/uy.svg",
+  "width": 945.0,
+  "height": 630.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "uz",
+  "name": "Uzbekistan",
+  "file": "flags/uz.svg",
+  "width": 1000.0,
+  "height": 500.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ },
+ {
+  "code": "vu",
+  "name": "Vanuatu",
+  "file": "flags/vu.svg",
+  "width": 950.0,
+  "height": 570.0,
+  "aspect": 1.6667,
+  "status": "UN member"
+ },
+ {
+  "code": "va",
+  "name": "Vatican City",
+  "file": "flags/va.svg",
+  "width": 1000.0,
+  "height": 1000.0,
+  "aspect": 1.0,
+  "status": "observer"
+ },
+ {
+  "code": "ve",
+  "name": "Venezuela",
+  "file": "flags/ve.svg",
+  "width": 180.0,
+  "height": 120.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "vn",
+  "name": "Vietnam",
+  "file": "flags/vn.svg",
+  "width": 30.0,
+  "height": 20.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "ye",
+  "name": "Yemen",
+  "file": "flags/ye.svg",
+  "width": 900.0,
+  "height": 600.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "zm",
+  "name": "Zambia",
+  "file": "flags/zm.svg",
+  "width": 83328.0,
+  "height": 55552.0,
+  "aspect": 1.5,
+  "status": "UN member"
+ },
+ {
+  "code": "zw",
+  "name": "Zimbabwe",
+  "file": "flags/zw.svg",
+  "width": 25200.0,
+  "height": 12600.0,
+  "aspect": 2.0,
+  "status": "UN member"
+ }
+]

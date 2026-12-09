@@ -1,0 +1,12645 @@
+{
+ "count": 197,
+ "families": {
+  "H": "Horizontal bands",
+  "V": "Vertical bands",
+  "B": "Hoist band + field",
+  "X": "Crosses & saltires",
+  "E": "British ensigns",
+  "S": "Stripes or field + canton",
+  "T": "Hoist triangle / chevron",
+  "D": "Diagonals",
+  "C": "Emblem on a plain field",
+  "O": "Other / unique"
+ },
+ "lookalike_sets": [
+  {
+   "id": 0,
+   "label": "Blue-yellow-red vertical",
+   "codes": [
+    "td",
+    "ro",
+    "ad",
+    "md"
+   ]
+  },
+  {
+   "id": 1,
+   "label": "Red and white bicolours",
+   "codes": [
+    "id",
+    "mc",
+    "pl",
+    "sg"
+   ]
+  },
+  {
+   "id": 2,
+   "label": "Green-white-orange/red vertical",
+   "codes": [
+    "ie",
+    "ci",
+    "it",
+    "mx"
+   ]
+  },
+  {
+   "id": 3,
+   "label": "Red-white-blue horizontal",
+   "codes": [
+    "nl",
+    "lu",
+    "py",
+    "hr"
+   ]
+  },
+  {
+   "id": 4,
+   "label": "Slavic tricolours",
+   "codes": [
+    "ru",
+    "si",
+    "sk",
+    "rs"
+   ]
+  },
+  {
+   "id": 5,
+   "label": "Blue ensigns with stars",
+   "codes": [
+    "au",
+    "nz",
+    "fj",
+    "tv"
+   ]
+  },
+  {
+   "id": 6,
+   "label": "Nordic crosses",
+   "codes": [
+    "dk",
+    "no",
+    "is",
+    "se",
+    "fi"
+   ]
+  },
+  {
+   "id": 7,
+   "label": "Stars and stripes",
+   "codes": [
+    "us",
+    "lr",
+    "my"
+   ]
+  },
+  {
+   "id": 8,
+   "label": "Blue-white stripes + canton",
+   "codes": [
+    "gr",
+    "uy"
+   ]
+  },
+  {
+   "id": 9,
+   "label": "Disc on a plain field",
+   "codes": [
+    "jp",
+    "bd",
+    "pw"
+   ]
+  },
+  {
+   "id": 10,
+   "label": "White crescent on red",
+   "codes": [
+    "tr",
+    "tn"
+   ]
+  },
+  {
+   "id": 11,
+   "label": "Green and white with crescent",
+   "codes": [
+    "pk",
+    "dz"
+   ]
+  },
+  {
+   "id": 12,
+   "label": "Blue over red",
+   "codes": [
+    "ht",
+    "li"
+   ]
+  },
+  {
+   "id": 13,
+   "label": "Blue-white-red with hoist triangle",
+   "codes": [
+    "cz",
+    "ph",
+    "cu"
+   ]
+  },
+  {
+   "id": 14,
+   "label": "Blue-white-blue Central America",
+   "codes": [
+    "ar",
+    "sv",
+    "ni",
+    "hn"
+   ]
+  },
+  {
+   "id": 15,
+   "label": "Yellow-blue-red horizontal",
+   "codes": [
+    "co",
+    "ec",
+    "ve"
+   ]
+  },
+  {
+   "id": 16,
+   "label": "Yellow-green-red",
+   "codes": [
+    "lt",
+    "mm",
+    "bo",
+    "gh",
+    "et"
+   ]
+  },
+  {
+   "id": 17,
+   "label": "Black-red-green with white",
+   "codes": [
+    "ke",
+    "ss",
+    "mw"
+   ]
+  },
+  {
+   "id": 18,
+   "label": "Red-white-black",
+   "codes": [
+    "eg",
+    "iq",
+    "sy",
+    "ye"
+   ]
+  },
+  {
+   "id": 19,
+   "label": "Pan-Arab with hoist triangle",
+   "codes": [
+    "jo",
+    "ps",
+    "sd",
+    "kw",
+    "ae"
+   ]
+  },
+  {
+   "id": 20,
+   "label": "Serrated maroon/red and white",
+   "codes": [
+    "bh",
+    "qa"
+   ]
+  },
+  {
+   "id": 21,
+   "label": "Red-white-red horizontal",
+   "codes": [
+    "at",
+    "lv",
+    "lb"
+   ]
+  },
+  {
+   "id": 22,
+   "label": "Red-white-red vertical",
+   "codes": [
+    "pe",
+    "ca"
+   ]
+  },
+  {
+   "id": 23,
+   "label": "Green-yellow-red vertical",
+   "codes": [
+    "ml",
+    "gn",
+    "sn",
+    "cm"
+   ]
+  },
+  {
+   "id": 24,
+   "label": "Saffron-white-green",
+   "codes": [
+    "in",
+    "ne"
+   ]
+  },
+  {
+   "id": 25,
+   "label": "Red-white-green tricolours",
+   "codes": [
+    "hu",
+    "tj",
+    "ir",
+    "bg"
+   ]
+  },
+  {
+   "id": 26,
+   "label": "Black-red-gold",
+   "codes": [
+    "de",
+    "be",
+    "ug"
+   ]
+  },
+  {
+   "id": 27,
+   "label": "Star on red",
+   "codes": [
+    "cn",
+    "vn",
+    "ma"
+   ]
+  },
+  {
+   "id": 28,
+   "label": "White star(s) on light blue",
+   "codes": [
+    "so",
+    "fm"
+   ]
+  },
+  {
+   "id": 29,
+   "label": "Double-headed eagle on red",
+   "codes": [
+    "al",
+    "me"
+   ]
+  },
+  {
+   "id": 30,
+   "label": "Blue-red-blue with white emblem",
+   "codes": [
+    "la",
+    "kp",
+    "kh"
+   ]
+  },
+  {
+   "id": 31,
+   "label": "Five stripes red-white-blue",
+   "codes": [
+    "cr",
+    "th"
+   ]
+  },
+  {
+   "id": 32,
+   "label": "Green, yellow/white, blue tricolours",
+   "codes": [
+    "ga",
+    "sl",
+    "rw"
+   ]
+  },
+  {
+   "id": 33,
+   "label": "Diagonal black band",
+   "codes": [
+    "tt",
+    "kn"
+   ]
+  },
+  {
+   "id": 34,
+   "label": "Quartered red and blue",
+   "codes": [
+    "pa",
+    "do"
+   ]
+  },
+  {
+   "id": 35,
+   "label": "Red with blue canton",
+   "codes": [
+    "tw",
+    "ws"
+   ]
+  },
+  {
+   "id": 36,
+   "label": "Blue with gold shape and white stars",
+   "codes": [
+    "xk",
+    "ba"
+   ]
+  },
+  {
+   "id": 37,
+   "label": "Map on a plain field",
+   "codes": [
+    "cy",
+    "xk"
+   ]
+  }
+ ],
+ "flags": [
+  {
+   "code": "af",
+   "name": "Afghanistan",
+   "file": "flags/af.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.267,
+    "green": 0.324,
+    "white": 0.063,
+    "black": 0.322
+   },
+   "twins": [
+    "ke"
+   ],
+   "similar": [
+    "mw",
+    "sy",
+    "jo",
+    "ss",
+    "ps",
+    "ae"
+   ],
+   "nearest": [
+    [
+     "ke",
+     69
+    ],
+    [
+     "mw",
+     61
+    ],
+    [
+     "sy",
+     60
+    ],
+    [
+     "jo",
+     55
+    ],
+    [
+     "ss",
+     55
+    ],
+    [
+     "ps",
+     51
+    ],
+    [
+     "ae",
+     51
+    ],
+    [
+     "kn",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "al",
+   "name": "Albania",
+   "file": "flags/al.svg",
+   "width": 700.0,
+   "height": 500.0,
+   "aspect": 1.4,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    29
+   ],
+   "palette": {
+    "red": 0.879,
+    "black": 0.099
+   },
+   "twins": [
+    "kg",
+    "me",
+    "tn",
+    "vn"
+   ],
+   "similar": [
+    "ch",
+    "tr",
+    "ma",
+    "cn",
+    "mk"
+   ],
+   "nearest": [
+    [
+     "kg",
+     74
+    ],
+    [
+     "vn",
+     73
+    ],
+    [
+     "tn",
+     66
+    ],
+    [
+     "ch",
+     63
+    ],
+    [
+     "tr",
+     61
+    ],
+    [
+     "me",
+     56
+    ],
+    [
+     "ma",
+     54
+    ],
+    [
+     "cn",
+     51
+    ]
+   ]
+  },
+  {
+   "code": "dz",
+   "name": "Algeria",
+   "file": "flags/dz.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    11
+   ],
+   "palette": {
+    "red": 0.054,
+    "green": 0.459,
+    "white": 0.479
+   },
+   "twins": [
+    "pk"
+   ],
+   "similar": [
+    "sm",
+    "mx",
+    "ng"
+   ],
+   "nearest": [
+    [
+     "pk",
+     53
+    ],
+    [
+     "sm",
+     50
+    ],
+    [
+     "mx",
+     49
+    ],
+    [
+     "dm",
+     48
+    ],
+    [
+     "in",
+     47
+    ],
+    [
+     "sy",
+     47
+    ],
+    [
+     "tj",
+     47
+    ],
+    [
+     "ir",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "ad",
+   "name": "Andorra",
+   "file": "flags/ad.svg",
+   "width": 1000.0,
+   "height": 700.0,
+   "aspect": 1.4286,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    0
+   ],
+   "palette": {
+    "red": 0.327,
+    "yellow": 0.329,
+    "blue": 0.317
+   },
+   "twins": [
+    "td",
+    "md",
+    "ro"
+   ],
+   "similar": [
+    "ve",
+    "ht",
+    "py",
+    "bb",
+    "be",
+    "sn",
+    "fr",
+    "gn"
+   ],
+   "nearest": [
+    [
+     "md",
+     73
+    ],
+    [
+     "ro",
+     67
+    ],
+    [
+     "td",
+     64
+    ],
+    [
+     "ve",
+     52
+    ],
+    [
+     "ht",
+     50
+    ],
+    [
+     "py",
+     50
+    ],
+    [
+     "am",
+     49
+    ],
+    [
+     "bb",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "ao",
+   "name": "Angola",
+   "file": "flags/ao.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.481,
+    "yellow": 0.043,
+    "black": 0.47
+   },
+   "twins": [],
+   "similar": [
+    "pg",
+    "iq",
+    "eg",
+    "ly",
+    "ye"
+   ],
+   "nearest": [
+    [
+     "pg",
+     57
+    ],
+    [
+     "iq",
+     53
+    ],
+    [
+     "eg",
+     52
+    ],
+    [
+     "ag",
+     48
+    ],
+    [
+     "ly",
+     46
+    ],
+    [
+     "ma",
+     44
+    ],
+    [
+     "ye",
+     44
+    ],
+    [
+     "ht",
+     43
+    ]
+   ]
+  },
+  {
+   "code": "ag",
+   "name": "Antigua and Barbuda",
+   "file": "flags/ag.svg",
+   "width": 138.0,
+   "height": 92.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "O",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.497,
+    "yellow": 0.055,
+    "blue": 0.102,
+    "white": 0.075,
+    "black": 0.254
+   },
+   "twins": [],
+   "similar": [
+    "ki"
+   ],
+   "nearest": [
+    [
+     "ao",
+     48
+    ],
+    [
+     "pg",
+     48
+    ],
+    [
+     "ki",
+     45
+    ],
+    [
+     "tl",
+     45
+    ],
+    [
+     "no",
+     44
+    ],
+    [
+     "tt",
+     44
+    ],
+    [
+     "dk",
+     43
+    ],
+    [
+     "eg",
+     41
+    ]
+   ]
+  },
+  {
+   "code": "ar",
+   "name": "Argentina",
+   "file": "flags/ar.svg",
+   "width": 800.0,
+   "height": 500.0,
+   "aspect": 1.6,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    14
+   ],
+   "palette": {
+    "lightblue": 0.662,
+    "white": 0.318
+   },
+   "twins": [
+    "sv",
+    "gt",
+    "hn",
+    "ni"
+   ],
+   "similar": [
+    "bw",
+    "sm",
+    "lc",
+    "fm",
+    "so",
+    "lu"
+   ],
+   "nearest": [
+    [
+     "gt",
+     82
+    ],
+    [
+     "hn",
+     76
+    ],
+    [
+     "bw",
+     58
+    ],
+    [
+     "sm",
+     57
+    ],
+    [
+     "lc",
+     54
+    ],
+    [
+     "fm",
+     53
+    ],
+    [
+     "ni",
+     53
+    ],
+    [
+     "so",
+     53
+    ]
+   ]
+  },
+  {
+   "code": "am",
+   "name": "Armenia",
+   "file": "flags/am.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.325,
+    "yellow": 0.338,
+    "blue": 0.325
+   },
+   "twins": [
+    "ve"
+   ],
+   "similar": [
+    "ru",
+    "td",
+    "ro",
+    "lt",
+    "gm",
+    "de",
+    "nl"
+   ],
+   "nearest": [
+    [
+     "ve",
+     70
+    ],
+    [
+     "ru",
+     59
+    ],
+    [
+     "td",
+     56
+    ],
+    [
+     "ro",
+     56
+    ],
+    [
+     "lt",
+     55
+    ],
+    [
+     "gm",
+     50
+    ],
+    [
+     "ad",
+     49
+    ],
+    [
+     "de",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "au",
+   "name": "Australia",
+   "file": "flags/au.svg",
+   "width": 10080.0,
+   "height": 5040.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "E",
+   "lookalike_sets": [
+    5
+   ],
+   "palette": {
+    "red": 0.093,
+    "blue": 0.781,
+    "white": 0.106
+   },
+   "twins": [
+    "fj",
+    "nz",
+    "tv"
+   ],
+   "similar": [
+    "cv",
+    "nr",
+    "mh"
+   ],
+   "nearest": [
+    [
+     "nz",
+     92
+    ],
+    [
+     "cv",
+     55
+    ],
+    [
+     "nr",
+     55
+    ],
+    [
+     "mh",
+     52
+    ],
+    [
+     "is",
+     49
+    ],
+    [
+     "xk",
+     46
+    ],
+    [
+     "bz",
+     42
+    ],
+    [
+     "ba",
+     42
+    ]
+   ]
+  },
+  {
+   "code": "at",
+   "name": "Austria",
+   "file": "flags/at.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    21
+   ],
+   "palette": {
+    "red": 0.65,
+    "white": 0.325
+   },
+   "twins": [
+    "lv",
+    "lb",
+    "pe"
+   ],
+   "similar": [
+    "ye",
+    "dk",
+    "hu",
+    "nl",
+    "fr",
+    "lu",
+    "bh",
+    "it",
+    "bg",
+    "eg",
+    "no",
+    "ca",
+    "py",
+    "ru",
+    "ir"
+   ],
+   "nearest": [
+    [
+     "pe",
+     84
+    ],
+    [
+     "ye",
+     61
+    ],
+    [
+     "dk",
+     60
+    ],
+    [
+     "hu",
+     60
+    ],
+    [
+     "nl",
+     59
+    ],
+    [
+     "fr",
+     57
+    ],
+    [
+     "lb",
+     56
+    ],
+    [
+     "lu",
+     56
+    ]
+   ]
+  },
+  {
+   "code": "az",
+   "name": "Azerbaijan",
+   "file": "flags/az.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.307,
+    "green": 0.325,
+    "lightblue": 0.338
+   },
+   "twins": [],
+   "similar": [
+    "cm",
+    "ke",
+    "bo",
+    "gh",
+    "ga",
+    "sr",
+    "et"
+   ],
+   "nearest": [
+    [
+     "cm",
+     50
+    ],
+    [
+     "ke",
+     49
+    ],
+    [
+     "af",
+     47
+    ],
+    [
+     "bo",
+     46
+    ],
+    [
+     "gh",
+     46
+    ],
+    [
+     "ga",
+     45
+    ],
+    [
+     "mx",
+     45
+    ],
+    [
+     "sr",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "bs",
+   "name": "Bahamas",
+   "file": "flags/bs.svg",
+   "width": 6.0,
+   "height": 3.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.207,
+    "lightblue": 0.556,
+    "black": 0.219
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "bw",
+     43
+    ],
+    [
+     "ga",
+     42
+    ],
+    [
+     "hn",
+     42
+    ],
+    [
+     "ss",
+     42
+    ],
+    [
+     "ar",
+     40
+    ],
+    [
+     "kz",
+     40
+    ],
+    [
+     "gt",
+     39
+    ],
+    [
+     "fj",
+     37
+    ]
+   ]
+  },
+  {
+   "code": "bh",
+   "name": "Bahrain",
+   "file": "flags/bh.svg",
+   "width": 100.0,
+   "height": 60.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "B",
+   "lookalike_sets": [
+    20
+   ],
+   "palette": {
+    "red": 0.674,
+    "white": 0.325
+   },
+   "twins": [
+    "qa"
+   ],
+   "similar": [
+    "pe",
+    "at",
+    "to",
+    "dk",
+    "mt",
+    "sg",
+    "cl",
+    "mg",
+    "om"
+   ],
+   "nearest": [
+    [
+     "pe",
+     54
+    ],
+    [
+     "at",
+     53
+    ],
+    [
+     "to",
+     52
+    ],
+    [
+     "dk",
+     51
+    ],
+    [
+     "mt",
+     51
+    ],
+    [
+     "sg",
+     51
+    ],
+    [
+     "cl",
+     50
+    ],
+    [
+     "mc",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "bd",
+   "name": "Bangladesh",
+   "file": "flags/bd.svg",
+   "width": 10.0,
+   "height": 6.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    9
+   ],
+   "palette": {
+    "red": 0.205,
+    "green": 0.786
+   },
+   "twins": [
+    "jp",
+    "pw"
+   ],
+   "similar": [
+    "sa",
+    "br"
+   ],
+   "nearest": [
+    [
+     "sa",
+     54
+    ],
+    [
+     "dm",
+     48
+    ],
+    [
+     "br",
+     45
+    ],
+    [
+     "ng",
+     45
+    ],
+    [
+     "tm",
+     44
+    ],
+    [
+     "af",
+     43
+    ],
+    [
+     "pk",
+     43
+    ],
+    [
+     "gy",
+     41
+    ]
+   ]
+  },
+  {
+   "code": "bb",
+   "name": "Barbados",
+   "file": "flags/bb.svg",
+   "width": 24000.0,
+   "height": 16000.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.297,
+    "blue": 0.667,
+    "black": 0.035
+   },
+   "twins": [],
+   "similar": [
+    "sv",
+    "md",
+    "ba",
+    "se",
+    "ad"
+   ],
+   "nearest": [
+    [
+     "sv",
+     53
+    ],
+    [
+     "md",
+     53
+    ],
+    [
+     "ba",
+     50
+    ],
+    [
+     "se",
+     50
+    ],
+    [
+     "ad",
+     49
+    ],
+    [
+     "ni",
+     48
+    ],
+    [
+     "xk",
+     46
+    ],
+    [
+     "bz",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "by",
+   "name": "Belarus",
+   "file": "flags/by.svg",
+   "width": 378.0,
+   "height": 189.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "B",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.638,
+    "green": 0.298,
+    "white": 0.046
+   },
+   "twins": [],
+   "similar": [
+    "om"
+   ],
+   "nearest": [
+    [
+     "tl",
+     47
+    ],
+    [
+     "om",
+     45
+    ],
+    [
+     "bh",
+     42
+    ],
+    [
+     "pt",
+     42
+    ],
+    [
+     "vu",
+     42
+    ],
+    [
+     "mw",
+     41
+    ],
+    [
+     "bf",
+     40
+    ],
+    [
+     "kw",
+     40
+    ]
+   ]
+  },
+  {
+   "code": "be",
+   "name": "Belgium",
+   "file": "flags/be.svg",
+   "width": 900.0,
+   "height": 780.0,
+   "aspect": 1.1538,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    26
+   ],
+   "palette": {
+    "red": 0.333,
+    "yellow": 0.333,
+    "black": 0.333
+   },
+   "twins": [
+    "de",
+    "ug"
+   ],
+   "similar": [
+    "td",
+    "ro",
+    "gn",
+    "ye",
+    "ml",
+    "gh",
+    "eg",
+    "ad",
+    "sn",
+    "fr"
+   ],
+   "nearest": [
+    [
+     "td",
+     66
+    ],
+    [
+     "ro",
+     65
+    ],
+    [
+     "gn",
+     61
+    ],
+    [
+     "de",
+     58
+    ],
+    [
+     "ye",
+     58
+    ],
+    [
+     "ml",
+     57
+    ],
+    [
+     "gh",
+     53
+    ],
+    [
+     "eg",
+     51
+    ]
+   ]
+  },
+  {
+   "code": "bz",
+   "name": "Belize",
+   "file": "flags/bz.svg",
+   "width": 1000.0,
+   "height": 600.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.2,
+    "green": 0.04,
+    "blue": 0.64,
+    "white": 0.098
+   },
+   "twins": [],
+   "similar": [
+    "ht",
+    "xk"
+   ],
+   "nearest": [
+    [
+     "ht",
+     50
+    ],
+    [
+     "kh",
+     48
+    ],
+    [
+     "is",
+     48
+    ],
+    [
+     "cv",
+     46
+    ],
+    [
+     "bb",
+     45
+    ],
+    [
+     "sv",
+     45
+    ],
+    [
+     "la",
+     45
+    ],
+    [
+     "cu",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "bj",
+   "name": "Benin",
+   "file": "flags/bj.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "B",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.3,
+    "yellow": 0.3,
+    "green": 0.4
+   },
+   "twins": [],
+   "similar": [
+    "sn",
+    "bo",
+    "cm",
+    "gh",
+    "cg",
+    "gw",
+    "mg"
+   ],
+   "nearest": [
+    [
+     "sn",
+     53
+    ],
+    [
+     "bo",
+     52
+    ],
+    [
+     "cm",
+     52
+    ],
+    [
+     "gh",
+     52
+    ],
+    [
+     "cg",
+     51
+    ],
+    [
+     "gn",
+     49
+    ],
+    [
+     "bf",
+     48
+    ],
+    [
+     "et",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "bt",
+   "name": "Bhutan",
+   "file": "flags/bt.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [],
+   "palette": {
+    "orange": 0.408,
+    "yellow": 0.447,
+    "white": 0.145
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "bn",
+     42
+    ],
+    [
+     "lk",
+     40
+    ],
+    [
+     "va",
+     40
+    ],
+    [
+     "mm",
+     39
+    ],
+    [
+     "es",
+     38
+    ],
+    [
+     "ec",
+     36
+    ],
+    [
+     "ne",
+     36
+    ],
+    [
+     "mk",
+     35
+    ]
+   ]
+  },
+  {
+   "code": "bo",
+   "name": "Bolivia",
+   "file": "flags/bo.svg",
+   "width": 291.042,
+   "height": 198.438,
+   "aspect": 1.4667,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    16
+   ],
+   "palette": {
+    "red": 0.336,
+    "yellow": 0.291,
+    "green": 0.347
+   },
+   "twins": [
+    "et",
+    "gh",
+    "gn",
+    "lt",
+    "mm",
+    "sn"
+   ],
+   "similar": [
+    "ml",
+    "mx",
+    "bf",
+    "cm",
+    "bj",
+    "pt",
+    "gw",
+    "ir",
+    "cg",
+    "tj",
+    "in",
+    "az",
+    "ec",
+    "gm",
+    "hu"
+   ],
+   "nearest": [
+    [
+     "sn",
+     81
+    ],
+    [
+     "gh",
+     79
+    ],
+    [
+     "et",
+     66
+    ],
+    [
+     "gn",
+     64
+    ],
+    [
+     "ml",
+     59
+    ],
+    [
+     "mx",
+     56
+    ],
+    [
+     "bf",
+     55
+    ],
+    [
+     "cm",
+     54
+    ]
+   ]
+  },
+  {
+   "code": "ba",
+   "name": "Bosnia and Herzegovina",
+   "file": "flags/ba.svg",
+   "width": 16.0,
+   "height": 8.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [
+    36
+   ],
+   "palette": {
+    "yellow": 0.252,
+    "blue": 0.703,
+    "white": 0.031
+   },
+   "twins": [
+    "xk"
+   ],
+   "similar": [
+    "bb"
+   ],
+   "nearest": [
+    [
+     "bb",
+     50
+    ],
+    [
+     "cv",
+     45
+    ],
+    [
+     "xk",
+     44
+    ],
+    [
+     "se",
+     44
+    ],
+    [
+     "nr",
+     43
+    ],
+    [
+     "au",
+     42
+    ],
+    [
+     "cd",
+     42
+    ],
+    [
+     "mh",
+     42
+    ]
+   ]
+  },
+  {
+   "code": "bw",
+   "name": "Botswana",
+   "file": "flags/bw.svg",
+   "width": 36.0,
+   "height": 24.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "lightblue": 0.75,
+    "white": 0.075,
+    "black": 0.175
+   },
+   "twins": [],
+   "similar": [
+    "ar",
+    "fm",
+    "lc",
+    "hn",
+    "gt",
+    "fj",
+    "so",
+    "sm"
+   ],
+   "nearest": [
+    [
+     "ar",
+     58
+    ],
+    [
+     "fm",
+     57
+    ],
+    [
+     "lc",
+     57
+    ],
+    [
+     "hn",
+     56
+    ],
+    [
+     "gt",
+     54
+    ],
+    [
+     "fj",
+     50
+    ],
+    [
+     "so",
+     50
+    ],
+    [
+     "kz",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "br",
+   "name": "Brazil",
+   "file": "flags/br.svg",
+   "width": 4200.0,
+   "height": 2940.0,
+   "aspect": 1.4286,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.176,
+    "green": 0.69,
+    "blue": 0.118
+   },
+   "twins": [],
+   "similar": [
+    "dm",
+    "sa",
+    "bd"
+   ],
+   "nearest": [
+    [
+     "dm",
+     51
+    ],
+    [
+     "sa",
+     48
+    ],
+    [
+     "st",
+     46
+    ],
+    [
+     "bd",
+     45
+    ],
+    [
+     "et",
+     43
+    ],
+    [
+     "ng",
+     43
+    ],
+    [
+     "pk",
+     43
+    ],
+    [
+     "tm",
+     41
+    ]
+   ]
+  },
+  {
+   "code": "bn",
+   "name": "Brunei",
+   "file": "flags/bn.svg",
+   "width": 1440.0,
+   "height": 720.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.049,
+    "yellow": 0.544,
+    "white": 0.214,
+    "black": 0.17
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "va",
+     43
+    ],
+    [
+     "bt",
+     42
+    ],
+    [
+     "ec",
+     42
+    ],
+    [
+     "ug",
+     42
+    ],
+    [
+     "mm",
+     39
+    ],
+    [
+     "zw",
+     39
+    ],
+    [
+     "mz",
+     37
+    ],
+    [
+     "vc",
+     36
+    ]
+   ]
+  },
+  {
+   "code": "bg",
+   "name": "Bulgaria",
+   "file": "flags/bg.svg",
+   "width": 5.0,
+   "height": 3.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    25
+   ],
+   "palette": {
+    "red": 0.325,
+    "green": 0.325,
+    "white": 0.338
+   },
+   "twins": [
+    "hu",
+    "ir",
+    "tj"
+   ],
+   "similar": [
+    "it",
+    "ru",
+    "lt",
+    "lu",
+    "mg",
+    "at",
+    "nl",
+    "ae",
+    "ye",
+    "gm",
+    "sk",
+    "sl",
+    "rs",
+    "uz",
+    "mm"
+   ],
+   "nearest": [
+    [
+     "hu",
+     63
+    ],
+    [
+     "it",
+     60
+    ],
+    [
+     "ir",
+     58
+    ],
+    [
+     "ru",
+     58
+    ],
+    [
+     "lt",
+     57
+    ],
+    [
+     "lu",
+     54
+    ],
+    [
+     "mg",
+     54
+    ],
+    [
+     "tj",
+     52
+    ]
+   ]
+  },
+  {
+   "code": "bf",
+   "name": "Burkina Faso",
+   "file": "flags/bf.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.488,
+    "green": 0.491
+   },
+   "twins": [],
+   "similar": [
+    "bo",
+    "sn",
+    "pt",
+    "mx",
+    "gh",
+    "et",
+    "mr"
+   ],
+   "nearest": [
+    [
+     "bo",
+     55
+    ],
+    [
+     "sn",
+     55
+    ],
+    [
+     "pt",
+     54
+    ],
+    [
+     "mx",
+     50
+    ],
+    [
+     "gh",
+     49
+    ],
+    [
+     "bj",
+     48
+    ],
+    [
+     "vu",
+     48
+    ],
+    [
+     "et",
+     47
+    ]
+   ]
+  },
+  {
+   "code": "bi",
+   "name": "Burundi",
+   "file": "flags/bi.svg",
+   "width": 100.0,
+   "height": 60.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "X",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.302,
+    "green": 0.341,
+    "white": 0.35
+   },
+   "twins": [],
+   "similar": [
+    "sr"
+   ],
+   "nearest": [
+    [
+     "sr",
+     52
+    ],
+    [
+     "ir",
+     48
+    ],
+    [
+     "tj",
+     48
+    ],
+    [
+     "bg",
+     47
+    ],
+    [
+     "mr",
+     47
+    ],
+    [
+     "hu",
+     46
+    ],
+    [
+     "it",
+     45
+    ],
+    [
+     "lb",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "kh",
+   "name": "Cambodia",
+   "file": "flags/kh.svg",
+   "width": 1000.0,
+   "height": 640.0,
+   "aspect": 1.5625,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    30
+   ],
+   "palette": {
+    "red": 0.395,
+    "blue": 0.5,
+    "white": 0.091
+   },
+   "twins": [
+    "la",
+    "kp"
+   ],
+   "similar": [
+    "ht",
+    "sz",
+    "cr"
+   ],
+   "nearest": [
+    [
+     "ht",
+     53
+    ],
+    [
+     "la",
+     53
+    ],
+    [
+     "sz",
+     51
+    ],
+    [
+     "kp",
+     49
+    ],
+    [
+     "bz",
+     48
+    ],
+    [
+     "cu",
+     46
+    ],
+    [
+     "cr",
+     45
+    ],
+    [
+     "is",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "cm",
+   "name": "Cameroon",
+   "file": "flags/cm.svg",
+   "width": 9.0,
+   "height": 6.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    23
+   ],
+   "palette": {
+    "red": 0.318,
+    "yellow": 0.345,
+    "green": 0.333
+   },
+   "twins": [
+    "gn",
+    "ml",
+    "sn"
+   ],
+   "similar": [
+    "gh",
+    "bo",
+    "bj",
+    "de",
+    "lt",
+    "az",
+    "mx",
+    "pt"
+   ],
+   "nearest": [
+    [
+     "sn",
+     57
+    ],
+    [
+     "gh",
+     55
+    ],
+    [
+     "bo",
+     54
+    ],
+    [
+     "bj",
+     52
+    ],
+    [
+     "de",
+     52
+    ],
+    [
+     "gn",
+     51
+    ],
+    [
+     "lt",
+     51
+    ],
+    [
+     "az",
+     50
+    ]
+   ]
+  },
+  {
+   "code": "ca",
+   "name": "Canada",
+   "file": "flags/ca.svg",
+   "width": 9600.0,
+   "height": 4800.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    22
+   ],
+   "palette": {
+    "red": 0.639,
+    "white": 0.36
+   },
+   "twins": [
+    "pe"
+   ],
+   "similar": [
+    "lb",
+    "ch",
+    "at"
+   ],
+   "nearest": [
+    [
+     "lb",
+     56
+    ],
+    [
+     "pe",
+     52
+    ],
+    [
+     "ch",
+     52
+    ],
+    [
+     "at",
+     50
+    ],
+    [
+     "bh",
+     48
+    ],
+    [
+     "dk",
+     48
+    ],
+    [
+     "al",
+     46
+    ],
+    [
+     "lr",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "cv",
+   "name": "Cape Verde",
+   "file": "flags/cv.svg",
+   "width": 1020.0,
+   "height": 600.0,
+   "aspect": 1.7,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.075,
+    "blue": 0.739,
+    "white": 0.169
+   },
+   "twins": [],
+   "similar": [
+    "is",
+    "au",
+    "nz",
+    "xk",
+    "mh",
+    "sv",
+    "nr",
+    "ni"
+   ],
+   "nearest": [
+    [
+     "is",
+     56
+    ],
+    [
+     "au",
+     55
+    ],
+    [
+     "nz",
+     55
+    ],
+    [
+     "xk",
+     54
+    ],
+    [
+     "mh",
+     54
+    ],
+    [
+     "sv",
+     52
+    ],
+    [
+     "nr",
+     52
+    ],
+    [
+     "ni",
+     50
+    ]
+   ]
+  },
+  {
+   "code": "cf",
+   "name": "Central African Republic",
+   "file": "flags/cf.svg",
+   "width": 12.0,
+   "height": 8.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.167,
+    "yellow": 0.218,
+    "green": 0.209,
+    "blue": 0.197,
+    "white": 0.208
+   },
+   "twins": [],
+   "similar": [
+    "km"
+   ],
+   "nearest": [
+    [
+     "km",
+     52
+    ],
+    [
+     "sc",
+     44
+    ],
+    [
+     "mu",
+     43
+    ],
+    [
+     "zw",
+     41
+    ],
+    [
+     "za",
+     40
+    ],
+    [
+     "ki",
+     39
+    ],
+    [
+     "mm",
+     39
+    ],
+    [
+     "om",
+     39
+    ]
+   ]
+  },
+  {
+   "code": "td",
+   "name": "Chad",
+   "file": "flags/td.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    0
+   ],
+   "palette": {
+    "red": 0.333,
+    "yellow": 0.333,
+    "blue": 0.333
+   },
+   "twins": [
+    "ad",
+    "md",
+    "ro"
+   ],
+   "similar": [
+    "be",
+    "fr",
+    "gn",
+    "am",
+    "nl",
+    "ml",
+    "sn"
+   ],
+   "nearest": [
+    [
+     "ro",
+     88
+    ],
+    [
+     "be",
+     66
+    ],
+    [
+     "ad",
+     64
+    ],
+    [
+     "md",
+     64
+    ],
+    [
+     "fr",
+     59
+    ],
+    [
+     "gn",
+     58
+    ],
+    [
+     "am",
+     56
+    ],
+    [
+     "nl",
+     55
+    ]
+   ]
+  },
+  {
+   "code": "cl",
+   "name": "Chile",
+   "file": "flags/cl.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "S",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.5,
+    "blue": 0.154,
+    "white": 0.344
+   },
+   "twins": [],
+   "similar": [
+    "sg",
+    "mc",
+    "mt",
+    "pl",
+    "cz",
+    "id",
+    "ki",
+    "li",
+    "bh",
+    "to",
+    "lr",
+    "ws",
+    "tw",
+    "us"
+   ],
+   "nearest": [
+    [
+     "sg",
+     64
+    ],
+    [
+     "mc",
+     60
+    ],
+    [
+     "mt",
+     58
+    ],
+    [
+     "pl",
+     58
+    ],
+    [
+     "cz",
+     57
+    ],
+    [
+     "id",
+     56
+    ],
+    [
+     "ki",
+     53
+    ],
+    [
+     "li",
+     52
+    ]
+   ]
+  },
+  {
+   "code": "cn",
+   "name": "China",
+   "file": "flags/cn.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    27
+   ],
+   "palette": {
+    "red": 0.97
+   },
+   "twins": [
+    "ma",
+    "tr",
+    "vn"
+   ],
+   "similar": [
+    "tn",
+    "to",
+    "kg",
+    "tl",
+    "al",
+    "me"
+   ],
+   "nearest": [
+    [
+     "tr",
+     67
+    ],
+    [
+     "tn",
+     59
+    ],
+    [
+     "to",
+     58
+    ],
+    [
+     "vn",
+     54
+    ],
+    [
+     "kg",
+     53
+    ],
+    [
+     "tl",
+     52
+    ],
+    [
+     "al",
+     51
+    ],
+    [
+     "ma",
+     51
+    ]
+   ]
+  },
+  {
+   "code": "co",
+   "name": "Colombia",
+   "file": "flags/co.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    15
+   ],
+   "palette": {
+    "red": 0.25,
+    "yellow": 0.5,
+    "blue": 0.25
+   },
+   "twins": [
+    "ec",
+    "ve"
+   ],
+   "similar": [
+    "mu",
+    "ua"
+   ],
+   "nearest": [
+    [
+     "ec",
+     65
+    ],
+    [
+     "mu",
+     60
+    ],
+    [
+     "ua",
+     53
+    ],
+    [
+     "ve",
+     48
+    ],
+    [
+     "am",
+     40
+    ],
+    [
+     "sz",
+     39
+    ],
+    [
+     "es",
+     39
+    ],
+    [
+     "mm",
+     38
+    ]
+   ]
+  },
+  {
+   "code": "km",
+   "name": "Comoros",
+   "file": "flags/km.svg",
+   "width": 60.0,
+   "height": 36.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.155,
+    "yellow": 0.218,
+    "green": 0.218,
+    "blue": 0.218,
+    "white": 0.188
+   },
+   "twins": [],
+   "similar": [
+    "cf",
+    "zw"
+   ],
+   "nearest": [
+    [
+     "cf",
+     52
+    ],
+    [
+     "mu",
+     45
+    ],
+    [
+     "zw",
+     45
+    ],
+    [
+     "mz",
+     42
+    ],
+    [
+     "gq",
+     41
+    ],
+    [
+     "ph",
+     41
+    ],
+    [
+     "sc",
+     41
+    ],
+    [
+     "na",
+     40
+    ]
+   ]
+  },
+  {
+   "code": "cr",
+   "name": "Costa Rica",
+   "file": "flags/cr.svg",
+   "width": 1000.0,
+   "height": 600.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    31
+   ],
+   "palette": {
+    "red": 0.29,
+    "blue": 0.327,
+    "white": 0.344
+   },
+   "twins": [
+    "th"
+   ],
+   "similar": [
+    "sk",
+    "kp",
+    "rs",
+    "hr",
+    "kh",
+    "nl",
+    "ru",
+    "si"
+   ],
+   "nearest": [
+    [
+     "sk",
+     50
+    ],
+    [
+     "th",
+     50
+    ],
+    [
+     "cu",
+     49
+    ],
+    [
+     "kp",
+     49
+    ],
+    [
+     "rs",
+     49
+    ],
+    [
+     "gb",
+     48
+    ],
+    [
+     "hr",
+     46
+    ],
+    [
+     "my",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "hr",
+   "name": "Croatia",
+   "file": "flags/hr.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    3
+   ],
+   "palette": {
+    "red": 0.349,
+    "blue": 0.334,
+    "white": 0.297
+   },
+   "twins": [
+    "lu",
+    "nl",
+    "py"
+   ],
+   "similar": [
+    "fr",
+    "ht",
+    "do",
+    "md",
+    "eg",
+    "iq",
+    "sk",
+    "cr",
+    "sv",
+    "ru",
+    "lb",
+    "ni",
+    "ls",
+    "rs",
+    "th"
+   ],
+   "nearest": [
+    [
+     "py",
+     71
+    ],
+    [
+     "nl",
+     57
+    ],
+    [
+     "fr",
+     55
+    ],
+    [
+     "ht",
+     53
+    ],
+    [
+     "do",
+     52
+    ],
+    [
+     "md",
+     50
+    ],
+    [
+     "ad",
+     49
+    ],
+    [
+     "eg",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "cu",
+   "name": "Cuba",
+   "file": "flags/cu.svg",
+   "width": 30.0,
+   "height": 15.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [
+    13
+   ],
+   "palette": {
+    "red": 0.198,
+    "blue": 0.487,
+    "white": 0.311
+   },
+   "twins": [
+    "cz",
+    "ph"
+   ],
+   "similar": [
+    "gr"
+   ],
+   "nearest": [
+    [
+     "gr",
+     50
+    ],
+    [
+     "cr",
+     49
+    ],
+    [
+     "gb",
+     48
+    ],
+    [
+     "is",
+     47
+    ],
+    [
+     "th",
+     47
+    ],
+    [
+     "kh",
+     46
+    ],
+    [
+     "sz",
+     46
+    ],
+    [
+     "my",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "cy",
+   "name": "Cyprus",
+   "file": "flags/cy.svg",
+   "width": 1200.0,
+   "height": 800.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    37
+   ],
+   "palette": {
+    "orange": 0.104,
+    "white": 0.874
+   },
+   "twins": [
+    "xk"
+   ],
+   "similar": [
+    "jp",
+    "kr"
+   ],
+   "nearest": [
+    [
+     "jp",
+     67
+    ],
+    [
+     "kr",
+     59
+    ],
+    [
+     "ge",
+     45
+    ],
+    [
+     "sm",
+     45
+    ],
+    [
+     "fi",
+     42
+    ],
+    [
+     "il",
+     41
+    ],
+    [
+     "uy",
+     41
+    ],
+    [
+     "dz",
+     38
+    ]
+   ]
+  },
+  {
+   "code": "cz",
+   "name": "Czechia",
+   "file": "flags/cz.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [
+    13
+   ],
+   "palette": {
+    "red": 0.373,
+    "blue": 0.247,
+    "white": 0.374
+   },
+   "twins": [
+    "cu",
+    "ph"
+   ],
+   "similar": [
+    "cl",
+    "rs",
+    "sk",
+    "sg"
+   ],
+   "nearest": [
+    [
+     "cl",
+     57
+    ],
+    [
+     "rs",
+     53
+    ],
+    [
+     "sk",
+     52
+    ],
+    [
+     "sg",
+     51
+    ],
+    [
+     "ki",
+     49
+    ],
+    [
+     "mt",
+     49
+    ],
+    [
+     "mc",
+     49
+    ],
+    [
+     "pa",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "ci",
+   "name": "Côte d'Ivoire",
+   "file": "flags/ci.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    2
+   ],
+   "palette": {
+    "orange": 0.333,
+    "green": 0.333,
+    "white": 0.333
+   },
+   "twins": [
+    "in",
+    "ie",
+    "it",
+    "mx",
+    "ne"
+   ],
+   "similar": [
+    "hu",
+    "ir",
+    "ng",
+    "tj",
+    "sl",
+    "gn",
+    "fr"
+   ],
+   "nearest": [
+    [
+     "ie",
+     89
+    ],
+    [
+     "in",
+     67
+    ],
+    [
+     "it",
+     67
+    ],
+    [
+     "ne",
+     65
+    ],
+    [
+     "hu",
+     59
+    ],
+    [
+     "ir",
+     59
+    ],
+    [
+     "ng",
+     58
+    ],
+    [
+     "tj",
+     51
+    ]
+   ]
+  },
+  {
+   "code": "cd",
+   "name": "DR Congo",
+   "file": "flags/cd.svg",
+   "width": 800.0,
+   "height": 600.0,
+   "aspect": 1.3333,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.193,
+    "yellow": 0.122,
+    "blue": 0.655
+   },
+   "twins": [],
+   "similar": [
+    "mh"
+   ],
+   "nearest": [
+    [
+     "mh",
+     46
+    ],
+    [
+     "bz",
+     44
+    ],
+    [
+     "xk",
+     43
+    ],
+    [
+     "ba",
+     42
+    ],
+    [
+     "is",
+     42
+    ],
+    [
+     "au",
+     41
+    ],
+    [
+     "cv",
+     41
+    ],
+    [
+     "sz",
+     41
+    ]
+   ]
+  },
+  {
+   "code": "dk",
+   "name": "Denmark",
+   "file": "flags/dk.svg",
+   "width": 37.0,
+   "height": 28.0,
+   "aspect": 1.3214,
+   "status": "UN member",
+   "family": "X",
+   "lookalike_sets": [
+    6
+   ],
+   "palette": {
+    "red": 0.758,
+    "white": 0.242
+   },
+   "twins": [
+    "fi",
+    "is",
+    "no",
+    "se"
+   ],
+   "similar": [
+    "at",
+    "pe",
+    "ch",
+    "ma",
+    "bh",
+    "tr",
+    "to",
+    "tn",
+    "do"
+   ],
+   "nearest": [
+    [
+     "at",
+     60
+    ],
+    [
+     "no",
+     60
+    ],
+    [
+     "pe",
+     55
+    ],
+    [
+     "ch",
+     54
+    ],
+    [
+     "ma",
+     52
+    ],
+    [
+     "bh",
+     51
+    ],
+    [
+     "tr",
+     51
+    ],
+    [
+     "to",
+     50
+    ]
+   ]
+  },
+  {
+   "code": "dj",
+   "name": "Djibouti",
+   "file": "flags/dj.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "green": 0.356,
+    "lightblue": 0.355,
+    "white": 0.275
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "dz",
+     42
+    ],
+    [
+     "sm",
+     42
+    ],
+    [
+     "sy",
+     41
+    ],
+    [
+     "sl",
+     40
+    ],
+    [
+     "az",
+     39
+    ],
+    [
+     "pk",
+     39
+    ],
+    [
+     "ar",
+     38
+    ],
+    [
+     "er",
+     38
+    ]
+   ]
+  },
+  {
+   "code": "dm",
+   "name": "Dominica",
+   "file": "flags/dm.svg",
+   "width": 14400.0,
+   "height": 7200.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "X",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.072,
+    "yellow": 0.089,
+    "green": 0.654,
+    "white": 0.084,
+    "black": 0.083
+   },
+   "twins": [],
+   "similar": [
+    "br",
+    "sa"
+   ],
+   "nearest": [
+    [
+     "br",
+     51
+    ],
+    [
+     "sa",
+     51
+    ],
+    [
+     "dz",
+     48
+    ],
+    [
+     "bd",
+     48
+    ],
+    [
+     "pk",
+     47
+    ],
+    [
+     "ng",
+     46
+    ],
+    [
+     "af",
+     43
+    ],
+    [
+     "sy",
+     43
+    ]
+   ]
+  },
+  {
+   "code": "do",
+   "name": "Dominican Republic",
+   "file": "flags/do.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "X",
+   "lookalike_sets": [
+    34
+   ],
+   "palette": {
+    "red": 0.349,
+    "blue": 0.347,
+    "white": 0.291
+   },
+   "twins": [
+    "pa"
+   ],
+   "similar": [
+    "py",
+    "hr",
+    "is",
+    "no",
+    "dk"
+   ],
+   "nearest": [
+    [
+     "py",
+     54
+    ],
+    [
+     "hr",
+     52
+    ],
+    [
+     "us",
+     49
+    ],
+    [
+     "fr",
+     48
+    ],
+    [
+     "nl",
+     48
+    ],
+    [
+     "is",
+     47
+    ],
+    [
+     "eg",
+     46
+    ],
+    [
+     "ht",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "ec",
+   "name": "Ecuador",
+   "file": "flags/ec.svg",
+   "width": 1440.0,
+   "height": 960.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    15
+   ],
+   "palette": {
+    "red": 0.255,
+    "yellow": 0.482,
+    "blue": 0.209
+   },
+   "twins": [
+    "co",
+    "ve"
+   ],
+   "similar": [
+    "mu",
+    "et",
+    "mm",
+    "ua",
+    "bo",
+    "ug"
+   ],
+   "nearest": [
+    [
+     "co",
+     65
+    ],
+    [
+     "ve",
+     51
+    ],
+    [
+     "ad",
+     49
+    ],
+    [
+     "mu",
+     49
+    ],
+    [
+     "md",
+     49
+    ],
+    [
+     "et",
+     48
+    ],
+    [
+     "mm",
+     45
+    ],
+    [
+     "ua",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "eg",
+   "name": "Egypt",
+   "file": "flags/eg.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    18
+   ],
+   "palette": {
+    "red": 0.338,
+    "white": 0.306,
+    "black": 0.338
+   },
+   "twins": [
+    "iq",
+    "sy",
+    "ye"
+   ],
+   "similar": [
+    "fr",
+    "mx",
+    "py",
+    "sd",
+    "hu",
+    "nl",
+    "ao",
+    "ir",
+    "lu",
+    "tj",
+    "at",
+    "be",
+    "hr",
+    "in",
+    "lb"
+   ],
+   "nearest": [
+    [
+     "iq",
+     90
+    ],
+    [
+     "ye",
+     88
+    ],
+    [
+     "fr",
+     61
+    ],
+    [
+     "mx",
+     61
+    ],
+    [
+     "py",
+     60
+    ],
+    [
+     "sd",
+     60
+    ],
+    [
+     "hu",
+     57
+    ],
+    [
+     "nl",
+     55
+    ]
+   ]
+  },
+  {
+   "code": "sv",
+   "name": "El Salvador",
+   "file": "flags/sv.svg",
+   "width": 1005.0,
+   "height": 567.0,
+   "aspect": 1.7725,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    14
+   ],
+   "palette": {
+    "blue": 0.652,
+    "white": 0.306
+   },
+   "twins": [
+    "ar",
+    "hn",
+    "ni"
+   ],
+   "similar": [
+    "py",
+    "bb",
+    "cv",
+    "is",
+    "il",
+    "hr",
+    "ls",
+    "nl"
+   ],
+   "nearest": [
+    [
+     "ni",
+     84
+    ],
+    [
+     "py",
+     54
+    ],
+    [
+     "bb",
+     53
+    ],
+    [
+     "cv",
+     52
+    ],
+    [
+     "is",
+     50
+    ],
+    [
+     "gr",
+     48
+    ],
+    [
+     "il",
+     48
+    ],
+    [
+     "xk",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "gq",
+   "name": "Equatorial Guinea",
+   "file": "flags/gq.svg",
+   "width": 3600.0,
+   "height": 2400.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.308,
+    "green": 0.313,
+    "blue": 0.121,
+    "white": 0.249
+   },
+   "twins": [
+    "ir"
+   ],
+   "similar": [
+    "kw",
+    "it",
+    "tj",
+    "hu",
+    "mx",
+    "gm",
+    "ne",
+    "in",
+    "sd",
+    "ps",
+    "jo"
+   ],
+   "nearest": [
+    [
+     "ir",
+     65
+    ],
+    [
+     "kw",
+     61
+    ],
+    [
+     "it",
+     58
+    ],
+    [
+     "tj",
+     58
+    ],
+    [
+     "hu",
+     55
+    ],
+    [
+     "mx",
+     55
+    ],
+    [
+     "gm",
+     52
+    ],
+    [
+     "ne",
+     51
+    ]
+   ]
+  },
+  {
+   "code": "er",
+   "name": "Eritrea",
+   "file": "flags/er.svg",
+   "width": 14400.0,
+   "height": 7200.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.435,
+    "yellow": 0.038,
+    "green": 0.248,
+    "lightblue": 0.248
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "mw",
+     43
+    ],
+    [
+     "az",
+     41
+    ],
+    [
+     "om",
+     41
+    ],
+    [
+     "ss",
+     40
+    ],
+    [
+     "sr",
+     40
+    ],
+    [
+     "ag",
+     39
+    ],
+    [
+     "gw",
+     39
+    ],
+    [
+     "pt",
+     39
+    ]
+   ]
+  },
+  {
+   "code": "ee",
+   "name": "Estonia",
+   "file": "flags/ee.svg",
+   "width": 990.0,
+   "height": 630.0,
+   "aspect": 1.5714,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "blue": 0.338,
+    "white": 0.338,
+    "black": 0.325
+   },
+   "twins": [],
+   "similar": [
+    "fi",
+    "nl",
+    "ru",
+    "sl",
+    "uz",
+    "ye",
+    "th",
+    "ls",
+    "ni"
+   ],
+   "nearest": [
+    [
+     "fi",
+     50
+    ],
+    [
+     "nl",
+     49
+    ],
+    [
+     "ru",
+     49
+    ],
+    [
+     "sl",
+     49
+    ],
+    [
+     "uz",
+     48
+    ],
+    [
+     "ye",
+     48
+    ],
+    [
+     "fr",
+     47
+    ],
+    [
+     "th",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "sz",
+   "name": "Eswatini",
+   "file": "flags/sz.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.326,
+    "yellow": 0.135,
+    "blue": 0.394,
+    "white": 0.064,
+    "black": 0.066
+   },
+   "twins": [],
+   "similar": [
+    "kh",
+    "kp",
+    "ht",
+    "la"
+   ],
+   "nearest": [
+    [
+     "kh",
+     51
+    ],
+    [
+     "kp",
+     50
+    ],
+    [
+     "ht",
+     47
+    ],
+    [
+     "cu",
+     46
+    ],
+    [
+     "la",
+     46
+    ],
+    [
+     "md",
+     46
+    ],
+    [
+     "ad",
+     45
+    ],
+    [
+     "do",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "et",
+   "name": "Ethiopia",
+   "file": "flags/et.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    16
+   ],
+   "palette": {
+    "red": 0.292,
+    "yellow": 0.244,
+    "green": 0.31,
+    "blue": 0.131
+   },
+   "twins": [
+    "bo",
+    "gh",
+    "lt",
+    "mm",
+    "sn"
+   ],
+   "similar": [
+    "gn",
+    "ml",
+    "ir",
+    "ec",
+    "mu",
+    "bf",
+    "tj",
+    "gm",
+    "az"
+   ],
+   "nearest": [
+    [
+     "bo",
+     66
+    ],
+    [
+     "gh",
+     63
+    ],
+    [
+     "sn",
+     63
+    ],
+    [
+     "gn",
+     54
+    ],
+    [
+     "ml",
+     53
+    ],
+    [
+     "ir",
+     49
+    ],
+    [
+     "mx",
+     49
+    ],
+    [
+     "md",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "fj",
+   "name": "Fiji",
+   "file": "flags/fj.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "E",
+   "lookalike_sets": [
+    5
+   ],
+   "palette": {
+    "red": 0.119,
+    "lightblue": 0.666,
+    "blue": 0.066,
+    "white": 0.113
+   },
+   "twins": [
+    "au",
+    "nz",
+    "tv"
+   ],
+   "similar": [
+    "bw"
+   ],
+   "nearest": [
+    [
+     "tv",
+     73
+    ],
+    [
+     "bw",
+     50
+    ],
+    [
+     "ar",
+     49
+    ],
+    [
+     "fm",
+     49
+    ],
+    [
+     "hn",
+     48
+    ],
+    [
+     "gt",
+     47
+    ],
+    [
+     "lc",
+     46
+    ],
+    [
+     "sm",
+     43
+    ]
+   ]
+  },
+  {
+   "code": "fi",
+   "name": "Finland",
+   "file": "flags/fi.svg",
+   "width": 18.0,
+   "height": 11.0,
+   "aspect": 1.6364,
+   "status": "UN member",
+   "family": "X",
+   "lookalike_sets": [
+    6
+   ],
+   "palette": {
+    "blue": 0.39,
+    "white": 0.598
+   },
+   "twins": [
+    "dk",
+    "is",
+    "no",
+    "se"
+   ],
+   "similar": [
+    "uy",
+    "ee"
+   ],
+   "nearest": [
+    [
+     "uy",
+     53
+    ],
+    [
+     "ee",
+     50
+    ],
+    [
+     "gr",
+     49
+    ],
+    [
+     "ru",
+     48
+    ],
+    [
+     "il",
+     47
+    ],
+    [
+     "th",
+     47
+    ],
+    [
+     "nl",
+     45
+    ],
+    [
+     "sl",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "fr",
+   "name": "France",
+   "file": "flags/fr.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.333,
+    "blue": 0.333,
+    "white": 0.333
+   },
+   "twins": [
+    "nl",
+    "py"
+   ],
+   "similar": [
+    "ye",
+    "lu",
+    "hu",
+    "eg",
+    "td",
+    "it",
+    "pe",
+    "ro",
+    "at",
+    "iq",
+    "ru",
+    "hr",
+    "th",
+    "mx",
+    "be"
+   ],
+   "nearest": [
+    [
+     "nl",
+     81
+    ],
+    [
+     "py",
+     72
+    ],
+    [
+     "ye",
+     70
+    ],
+    [
+     "lu",
+     64
+    ],
+    [
+     "hu",
+     62
+    ],
+    [
+     "eg",
+     61
+    ],
+    [
+     "td",
+     59
+    ],
+    [
+     "it",
+     59
+    ]
+   ]
+  },
+  {
+   "code": "ga",
+   "name": "Gabon",
+   "file": "flags/ga.svg",
+   "width": 1000.0,
+   "height": 750.0,
+   "aspect": 1.3333,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    32
+   ],
+   "palette": {
+    "yellow": 0.325,
+    "green": 0.338,
+    "lightblue": 0.338
+   },
+   "twins": [
+    "rw",
+    "sl"
+   ],
+   "similar": [
+    "gn",
+    "ml",
+    "lt",
+    "gh",
+    "az"
+   ],
+   "nearest": [
+    [
+     "gn",
+     54
+    ],
+    [
+     "ml",
+     52
+    ],
+    [
+     "lt",
+     47
+    ],
+    [
+     "sl",
+     47
+    ],
+    [
+     "gh",
+     46
+    ],
+    [
+     "az",
+     45
+    ],
+    [
+     "sn",
+     43
+    ],
+    [
+     "uz",
+     43
+    ]
+   ]
+  },
+  {
+   "code": "gm",
+   "name": "Gambia",
+   "file": "flags/gm.svg",
+   "width": 27.0,
+   "height": 18.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.338,
+    "green": 0.338,
+    "blue": 0.225,
+    "white": 0.1
+   },
+   "twins": [],
+   "similar": [
+    "hu",
+    "it",
+    "gq",
+    "ru",
+    "mx",
+    "am",
+    "ir",
+    "bg",
+    "gh",
+    "lt",
+    "nl",
+    "tj",
+    "ve",
+    "et",
+    "sl"
+   ],
+   "nearest": [
+    [
+     "hu",
+     57
+    ],
+    [
+     "it",
+     56
+    ],
+    [
+     "gq",
+     52
+    ],
+    [
+     "ru",
+     52
+    ],
+    [
+     "mx",
+     51
+    ],
+    [
+     "am",
+     50
+    ],
+    [
+     "ir",
+     50
+    ],
+    [
+     "bg",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "ge",
+   "name": "Georgia",
+   "file": "flags/ge.svg",
+   "width": 30.0,
+   "height": 20.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "X",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.36,
+    "white": 0.639
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "jp",
+     49
+    ],
+    [
+     "lr",
+     49
+    ],
+    [
+     "kr",
+     49
+    ],
+    [
+     "gb",
+     49
+    ],
+    [
+     "np",
+     48
+    ],
+    [
+     "us",
+     47
+    ],
+    [
+     "ca",
+     45
+    ],
+    [
+     "cy",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "de",
+   "name": "Germany",
+   "file": "flags/de.svg",
+   "width": 5.0,
+   "height": 3.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    26
+   ],
+   "palette": {
+    "red": 0.325,
+    "yellow": 0.325,
+    "black": 0.325
+   },
+   "twins": [
+    "be",
+    "ug"
+   ],
+   "similar": [
+    "cm",
+    "ke",
+    "lt",
+    "ye",
+    "am",
+    "mw"
+   ],
+   "nearest": [
+    [
+     "be",
+     58
+    ],
+    [
+     "cm",
+     52
+    ],
+    [
+     "ke",
+     50
+    ],
+    [
+     "lt",
+     49
+    ],
+    [
+     "ug",
+     49
+    ],
+    [
+     "ye",
+     49
+    ],
+    [
+     "am",
+     48
+    ],
+    [
+     "mz",
+     47
+    ]
+   ]
+  },
+  {
+   "code": "gh",
+   "name": "Ghana",
+   "file": "flags/gh.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    16
+   ],
+   "palette": {
+    "red": 0.325,
+    "yellow": 0.3,
+    "green": 0.339
+   },
+   "twins": [
+    "bo",
+    "et",
+    "gn",
+    "lt",
+    "ml",
+    "mm",
+    "sn"
+   ],
+   "similar": [
+    "mx",
+    "cm",
+    "be",
+    "bj",
+    "gw",
+    "hu",
+    "ir",
+    "md",
+    "bf",
+    "tj",
+    "gm",
+    "az",
+    "ga",
+    "in",
+    "bg"
+   ],
+   "nearest": [
+    [
+     "bo",
+     79
+    ],
+    [
+     "gn",
+     76
+    ],
+    [
+     "sn",
+     75
+    ],
+    [
+     "ml",
+     67
+    ],
+    [
+     "et",
+     63
+    ],
+    [
+     "mx",
+     56
+    ],
+    [
+     "cm",
+     55
+    ],
+    [
+     "be",
+     53
+    ]
+   ]
+  },
+  {
+   "code": "gr",
+   "name": "Greece",
+   "file": "flags/gr.svg",
+   "width": 27.0,
+   "height": 18.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "S",
+   "lookalike_sets": [
+    8
+   ],
+   "palette": {
+    "lightblue": 0.07,
+    "blue": 0.51,
+    "white": 0.42
+   },
+   "twins": [
+    "uy"
+   ],
+   "similar": [
+    "ni",
+    "cu",
+    "us",
+    "my"
+   ],
+   "nearest": [
+    [
+     "uy",
+     55
+    ],
+    [
+     "ni",
+     53
+    ],
+    [
+     "cu",
+     50
+    ],
+    [
+     "fi",
+     49
+    ],
+    [
+     "il",
+     49
+    ],
+    [
+     "sv",
+     48
+    ],
+    [
+     "us",
+     48
+    ],
+    [
+     "is",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "gd",
+   "name": "Grenada",
+   "file": "flags/gd.svg",
+   "width": 500.0,
+   "height": 300.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "O",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.393,
+    "orange": 0.03,
+    "yellow": 0.291,
+    "green": 0.285
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "bo",
+     49
+    ],
+    [
+     "gh",
+     49
+    ],
+    [
+     "sn",
+     49
+    ],
+    [
+     "cm",
+     47
+    ],
+    [
+     "lt",
+     46
+    ],
+    [
+     "et",
+     45
+    ],
+    [
+     "gn",
+     45
+    ],
+    [
+     "mr",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "gt",
+   "name": "Guatemala",
+   "file": "flags/gt.svg",
+   "width": 960.0,
+   "height": 600.0,
+   "aspect": 1.6,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [],
+   "palette": {
+    "lightblue": 0.667,
+    "white": 0.313
+   },
+   "twins": [
+    "ar",
+    "hn"
+   ],
+   "similar": [
+    "so",
+    "sm",
+    "lc",
+    "bw",
+    "fm",
+    "ni"
+   ],
+   "nearest": [
+    [
+     "ar",
+     82
+    ],
+    [
+     "hn",
+     72
+    ],
+    [
+     "so",
+     60
+    ],
+    [
+     "sm",
+     59
+    ],
+    [
+     "lc",
+     55
+    ],
+    [
+     "bw",
+     54
+    ],
+    [
+     "fm",
+     50
+    ],
+    [
+     "ni",
+     50
+    ]
+   ]
+  },
+  {
+   "code": "gn",
+   "name": "Guinea",
+   "file": "flags/gn.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    23
+   ],
+   "palette": {
+    "red": 0.333,
+    "yellow": 0.333,
+    "green": 0.333
+   },
+   "twins": [
+    "bo",
+    "cm",
+    "gh",
+    "ml",
+    "sn"
+   ],
+   "similar": [
+    "be",
+    "td",
+    "it",
+    "lt",
+    "ro",
+    "gw",
+    "et",
+    "ga",
+    "hu",
+    "cg",
+    "ci",
+    "ie",
+    "ad",
+    "mx"
+   ],
+   "nearest": [
+    [
+     "ml",
+     82
+    ],
+    [
+     "gh",
+     76
+    ],
+    [
+     "sn",
+     71
+    ],
+    [
+     "bo",
+     64
+    ],
+    [
+     "be",
+     61
+    ],
+    [
+     "td",
+     58
+    ],
+    [
+     "it",
+     58
+    ],
+    [
+     "lt",
+     58
+    ]
+   ]
+  },
+  {
+   "code": "gw",
+   "name": "Guinea-Bissau",
+   "file": "flags/gw.svg",
+   "width": 12.0,
+   "height": 6.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "B",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.317,
+    "yellow": 0.333,
+    "green": 0.333
+   },
+   "twins": [],
+   "similar": [
+    "gn",
+    "ml",
+    "gh",
+    "mm",
+    "cg",
+    "sn",
+    "bo",
+    "bj"
+   ],
+   "nearest": [
+    [
+     "gn",
+     55
+    ],
+    [
+     "ml",
+     54
+    ],
+    [
+     "gh",
+     52
+    ],
+    [
+     "mm",
+     52
+    ],
+    [
+     "cg",
+     52
+    ],
+    [
+     "sn",
+     52
+    ],
+    [
+     "bo",
+     50
+    ],
+    [
+     "lt",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "gy",
+   "name": "Guyana",
+   "file": "flags/gy.svg",
+   "width": 100.0,
+   "height": 60.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.209,
+    "yellow": 0.189,
+    "green": 0.497,
+    "white": 0.064,
+    "black": 0.034
+   },
+   "twins": [],
+   "similar": [
+    "st",
+    "jo",
+    "vu",
+    "zw"
+   ],
+   "nearest": [
+    [
+     "st",
+     49
+    ],
+    [
+     "tg",
+     49
+    ],
+    [
+     "jo",
+     45
+    ],
+    [
+     "vu",
+     45
+    ],
+    [
+     "sr",
+     44
+    ],
+    [
+     "zw",
+     44
+    ],
+    [
+     "gn",
+     43
+    ],
+    [
+     "bj",
+     42
+    ]
+   ]
+  },
+  {
+   "code": "ht",
+   "name": "Haiti",
+   "file": "flags/ht.svg",
+   "width": 1000.0,
+   "height": 600.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    12
+   ],
+   "palette": {
+    "red": 0.421,
+    "green": 0.034,
+    "blue": 0.433,
+    "white": 0.092
+   },
+   "twins": [
+    "li"
+   ],
+   "similar": [
+    "kh",
+    "hr",
+    "la",
+    "md",
+    "py",
+    "ad",
+    "bz",
+    "sz",
+    "sk"
+   ],
+   "nearest": [
+    [
+     "kh",
+     53
+    ],
+    [
+     "hr",
+     53
+    ],
+    [
+     "la",
+     51
+    ],
+    [
+     "md",
+     51
+    ],
+    [
+     "py",
+     51
+    ],
+    [
+     "ad",
+     50
+    ],
+    [
+     "bz",
+     50
+    ],
+    [
+     "li",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "hn",
+   "name": "Honduras",
+   "file": "flags/hn.svg",
+   "width": 72.0,
+   "height": 36.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    14
+   ],
+   "palette": {
+    "lightblue": 0.684,
+    "white": 0.316
+   },
+   "twins": [
+    "ar",
+    "sv",
+    "gt",
+    "ni"
+   ],
+   "similar": [
+    "bw",
+    "sm",
+    "lc",
+    "kz",
+    "lu"
+   ],
+   "nearest": [
+    [
+     "ar",
+     76
+    ],
+    [
+     "gt",
+     72
+    ],
+    [
+     "bw",
+     56
+    ],
+    [
+     "sm",
+     56
+    ],
+    [
+     "lc",
+     55
+    ],
+    [
+     "kz",
+     53
+    ],
+    [
+     "lu",
+     49
+    ],
+    [
+     "fm",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "hu",
+   "name": "Hungary",
+   "file": "flags/hu.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    25
+   ],
+   "palette": {
+    "red": 0.325,
+    "green": 0.325,
+    "white": 0.338
+   },
+   "twins": [
+    "bg",
+    "ir",
+    "it",
+    "mx",
+    "tj"
+   ],
+   "similar": [
+    "ye",
+    "lu",
+    "nl",
+    "fr",
+    "ie",
+    "kw",
+    "at",
+    "ci",
+    "eg",
+    "gm",
+    "gq",
+    "in",
+    "iq",
+    "pe",
+    "mg"
+   ],
+   "nearest": [
+    [
+     "it",
+     80
+    ],
+    [
+     "mx",
+     69
+    ],
+    [
+     "ir",
+     68
+    ],
+    [
+     "ye",
+     67
+    ],
+    [
+     "lu",
+     65
+    ],
+    [
+     "nl",
+     64
+    ],
+    [
+     "tj",
+     64
+    ],
+    [
+     "bg",
+     63
+    ]
+   ]
+  },
+  {
+   "code": "is",
+   "name": "Iceland",
+   "file": "flags/is.svg",
+   "width": 25.0,
+   "height": 18.0,
+   "aspect": 1.3889,
+   "status": "UN member",
+   "family": "X",
+   "lookalike_sets": [
+    6
+   ],
+   "palette": {
+    "red": 0.168,
+    "blue": 0.646,
+    "white": 0.161
+   },
+   "twins": [
+    "dk",
+    "fi",
+    "no",
+    "se"
+   ],
+   "similar": [
+    "cv",
+    "ni",
+    "sv",
+    "do"
+   ],
+   "nearest": [
+    [
+     "se",
+     58
+    ],
+    [
+     "cv",
+     56
+    ],
+    [
+     "ni",
+     52
+    ],
+    [
+     "sv",
+     50
+    ],
+    [
+     "au",
+     49
+    ],
+    [
+     "bz",
+     48
+    ],
+    [
+     "xk",
+     48
+    ],
+    [
+     "cu",
+     47
+    ]
+   ]
+  },
+  {
+   "code": "in",
+   "name": "India",
+   "file": "flags/in.svg",
+   "width": 90.0,
+   "height": 60.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    24
+   ],
+   "palette": {
+    "orange": 0.338,
+    "green": 0.338,
+    "white": 0.293
+   },
+   "twins": [
+    "ci",
+    "ie",
+    "ne"
+   ],
+   "similar": [
+    "mx",
+    "ir",
+    "tj",
+    "hu",
+    "it",
+    "gq",
+    "bo",
+    "eg",
+    "gh",
+    "ls",
+    "sy",
+    "iq"
+   ],
+   "nearest": [
+    [
+     "ne",
+     70
+    ],
+    [
+     "ci",
+     67
+    ],
+    [
+     "ie",
+     67
+    ],
+    [
+     "mx",
+     64
+    ],
+    [
+     "ir",
+     58
+    ],
+    [
+     "tj",
+     57
+    ],
+    [
+     "hu",
+     55
+    ],
+    [
+     "it",
+     52
+    ]
+   ]
+  },
+  {
+   "code": "id",
+   "name": "Indonesia",
+   "file": "flags/id.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    1
+   ],
+   "palette": {
+    "red": 0.5,
+    "white": 0.5
+   },
+   "twins": [
+    "mt",
+    "mc",
+    "pl",
+    "sg"
+   ],
+   "similar": [
+    "cl",
+    "lb"
+   ],
+   "nearest": [
+    [
+     "mc",
+     82
+    ],
+    [
+     "pl",
+     78
+    ],
+    [
+     "mt",
+     66
+    ],
+    [
+     "sg",
+     65
+    ],
+    [
+     "cl",
+     56
+    ],
+    [
+     "lb",
+     46
+    ],
+    [
+     "bh",
+     45
+    ],
+    [
+     "cz",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "ir",
+   "name": "Iran",
+   "file": "flags/ir.svg",
+   "width": 630.0,
+   "height": 360.0,
+   "aspect": 1.75,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    25
+   ],
+   "palette": {
+    "red": 0.314,
+    "green": 0.314,
+    "white": 0.358
+   },
+   "twins": [
+    "bg",
+    "gq",
+    "hu",
+    "it",
+    "mx",
+    "tj"
+   ],
+   "similar": [
+    "ci",
+    "ie",
+    "in",
+    "ne",
+    "kw",
+    "mg",
+    "eg",
+    "ls",
+    "lu",
+    "ye",
+    "bo",
+    "gm",
+    "gh",
+    "sn",
+    "et"
+   ],
+   "nearest": [
+    [
+     "tj",
+     77
+    ],
+    [
+     "it",
+     74
+    ],
+    [
+     "hu",
+     68
+    ],
+    [
+     "gq",
+     65
+    ],
+    [
+     "mx",
+     64
+    ],
+    [
+     "ci",
+     59
+    ],
+    [
+     "ie",
+     59
+    ],
+    [
+     "bg",
+     58
+    ]
+   ]
+  },
+  {
+   "code": "iq",
+   "name": "Iraq",
+   "file": "flags/iq.svg",
+   "width": 11880.0,
+   "height": 7920.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    18
+   ],
+   "palette": {
+    "red": 0.338,
+    "white": 0.302,
+    "black": 0.338
+   },
+   "twins": [
+    "eg",
+    "sy",
+    "ye"
+   ],
+   "similar": [
+    "mx",
+    "sd",
+    "fr",
+    "hu",
+    "py",
+    "ao",
+    "nl",
+    "lb",
+    "lu",
+    "at",
+    "hr",
+    "ir",
+    "tj",
+    "in"
+   ],
+   "nearest": [
+    [
+     "eg",
+     90
+    ],
+    [
+     "ye",
+     85
+    ],
+    [
+     "mx",
+     62
+    ],
+    [
+     "sd",
+     61
+    ],
+    [
+     "fr",
+     57
+    ],
+    [
+     "hu",
+     55
+    ],
+    [
+     "py",
+     54
+    ],
+    [
+     "ao",
+     53
+    ]
+   ]
+  },
+  {
+   "code": "ie",
+   "name": "Ireland",
+   "file": "flags/ie.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    2
+   ],
+   "palette": {
+    "orange": 0.333,
+    "green": 0.333,
+    "white": 0.333
+   },
+   "twins": [
+    "ci",
+    "in",
+    "it",
+    "mx",
+    "ne"
+   ],
+   "similar": [
+    "hu",
+    "ir",
+    "ng",
+    "tj",
+    "sl",
+    "fr",
+    "gn"
+   ],
+   "nearest": [
+    [
+     "ci",
+     89
+    ],
+    [
+     "it",
+     70
+    ],
+    [
+     "in",
+     67
+    ],
+    [
+     "ne",
+     64
+    ],
+    [
+     "hu",
+     62
+    ],
+    [
+     "ir",
+     59
+    ],
+    [
+     "ng",
+     59
+    ],
+    [
+     "tj",
+     52
+    ]
+   ]
+  },
+  {
+   "code": "il",
+   "name": "Israel",
+   "file": "flags/il.svg",
+   "width": 1100.0,
+   "height": 800.0,
+   "aspect": 1.375,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "lightblue": 0.036,
+    "blue": 0.335,
+    "white": 0.629
+   },
+   "twins": [],
+   "similar": [
+    "uy",
+    "sv",
+    "ni"
+   ],
+   "nearest": [
+    [
+     "uy",
+     59
+    ],
+    [
+     "gr",
+     49
+    ],
+    [
+     "sv",
+     48
+    ],
+    [
+     "ni",
+     48
+    ],
+    [
+     "fi",
+     47
+    ],
+    [
+     "ls",
+     42
+    ],
+    [
+     "kr",
+     42
+    ],
+    [
+     "cu",
+     41
+    ]
+   ]
+  },
+  {
+   "code": "it",
+   "name": "Italy",
+   "file": "flags/it.svg",
+   "width": 3.0,
+   "height": 2.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    2
+   ],
+   "palette": {
+    "red": 0.333,
+    "green": 0.333,
+    "white": 0.333
+   },
+   "twins": [
+    "ci",
+    "hu",
+    "ir",
+    "ie",
+    "mx",
+    "tj"
+   ],
+   "similar": [
+    "kw",
+    "bg",
+    "fr",
+    "gq",
+    "gn",
+    "ye",
+    "lu",
+    "ml",
+    "ng",
+    "gm",
+    "nl",
+    "pe",
+    "mg",
+    "ne",
+    "at"
+   ],
+   "nearest": [
+    [
+     "hu",
+     80
+    ],
+    [
+     "ir",
+     74
+    ],
+    [
+     "ie",
+     70
+    ],
+    [
+     "ci",
+     67
+    ],
+    [
+     "mx",
+     67
+    ],
+    [
+     "tj",
+     64
+    ],
+    [
+     "kw",
+     61
+    ],
+    [
+     "bg",
+     60
+    ]
+   ]
+  },
+  {
+   "code": "jm",
+   "name": "Jamaica",
+   "file": "flags/jm.svg",
+   "width": 12.0,
+   "height": 6.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "X",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.34,
+    "green": 0.333,
+    "black": 0.327
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "tg",
+     41
+    ],
+    [
+     "zw",
+     41
+    ],
+    [
+     "mz",
+     40
+    ],
+    [
+     "st",
+     40
+    ],
+    [
+     "vu",
+     40
+    ],
+    [
+     "gy",
+     39
+    ],
+    [
+     "ug",
+     39
+    ],
+    [
+     "af",
+     38
+    ]
+   ]
+  },
+  {
+   "code": "jp",
+   "name": "Japan",
+   "file": "flags/jp.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    9
+   ],
+   "palette": {
+    "red": 0.185,
+    "white": 0.811
+   },
+   "twins": [
+    "bd",
+    "pw"
+   ],
+   "similar": [
+    "cy",
+    "kr"
+   ],
+   "nearest": [
+    [
+     "cy",
+     67
+    ],
+    [
+     "kr",
+     59
+    ],
+    [
+     "ge",
+     49
+    ],
+    [
+     "fi",
+     43
+    ],
+    [
+     "np",
+     43
+    ],
+    [
+     "sm",
+     41
+    ],
+    [
+     "ca",
+     40
+    ],
+    [
+     "sg",
+     39
+    ]
+   ]
+  },
+  {
+   "code": "jo",
+   "name": "Jordan",
+   "file": "flags/jo.svg",
+   "width": 10080.0,
+   "height": 5040.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [
+    19
+   ],
+   "palette": {
+    "red": 0.242,
+    "green": 0.281,
+    "white": 0.193,
+    "black": 0.279
+   },
+   "twins": [
+    "kw",
+    "ps",
+    "sd",
+    "ae"
+   ],
+   "similar": [
+    "ss",
+    "af",
+    "sy",
+    "ke",
+    "vu",
+    "mz",
+    "gy",
+    "gq"
+   ],
+   "nearest": [
+    [
+     "ps",
+     70
+    ],
+    [
+     "ae",
+     68
+    ],
+    [
+     "kw",
+     58
+    ],
+    [
+     "ss",
+     56
+    ],
+    [
+     "af",
+     55
+    ],
+    [
+     "sy",
+     54
+    ],
+    [
+     "ke",
+     53
+    ],
+    [
+     "sd",
+     53
+    ]
+   ]
+  },
+  {
+   "code": "kz",
+   "name": "Kazakhstan",
+   "file": "flags/kz.svg",
+   "width": 1000.0,
+   "height": 500.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.06,
+    "green": 0.059,
+    "lightblue": 0.881
+   },
+   "twins": [],
+   "similar": [
+    "lc",
+    "hn",
+    "fm",
+    "so"
+   ],
+   "nearest": [
+    [
+     "lc",
+     55
+    ],
+    [
+     "hn",
+     53
+    ],
+    [
+     "fm",
+     52
+    ],
+    [
+     "so",
+     52
+    ],
+    [
+     "ar",
+     49
+    ],
+    [
+     "gt",
+     49
+    ],
+    [
+     "bw",
+     48
+    ],
+    [
+     "sm",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "ke",
+   "name": "Kenya",
+   "file": "flags/ke.svg",
+   "width": 240.0,
+   "height": 160.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    17
+   ],
+   "palette": {
+    "red": 0.292,
+    "green": 0.29,
+    "white": 0.102,
+    "black": 0.301
+   },
+   "twins": [
+    "af",
+    "mw",
+    "ss"
+   ],
+   "similar": [
+    "jo",
+    "sy",
+    "de",
+    "ps",
+    "sr",
+    "ae",
+    "az",
+    "ir",
+    "tj",
+    "ly",
+    "hu",
+    "eg",
+    "ye",
+    "bg",
+    "gh"
+   ],
+   "nearest": [
+    [
+     "af",
+     69
+    ],
+    [
+     "mw",
+     62
+    ],
+    [
+     "ss",
+     56
+    ],
+    [
+     "jo",
+     53
+    ],
+    [
+     "sy",
+     51
+    ],
+    [
+     "de",
+     50
+    ],
+    [
+     "ps",
+     50
+    ],
+    [
+     "sr",
+     50
+    ]
+   ]
+  },
+  {
+   "code": "ki",
+   "name": "Kiribati",
+   "file": "flags/ki.svg",
+   "width": 600.0,
+   "height": 300.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "O",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.444,
+    "yellow": 0.065,
+    "blue": 0.215,
+    "white": 0.236
+   },
+   "twins": [],
+   "similar": [
+    "cl",
+    "no",
+    "my",
+    "us",
+    "ag",
+    "np"
+   ],
+   "nearest": [
+    [
+     "cl",
+     53
+    ],
+    [
+     "no",
+     52
+    ],
+    [
+     "my",
+     50
+    ],
+    [
+     "us",
+     50
+    ],
+    [
+     "cz",
+     49
+    ],
+    [
+     "lr",
+     49
+    ],
+    [
+     "ph",
+     49
+    ],
+    [
+     "rs",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "xk",
+   "name": "Kosovo",
+   "file": "flags/xk.svg",
+   "width": 840.0,
+   "height": 600.0,
+   "aspect": 1.4,
+   "status": "partially recognised",
+   "family": "C",
+   "lookalike_sets": [
+    36,
+    37
+   ],
+   "palette": {
+    "yellow": 0.1,
+    "blue": 0.866
+   },
+   "twins": [
+    "ba",
+    "cy"
+   ],
+   "similar": [
+    "nr",
+    "cv",
+    "mh",
+    "bz"
+   ],
+   "nearest": [
+    [
+     "nr",
+     58
+    ],
+    [
+     "cv",
+     54
+    ],
+    [
+     "mh",
+     53
+    ],
+    [
+     "sv",
+     48
+    ],
+    [
+     "is",
+     48
+    ],
+    [
+     "se",
+     47
+    ],
+    [
+     "au",
+     46
+    ],
+    [
+     "bb",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "kw",
+   "name": "Kuwait",
+   "file": "flags/kw.svg",
+   "width": 12.0,
+   "height": 6.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [
+    19
+   ],
+   "palette": {
+    "red": 0.294,
+    "green": 0.296,
+    "white": 0.244,
+    "black": 0.165
+   },
+   "twins": [
+    "jo",
+    "ps",
+    "sd",
+    "ae"
+   ],
+   "similar": [
+    "gq",
+    "hu",
+    "it",
+    "ir",
+    "mx",
+    "tj",
+    "ye",
+    "vu",
+    "ss"
+   ],
+   "nearest": [
+    [
+     "sd",
+     63
+    ],
+    [
+     "gq",
+     61
+    ],
+    [
+     "hu",
+     61
+    ],
+    [
+     "it",
+     61
+    ],
+    [
+     "ps",
+     59
+    ],
+    [
+     "jo",
+     58
+    ],
+    [
+     "ir",
+     56
+    ],
+    [
+     "ae",
+     56
+    ]
+   ]
+  },
+  {
+   "code": "kg",
+   "name": "Kyrgyzstan",
+   "file": "flags/kg.svg",
+   "width": 550.469,
+   "height": 330.281,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.883,
+    "orange": 0.059,
+    "yellow": 0.058
+   },
+   "twins": [
+    "al",
+    "tn",
+    "vn"
+   ],
+   "similar": [
+    "me",
+    "ch",
+    "ma",
+    "tr",
+    "cn",
+    "mk"
+   ],
+   "nearest": [
+    [
+     "vn",
+     88
+    ],
+    [
+     "al",
+     74
+    ],
+    [
+     "tn",
+     73
+    ],
+    [
+     "me",
+     66
+    ],
+    [
+     "ch",
+     61
+    ],
+    [
+     "ma",
+     59
+    ],
+    [
+     "tr",
+     59
+    ],
+    [
+     "cn",
+     53
+    ]
+   ]
+  },
+  {
+   "code": "la",
+   "name": "Laos",
+   "file": "flags/la.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    30
+   ],
+   "palette": {
+    "red": 0.5,
+    "blue": 0.415,
+    "white": 0.082
+   },
+   "twins": [
+    "kh",
+    "kp"
+   ],
+   "similar": [
+    "ht",
+    "lb",
+    "sz",
+    "th"
+   ],
+   "nearest": [
+    [
+     "kh",
+     53
+    ],
+    [
+     "ht",
+     51
+    ],
+    [
+     "lb",
+     49
+    ],
+    [
+     "mn",
+     48
+    ],
+    [
+     "sz",
+     46
+    ],
+    [
+     "kp",
+     46
+    ],
+    [
+     "no",
+     46
+    ],
+    [
+     "bz",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "lv",
+   "name": "Latvia",
+   "file": "flags/lv.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    21
+   ],
+   "palette": {
+    "maroon": 0.8,
+    "white": 0.2
+   },
+   "twins": [
+    "at",
+    "lb"
+   ],
+   "similar": [],
+   "nearest": [
+    [
+     "qa",
+     49
+    ],
+    [
+     "dk",
+     45
+    ],
+    [
+     "at",
+     38
+    ],
+    [
+     "do",
+     38
+    ],
+    [
+     "no",
+     36
+    ],
+    [
+     "iq",
+     32
+    ],
+    [
+     "lb",
+     32
+    ],
+    [
+     "us",
+     32
+    ]
+   ]
+  },
+  {
+   "code": "lb",
+   "name": "Lebanon",
+   "file": "flags/lb.svg",
+   "width": 2880.0,
+   "height": 1920.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    21
+   ],
+   "palette": {
+    "red": 0.5,
+    "green": 0.071,
+    "white": 0.429
+   },
+   "twins": [
+    "at",
+    "lv"
+   ],
+   "similar": [
+    "ca",
+    "pe",
+    "tj",
+    "ir",
+    "iq",
+    "la",
+    "mc",
+    "eg",
+    "pl",
+    "id",
+    "hr",
+    "hu",
+    "py"
+   ],
+   "nearest": [
+    [
+     "at",
+     56
+    ],
+    [
+     "ca",
+     56
+    ],
+    [
+     "pe",
+     56
+    ],
+    [
+     "tj",
+     54
+    ],
+    [
+     "ir",
+     49
+    ],
+    [
+     "iq",
+     49
+    ],
+    [
+     "la",
+     49
+    ],
+    [
+     "lr",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "ls",
+   "name": "Lesotho",
+   "file": "flags/ls.svg",
+   "width": 84000.0,
+   "height": 56000.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "green": 0.3,
+    "blue": 0.3,
+    "white": 0.366,
+    "black": 0.034
+   },
+   "twins": [
+    "sl",
+    "uz"
+   ],
+   "similar": [
+    "ir",
+    "tj",
+    "hu",
+    "py",
+    "ni",
+    "sv",
+    "nl",
+    "ee",
+    "in",
+    "ne",
+    "hr",
+    "sy"
+   ],
+   "nearest": [
+    [
+     "uz",
+     67
+    ],
+    [
+     "sl",
+     64
+    ],
+    [
+     "ir",
+     52
+    ],
+    [
+     "tj",
+     52
+    ],
+    [
+     "hu",
+     48
+    ],
+    [
+     "it",
+     48
+    ],
+    [
+     "py",
+     48
+    ],
+    [
+     "ni",
+     47
+    ]
+   ]
+  },
+  {
+   "code": "lr",
+   "name": "Liberia",
+   "file": "flags/lr.svg",
+   "width": 209.0,
+   "height": 110.0,
+   "aspect": 1.9,
+   "status": "UN member",
+   "family": "S",
+   "lookalike_sets": [
+    7
+   ],
+   "palette": {
+    "red": 0.462,
+    "blue": 0.096,
+    "white": 0.43
+   },
+   "twins": [
+    "my",
+    "us"
+   ],
+   "similar": [
+    "gb",
+    "np",
+    "th",
+    "cl",
+    "uy"
+   ],
+   "nearest": [
+    [
+     "us",
+     59
+    ],
+    [
+     "my",
+     55
+    ],
+    [
+     "gb",
+     52
+    ],
+    [
+     "np",
+     51
+    ],
+    [
+     "th",
+     50
+    ],
+    [
+     "ge",
+     49
+    ],
+    [
+     "ki",
+     49
+    ],
+    [
+     "lb",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "ly",
+   "name": "Libya",
+   "file": "flags/ly.svg",
+   "width": 960.0,
+   "height": 480.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.25,
+    "green": 0.25,
+    "black": 0.49
+   },
+   "twins": [],
+   "similar": [
+    "ke",
+    "ao",
+    "tj"
+   ],
+   "nearest": [
+    [
+     "vu",
+     48
+    ],
+    [
+     "ke",
+     47
+    ],
+    [
+     "ao",
+     46
+    ],
+    [
+     "af",
+     45
+    ],
+    [
+     "pg",
+     44
+    ],
+    [
+     "tj",
+     44
+    ],
+    [
+     "ir",
+     43
+    ],
+    [
+     "jo",
+     43
+    ]
+   ]
+  },
+  {
+   "code": "li",
+   "name": "Liechtenstein",
+   "file": "flags/li.svg",
+   "width": 1000.0,
+   "height": 600.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    12
+   ],
+   "palette": {
+    "red": 0.5,
+    "blue": 0.459
+   },
+   "twins": [
+    "ht"
+   ],
+   "similar": [
+    "ws",
+    "ph",
+    "cl",
+    "tw",
+    "sg"
+   ],
+   "nearest": [
+    [
+     "ws",
+     57
+    ],
+    [
+     "ph",
+     56
+    ],
+    [
+     "cl",
+     52
+    ],
+    [
+     "tw",
+     50
+    ],
+    [
+     "ht",
+     49
+    ],
+    [
+     "mn",
+     49
+    ],
+    [
+     "ki",
+     45
+    ],
+    [
+     "sg",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "lt",
+   "name": "Lithuania",
+   "file": "flags/lt.svg",
+   "width": 1000.0,
+   "height": 600.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    16
+   ],
+   "palette": {
+    "red": 0.325,
+    "yellow": 0.338,
+    "green": 0.325
+   },
+   "twins": [
+    "bo",
+    "et",
+    "gh",
+    "mm"
+   ],
+   "similar": [
+    "gn",
+    "ml",
+    "bg",
+    "am",
+    "hu",
+    "cm",
+    "ve",
+    "de",
+    "ga",
+    "gm",
+    "ir"
+   ],
+   "nearest": [
+    [
+     "mm",
+     62
+    ],
+    [
+     "gn",
+     58
+    ],
+    [
+     "ml",
+     58
+    ],
+    [
+     "bg",
+     57
+    ],
+    [
+     "am",
+     55
+    ],
+    [
+     "gh",
+     52
+    ],
+    [
+     "hu",
+     52
+    ],
+    [
+     "cm",
+     51
+    ]
+   ]
+  },
+  {
+   "code": "lu",
+   "name": "Luxembourg",
+   "file": "flags/lu.svg",
+   "width": 1000.0,
+   "height": 600.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    3
+   ],
+   "palette": {
+    "red": 0.338,
+    "lightblue": 0.338,
+    "white": 0.325
+   },
+   "twins": [
+    "hr",
+    "nl",
+    "py"
+   ],
+   "similar": [
+    "hu",
+    "fr",
+    "ye",
+    "it",
+    "at",
+    "bg",
+    "pe",
+    "eg",
+    "ir",
+    "ru",
+    "ar",
+    "hn",
+    "iq",
+    "tj"
+   ],
+   "nearest": [
+    [
+     "nl",
+     67
+    ],
+    [
+     "hu",
+     65
+    ],
+    [
+     "fr",
+     64
+    ],
+    [
+     "ye",
+     62
+    ],
+    [
+     "py",
+     58
+    ],
+    [
+     "it",
+     57
+    ],
+    [
+     "at",
+     56
+    ],
+    [
+     "bg",
+     54
+    ]
+   ]
+  },
+  {
+   "code": "mg",
+   "name": "Madagascar",
+   "file": "flags/mg.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "B",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.333,
+    "green": 0.333,
+    "white": 0.333
+   },
+   "twins": [],
+   "similar": [
+    "bg",
+    "hu",
+    "it",
+    "ir",
+    "mx",
+    "tj",
+    "bh",
+    "bj"
+   ],
+   "nearest": [
+    [
+     "bg",
+     54
+    ],
+    [
+     "hu",
+     54
+    ],
+    [
+     "it",
+     54
+    ],
+    [
+     "ir",
+     53
+    ],
+    [
+     "mx",
+     52
+    ],
+    [
+     "tj",
+     51
+    ],
+    [
+     "bh",
+     48
+    ],
+    [
+     "gq",
+     47
+    ]
+   ]
+  },
+  {
+   "code": "mw",
+   "name": "Malawi",
+   "file": "flags/mw.svg",
+   "width": 450.0,
+   "height": 300.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    17
+   ],
+   "palette": {
+    "red": 0.367,
+    "maroon": 0.039,
+    "green": 0.338,
+    "black": 0.257
+   },
+   "twins": [
+    "ke",
+    "ss"
+   ],
+   "similar": [
+    "af",
+    "de",
+    "sr"
+   ],
+   "nearest": [
+    [
+     "ke",
+     62
+    ],
+    [
+     "af",
+     61
+    ],
+    [
+     "vu",
+     48
+    ],
+    [
+     "ps",
+     46
+    ],
+    [
+     "ss",
+     46
+    ],
+    [
+     "de",
+     45
+    ],
+    [
+     "jo",
+     44
+    ],
+    [
+     "sr",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "my",
+   "name": "Malaysia",
+   "file": "flags/my.svg",
+   "width": 13440.0,
+   "height": 6720.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "S",
+   "lookalike_sets": [
+    7
+   ],
+   "palette": {
+    "red": 0.35,
+    "yellow": 0.038,
+    "blue": 0.243,
+    "white": 0.362
+   },
+   "twins": [
+    "lr",
+    "us"
+   ],
+   "similar": [
+    "gb",
+    "th",
+    "ki",
+    "gr",
+    "uy"
+   ],
+   "nearest": [
+    [
+     "us",
+     56
+    ],
+    [
+     "lr",
+     55
+    ],
+    [
+     "gb",
+     54
+    ],
+    [
+     "th",
+     52
+    ],
+    [
+     "ki",
+     50
+    ],
+    [
+     "rs",
+     49
+    ],
+    [
+     "np",
+     48
+    ],
+    [
+     "cr",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "mv",
+   "name": "Maldives",
+   "file": "flags/mv.svg",
+   "width": 720.0,
+   "height": 480.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.667,
+    "green": 0.32
+   },
+   "twins": [],
+   "similar": [
+    "ma",
+    "tn"
+   ],
+   "nearest": [
+    [
+     "ma",
+     49
+    ],
+    [
+     "mr",
+     47
+    ],
+    [
+     "lb",
+     46
+    ],
+    [
+     "tn",
+     45
+    ],
+    [
+     "at",
+     44
+    ],
+    [
+     "dk",
+     44
+    ],
+    [
+     "gd",
+     44
+    ],
+    [
+     "pt",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "ml",
+   "name": "Mali",
+   "file": "flags/ml.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    23
+   ],
+   "palette": {
+    "red": 0.333,
+    "yellow": 0.333,
+    "green": 0.333
+   },
+   "twins": [
+    "cm",
+    "gh",
+    "gn",
+    "sn"
+   ],
+   "similar": [
+    "bo",
+    "lt",
+    "be",
+    "it",
+    "ro",
+    "td",
+    "gw",
+    "et",
+    "ga",
+    "cg",
+    "hu",
+    "mm"
+   ],
+   "nearest": [
+    [
+     "gn",
+     82
+    ],
+    [
+     "sn",
+     68
+    ],
+    [
+     "gh",
+     67
+    ],
+    [
+     "bo",
+     59
+    ],
+    [
+     "lt",
+     58
+    ],
+    [
+     "be",
+     57
+    ],
+    [
+     "it",
+     57
+    ],
+    [
+     "ro",
+     55
+    ]
+   ]
+  },
+  {
+   "code": "mt",
+   "name": "Malta",
+   "file": "flags/mt.svg",
+   "width": 82944.0,
+   "height": 55296.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.5,
+    "white": 0.497
+   },
+   "twins": [
+    "id",
+    "mc",
+    "pl",
+    "sg"
+   ],
+   "similar": [
+    "cl",
+    "bh"
+   ],
+   "nearest": [
+    [
+     "mc",
+     81
+    ],
+    [
+     "pl",
+     77
+    ],
+    [
+     "sg",
+     75
+    ],
+    [
+     "id",
+     66
+    ],
+    [
+     "cl",
+     58
+    ],
+    [
+     "bh",
+     51
+    ],
+    [
+     "cz",
+     49
+    ],
+    [
+     "om",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "mh",
+   "name": "Marshall Islands",
+   "file": "flags/mh.svg",
+   "width": 475.0,
+   "height": 250.0,
+   "aspect": 1.9,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [],
+   "palette": {
+    "orange": 0.098,
+    "blue": 0.732,
+    "white": 0.133
+   },
+   "twins": [],
+   "similar": [
+    "cv",
+    "xk",
+    "au",
+    "nz",
+    "cd"
+   ],
+   "nearest": [
+    [
+     "cv",
+     54
+    ],
+    [
+     "xk",
+     53
+    ],
+    [
+     "au",
+     52
+    ],
+    [
+     "nz",
+     51
+    ],
+    [
+     "nr",
+     48
+    ],
+    [
+     "sv",
+     47
+    ],
+    [
+     "is",
+     47
+    ],
+    [
+     "cd",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "mr",
+   "name": "Mauritania",
+   "file": "flags/mr.svg",
+   "width": 3000.0,
+   "height": 2000.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.4,
+    "yellow": 0.05,
+    "green": 0.55
+   },
+   "twins": [],
+   "similar": [
+    "sr",
+    "bf"
+   ],
+   "nearest": [
+    [
+     "sr",
+     48
+    ],
+    [
+     "bi",
+     47
+    ],
+    [
+     "mv",
+     47
+    ],
+    [
+     "gd",
+     45
+    ],
+    [
+     "bf",
+     44
+    ],
+    [
+     "st",
+     44
+    ],
+    [
+     "tg",
+     44
+    ],
+    [
+     "gy",
+     42
+    ]
+   ]
+  },
+  {
+   "code": "mu",
+   "name": "Mauritius",
+   "file": "flags/mu.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.25,
+    "yellow": 0.25,
+    "green": 0.25,
+    "blue": 0.237
+   },
+   "twins": [],
+   "similar": [
+    "co",
+    "ec",
+    "et"
+   ],
+   "nearest": [
+    [
+     "co",
+     60
+    ],
+    [
+     "ec",
+     49
+    ],
+    [
+     "et",
+     48
+    ],
+    [
+     "km",
+     45
+    ],
+    [
+     "gw",
+     44
+    ],
+    [
+     "cf",
+     43
+    ],
+    [
+     "gh",
+     43
+    ],
+    [
+     "vc",
+     43
+    ]
+   ]
+  },
+  {
+   "code": "mx",
+   "name": "Mexico",
+   "file": "flags/mx.svg",
+   "width": 980.0,
+   "height": 560.0,
+   "aspect": 1.75,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    2
+   ],
+   "palette": {
+    "red": 0.333,
+    "green": 0.337,
+    "white": 0.298
+   },
+   "twins": [
+    "ci",
+    "hu",
+    "ir",
+    "ie",
+    "it",
+    "tj"
+   ],
+   "similar": [
+    "in",
+    "iq",
+    "eg",
+    "bo",
+    "gh",
+    "sn",
+    "gq",
+    "kw",
+    "mg",
+    "gm",
+    "ne",
+    "ye",
+    "bf",
+    "fr",
+    "dz"
+   ],
+   "nearest": [
+    [
+     "hu",
+     69
+    ],
+    [
+     "it",
+     67
+    ],
+    [
+     "in",
+     64
+    ],
+    [
+     "ir",
+     64
+    ],
+    [
+     "tj",
+     63
+    ],
+    [
+     "iq",
+     62
+    ],
+    [
+     "eg",
+     61
+    ],
+    [
+     "bo",
+     56
+    ]
+   ]
+  },
+  {
+   "code": "fm",
+   "name": "Micronesia",
+   "file": "flags/fm.svg",
+   "width": 38.0,
+   "height": 20.0,
+   "aspect": 1.9,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    28
+   ],
+   "palette": {
+    "lightblue": 0.975
+   },
+   "twins": [
+    "so"
+   ],
+   "similar": [
+    "lc",
+    "bw",
+    "ar",
+    "kz",
+    "gt",
+    "pw"
+   ],
+   "nearest": [
+    [
+     "lc",
+     58
+    ],
+    [
+     "so",
+     58
+    ],
+    [
+     "bw",
+     57
+    ],
+    [
+     "ar",
+     53
+    ],
+    [
+     "kz",
+     52
+    ],
+    [
+     "gt",
+     50
+    ],
+    [
+     "fj",
+     49
+    ],
+    [
+     "hn",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "md",
+   "name": "Moldova",
+   "file": "flags/md.svg",
+   "width": 1800.0,
+   "height": 900.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    0
+   ],
+   "palette": {
+    "red": 0.34,
+    "yellow": 0.274,
+    "blue": 0.338
+   },
+   "twins": [
+    "ad",
+    "td",
+    "ro"
+   ],
+   "similar": [
+    "bb",
+    "py",
+    "ht",
+    "hr",
+    "gh",
+    "ve",
+    "sn"
+   ],
+   "nearest": [
+    [
+     "ad",
+     73
+    ],
+    [
+     "ro",
+     67
+    ],
+    [
+     "td",
+     64
+    ],
+    [
+     "bb",
+     53
+    ],
+    [
+     "py",
+     53
+    ],
+    [
+     "ht",
+     51
+    ],
+    [
+     "hr",
+     50
+    ],
+    [
+     "gh",
+     50
+    ]
+   ]
+  },
+  {
+   "code": "mc",
+   "name": "Monaco",
+   "file": "flags/mc.svg",
+   "width": 1000.0,
+   "height": 800.0,
+   "aspect": 1.25,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    1
+   ],
+   "palette": {
+    "red": 0.5,
+    "white": 0.5
+   },
+   "twins": [
+    "id",
+    "mt",
+    "pl",
+    "sg"
+   ],
+   "similar": [
+    "cl",
+    "lb",
+    "rs"
+   ],
+   "nearest": [
+    [
+     "pl",
+     90
+    ],
+    [
+     "id",
+     82
+    ],
+    [
+     "mt",
+     81
+    ],
+    [
+     "sg",
+     75
+    ],
+    [
+     "cl",
+     60
+    ],
+    [
+     "bh",
+     49
+    ],
+    [
+     "cz",
+     49
+    ],
+    [
+     "lb",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "mn",
+   "name": "Mongolia",
+   "file": "flags/mn.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.597,
+    "yellow": 0.059,
+    "blue": 0.333
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "li",
+     49
+    ],
+    [
+     "la",
+     48
+    ],
+    [
+     "ws",
+     48
+    ],
+    [
+     "no",
+     47
+    ],
+    [
+     "ph",
+     45
+    ],
+    [
+     "tl",
+     45
+    ],
+    [
+     "am",
+     44
+    ],
+    [
+     "tw",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "me",
+   "name": "Montenegro",
+   "file": "flags/me.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    29
+   ],
+   "palette": {
+    "red": 0.751,
+    "yellow": 0.209
+   },
+   "twins": [
+    "al"
+   ],
+   "similar": [
+    "kg",
+    "vn",
+    "tn",
+    "mk",
+    "ma",
+    "tr",
+    "cn"
+   ],
+   "nearest": [
+    [
+     "kg",
+     66
+    ],
+    [
+     "vn",
+     63
+    ],
+    [
+     "tn",
+     62
+    ],
+    [
+     "al",
+     56
+    ],
+    [
+     "mk",
+     54
+    ],
+    [
+     "ma",
+     53
+    ],
+    [
+     "tr",
+     52
+    ],
+    [
+     "ch",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "ma",
+   "name": "Morocco",
+   "file": "flags/ma.svg",
+   "width": 90000.0,
+   "height": 60000.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    27
+   ],
+   "palette": {
+    "red": 0.96
+   },
+   "twins": [
+    "cn",
+    "tn",
+    "vn"
+   ],
+   "similar": [
+    "kg",
+    "tr",
+    "al",
+    "me",
+    "dk",
+    "mv",
+    "mk"
+   ],
+   "nearest": [
+    [
+     "tn",
+     65
+    ],
+    [
+     "kg",
+     59
+    ],
+    [
+     "tr",
+     59
+    ],
+    [
+     "vn",
+     59
+    ],
+    [
+     "al",
+     54
+    ],
+    [
+     "me",
+     53
+    ],
+    [
+     "dk",
+     52
+    ],
+    [
+     "cn",
+     51
+    ]
+   ]
+  },
+  {
+   "code": "mz",
+   "name": "Mozambique",
+   "file": "flags/mz.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.172,
+    "yellow": 0.285,
+    "green": 0.26,
+    "white": 0.044,
+    "black": 0.218
+   },
+   "twins": [],
+   "similar": [
+    "zw",
+    "ss",
+    "jo",
+    "vu"
+   ],
+   "nearest": [
+    [
+     "zw",
+     50
+    ],
+    [
+     "ss",
+     49
+    ],
+    [
+     "de",
+     47
+    ],
+    [
+     "cm",
+     46
+    ],
+    [
+     "jo",
+     46
+    ],
+    [
+     "lt",
+     46
+    ],
+    [
+     "vu",
+     45
+    ],
+    [
+     "gn",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "mm",
+   "name": "Myanmar",
+   "file": "flags/mm.svg",
+   "width": 18.0,
+   "height": 12.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    16
+   ],
+   "palette": {
+    "red": 0.307,
+    "yellow": 0.331,
+    "green": 0.251,
+    "white": 0.1
+   },
+   "twins": [
+    "bo",
+    "et",
+    "gh",
+    "lt"
+   ],
+   "similar": [
+    "gw",
+    "ml",
+    "ve",
+    "bg",
+    "ec",
+    "hu",
+    "ir"
+   ],
+   "nearest": [
+    [
+     "lt",
+     62
+    ],
+    [
+     "gw",
+     52
+    ],
+    [
+     "ml",
+     50
+    ],
+    [
+     "et",
+     49
+    ],
+    [
+     "gn",
+     49
+    ],
+    [
+     "sn",
+     49
+    ],
+    [
+     "gh",
+     48
+    ],
+    [
+     "bo",
+     47
+    ]
+   ]
+  },
+  {
+   "code": "na",
+   "name": "Namibia",
+   "file": "flags/na.svg",
+   "width": 90.0,
+   "height": 60.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.272,
+    "green": 0.324,
+    "blue": 0.281,
+    "white": 0.08
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "za",
+     47
+    ],
+    [
+     "gm",
+     43
+    ],
+    [
+     "sc",
+     43
+    ],
+    [
+     "gq",
+     42
+    ],
+    [
+     "sr",
+     41
+    ],
+    [
+     "uz",
+     41
+    ],
+    [
+     "km",
+     40
+    ],
+    [
+     "sb",
+     40
+    ]
+   ]
+  },
+  {
+   "code": "nr",
+   "name": "Nauru",
+   "file": "flags/nr.svg",
+   "width": 600.0,
+   "height": 300.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.075,
+    "blue": 0.876
+   },
+   "twins": [],
+   "similar": [
+    "xk",
+    "nz",
+    "au",
+    "cv"
+   ],
+   "nearest": [
+    [
+     "xk",
+     58
+    ],
+    [
+     "nz",
+     56
+    ],
+    [
+     "au",
+     55
+    ],
+    [
+     "cv",
+     52
+    ],
+    [
+     "mh",
+     48
+    ],
+    [
+     "is",
+     45
+    ],
+    [
+     "bb",
+     44
+    ],
+    [
+     "se",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "np",
+   "name": "Nepal",
+   "file": "flags/np.svg",
+   "width": 71.571,
+   "height": 87.246,
+   "aspect": 0.8203,
+   "status": "UN member",
+   "family": "O",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.336,
+    "maroon": 0.037,
+    "blue": 0.122,
+    "white": 0.495
+   },
+   "twins": [],
+   "similar": [
+    "us",
+    "lr",
+    "ki",
+    "pa"
+   ],
+   "nearest": [
+    [
+     "us",
+     53
+    ],
+    [
+     "lr",
+     51
+    ],
+    [
+     "ge",
+     48
+    ],
+    [
+     "my",
+     48
+    ],
+    [
+     "pl",
+     48
+    ],
+    [
+     "rs",
+     48
+    ],
+    [
+     "sg",
+     48
+    ],
+    [
+     "gb",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "nl",
+   "name": "Netherlands",
+   "file": "flags/nl.svg",
+   "width": 9.0,
+   "height": 6.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    3
+   ],
+   "palette": {
+    "red": 0.325,
+    "blue": 0.325,
+    "white": 0.325
+   },
+   "twins": [
+    "hr",
+    "fr",
+    "lu",
+    "py"
+   ],
+   "similar": [
+    "ye",
+    "hu",
+    "at",
+    "ru",
+    "td",
+    "eg",
+    "it",
+    "ro",
+    "sl",
+    "pe",
+    "th",
+    "uz",
+    "iq",
+    "bg",
+    "ee"
+   ],
+   "nearest": [
+    [
+     "fr",
+     81
+    ],
+    [
+     "py",
+     74
+    ],
+    [
+     "lu",
+     67
+    ],
+    [
+     "ye",
+     65
+    ],
+    [
+     "hu",
+     64
+    ],
+    [
+     "at",
+     59
+    ],
+    [
+     "ru",
+     59
+    ],
+    [
+     "hr",
+     57
+    ]
+   ]
+  },
+  {
+   "code": "nz",
+   "name": "New Zealand",
+   "file": "flags/nz.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "E",
+   "lookalike_sets": [
+    5
+   ],
+   "palette": {
+    "red": 0.092,
+    "blue": 0.799,
+    "white": 0.085
+   },
+   "twins": [
+    "au",
+    "fj",
+    "tv"
+   ],
+   "similar": [
+    "nr",
+    "cv",
+    "mh"
+   ],
+   "nearest": [
+    [
+     "au",
+     92
+    ],
+    [
+     "nr",
+     56
+    ],
+    [
+     "cv",
+     55
+    ],
+    [
+     "mh",
+     51
+    ],
+    [
+     "is",
+     47
+    ],
+    [
+     "xk",
+     46
+    ],
+    [
+     "bz",
+     42
+    ],
+    [
+     "ba",
+     41
+    ]
+   ]
+  },
+  {
+   "code": "ni",
+   "name": "Nicaragua",
+   "file": "flags/ni.svg",
+   "width": 1000.0,
+   "height": 600.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    14
+   ],
+   "palette": {
+    "blue": 0.65,
+    "white": 0.319
+   },
+   "twins": [
+    "ar",
+    "sv",
+    "hn"
+   ],
+   "similar": [
+    "gr",
+    "py",
+    "is",
+    "cv",
+    "gt",
+    "nl",
+    "il",
+    "ls",
+    "sl",
+    "uz",
+    "hr",
+    "ee"
+   ],
+   "nearest": [
+    [
+     "sv",
+     84
+    ],
+    [
+     "ar",
+     53
+    ],
+    [
+     "gr",
+     53
+    ],
+    [
+     "py",
+     53
+    ],
+    [
+     "is",
+     52
+    ],
+    [
+     "cv",
+     50
+    ],
+    [
+     "gt",
+     50
+    ],
+    [
+     "nl",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "ne",
+   "name": "Niger",
+   "file": "flags/ne.svg",
+   "width": 700.0,
+   "height": 600.0,
+   "aspect": 1.1667,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    24
+   ],
+   "palette": {
+    "orange": 0.39,
+    "green": 0.338,
+    "white": 0.271
+   },
+   "twins": [
+    "ci",
+    "in",
+    "ie"
+   ],
+   "similar": [
+    "ir",
+    "it",
+    "tj",
+    "gq",
+    "hu",
+    "mx",
+    "sl",
+    "ls",
+    "bg"
+   ],
+   "nearest": [
+    [
+     "in",
+     70
+    ],
+    [
+     "ci",
+     65
+    ],
+    [
+     "ie",
+     64
+    ],
+    [
+     "ir",
+     58
+    ],
+    [
+     "it",
+     54
+    ],
+    [
+     "tj",
+     53
+    ],
+    [
+     "gq",
+     51
+    ],
+    [
+     "hu",
+     51
+    ]
+   ]
+  },
+  {
+   "code": "ng",
+   "name": "Nigeria",
+   "file": "flags/ng.svg",
+   "width": 6.0,
+   "height": 3.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [],
+   "palette": {
+    "green": 0.667,
+    "white": 0.333
+   },
+   "twins": [],
+   "similar": [
+    "ie",
+    "ci",
+    "it",
+    "sl",
+    "hu",
+    "pk",
+    "uz",
+    "dz"
+   ],
+   "nearest": [
+    [
+     "ie",
+     59
+    ],
+    [
+     "ci",
+     58
+    ],
+    [
+     "it",
+     57
+    ],
+    [
+     "sl",
+     53
+    ],
+    [
+     "hu",
+     52
+    ],
+    [
+     "pk",
+     51
+    ],
+    [
+     "uz",
+     51
+    ],
+    [
+     "bg",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "kp",
+   "name": "North Korea",
+   "file": "flags/kp.svg",
+   "width": 72.0,
+   "height": 36.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    30
+   ],
+   "palette": {
+    "red": 0.547,
+    "blue": 0.325,
+    "white": 0.077
+   },
+   "twins": [
+    "kh",
+    "la"
+   ],
+   "similar": [
+    "sz",
+    "cr",
+    "th"
+   ],
+   "nearest": [
+    [
+     "sz",
+     50
+    ],
+    [
+     "kh",
+     49
+    ],
+    [
+     "cr",
+     49
+    ],
+    [
+     "la",
+     46
+    ],
+    [
+     "gb",
+     45
+    ],
+    [
+     "th",
+     44
+    ],
+    [
+     "mn",
+     43
+    ],
+    [
+     "ws",
+     43
+    ]
+   ]
+  },
+  {
+   "code": "mk",
+   "name": "North Macedonia",
+   "file": "flags/mk.svg",
+   "width": 280.0,
+   "height": 140.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.658,
+    "yellow": 0.316
+   },
+   "twins": [],
+   "similar": [
+    "me",
+    "kg",
+    "tn",
+    "vn",
+    "al",
+    "ma",
+    "tr"
+   ],
+   "nearest": [
+    [
+     "me",
+     54
+    ],
+    [
+     "es",
+     49
+    ],
+    [
+     "kg",
+     47
+    ],
+    [
+     "tl",
+     47
+    ],
+    [
+     "tn",
+     46
+    ],
+    [
+     "vn",
+     46
+    ],
+    [
+     "dk",
+     45
+    ],
+    [
+     "al",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "no",
+   "name": "Norway",
+   "file": "flags/no.svg",
+   "width": 22.0,
+   "height": 16.0,
+   "aspect": 1.375,
+   "status": "UN member",
+   "family": "X",
+   "lookalike_sets": [
+    6
+   ],
+   "palette": {
+    "red": 0.606,
+    "blue": 0.198,
+    "white": 0.176
+   },
+   "twins": [
+    "dk",
+    "fi",
+    "is",
+    "se"
+   ],
+   "similar": [
+    "ki",
+    "at",
+    "do",
+    "ch"
+   ],
+   "nearest": [
+    [
+     "dk",
+     60
+    ],
+    [
+     "ki",
+     52
+    ],
+    [
+     "at",
+     51
+    ],
+    [
+     "us",
+     49
+    ],
+    [
+     "lr",
+     47
+    ],
+    [
+     "mn",
+     47
+    ],
+    [
+     "rs",
+     47
+    ],
+    [
+     "bh",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "om",
+   "name": "Oman",
+   "file": "flags/om.svg",
+   "width": 1050.0,
+   "height": 600.0,
+   "aspect": 1.75,
+   "status": "UN member",
+   "family": "B",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.538,
+    "green": 0.225,
+    "white": 0.232
+   },
+   "twins": [],
+   "similar": [
+    "bh",
+    "by"
+   ],
+   "nearest": [
+    [
+     "mt",
+     48
+    ],
+    [
+     "pe",
+     46
+    ],
+    [
+     "bh",
+     45
+    ],
+    [
+     "by",
+     45
+    ],
+    [
+     "bg",
+     45
+    ],
+    [
+     "hu",
+     45
+    ],
+    [
+     "ir",
+     45
+    ],
+    [
+     "it",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "pk",
+   "name": "Pakistan",
+   "file": "flags/pk.svg",
+   "width": 120.0,
+   "height": 80.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "B",
+   "lookalike_sets": [
+    11
+   ],
+   "palette": {
+    "green": 0.686,
+    "white": 0.312
+   },
+   "twins": [
+    "dz"
+   ],
+   "similar": [
+    "sa",
+    "ng"
+   ],
+   "nearest": [
+    [
+     "sa",
+     54
+    ],
+    [
+     "dz",
+     53
+    ],
+    [
+     "ng",
+     51
+    ],
+    [
+     "dm",
+     47
+    ],
+    [
+     "bd",
+     43
+    ],
+    [
+     "br",
+     43
+    ],
+    [
+     "sy",
+     42
+    ],
+    [
+     "tm",
+     41
+    ]
+   ]
+  },
+  {
+   "code": "pw",
+   "name": "Palau",
+   "file": "flags/pw.svg",
+   "width": 800.0,
+   "height": 500.0,
+   "aspect": 1.6,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    9
+   ],
+   "palette": {
+    "yellow": 0.174,
+    "lightblue": 0.821
+   },
+   "twins": [
+    "bd",
+    "jp"
+   ],
+   "similar": [
+    "so",
+    "fm",
+    "lc"
+   ],
+   "nearest": [
+    [
+     "so",
+     46
+    ],
+    [
+     "fm",
+     45
+    ],
+    [
+     "lc",
+     45
+    ],
+    [
+     "bw",
+     43
+    ],
+    [
+     "kz",
+     42
+    ],
+    [
+     "gt",
+     40
+    ],
+    [
+     "hn",
+     40
+    ],
+    [
+     "ar",
+     38
+    ]
+   ]
+  },
+  {
+   "code": "ps",
+   "name": "Palestine",
+   "file": "flags/ps.svg",
+   "width": 6.0,
+   "height": 3.0,
+   "aspect": 2.0,
+   "status": "observer",
+   "family": "T",
+   "lookalike_sets": [
+    19
+   ],
+   "palette": {
+    "red": 0.163,
+    "green": 0.3,
+    "white": 0.234,
+    "black": 0.298
+   },
+   "twins": [
+    "jo",
+    "kw",
+    "sd",
+    "ae"
+   ],
+   "similar": [
+    "sy",
+    "af",
+    "ss",
+    "ke",
+    "gq"
+   ],
+   "nearest": [
+    [
+     "jo",
+     70
+    ],
+    [
+     "ae",
+     68
+    ],
+    [
+     "sd",
+     60
+    ],
+    [
+     "kw",
+     59
+    ],
+    [
+     "sy",
+     57
+    ],
+    [
+     "af",
+     51
+    ],
+    [
+     "ss",
+     51
+    ],
+    [
+     "ke",
+     50
+    ]
+   ]
+  },
+  {
+   "code": "pa",
+   "name": "Panama",
+   "file": "flags/pa.svg",
+   "width": 12.0,
+   "height": 8.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "O",
+   "lookalike_sets": [
+    34
+   ],
+   "palette": {
+    "red": 0.263,
+    "blue": 0.262,
+    "white": 0.472
+   },
+   "twins": [
+    "do"
+   ],
+   "similar": [
+    "np"
+   ],
+   "nearest": [
+    [
+     "cz",
+     49
+    ],
+    [
+     "cl",
+     48
+    ],
+    [
+     "us",
+     47
+    ],
+    [
+     "my",
+     46
+    ],
+    [
+     "lr",
+     45
+    ],
+    [
+     "sg",
+     45
+    ],
+    [
+     "np",
+     44
+    ],
+    [
+     "gb",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "pg",
+   "name": "Papua New Guinea",
+   "file": "flags/pg.svg",
+   "width": 768.0,
+   "height": 576.0,
+   "aspect": 1.3333,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.435,
+    "yellow": 0.05,
+    "black": 0.479
+   },
+   "twins": [],
+   "similar": [
+    "ao"
+   ],
+   "nearest": [
+    [
+     "ao",
+     57
+    ],
+    [
+     "ag",
+     48
+    ],
+    [
+     "eg",
+     45
+    ],
+    [
+     "iq",
+     45
+    ],
+    [
+     "ly",
+     44
+    ],
+    [
+     "tl",
+     44
+    ],
+    [
+     "sd",
+     42
+    ],
+    [
+     "vu",
+     42
+    ]
+   ]
+  },
+  {
+   "code": "py",
+   "name": "Paraguay",
+   "file": "flags/py.svg",
+   "width": 1200.0,
+   "height": 660.0,
+   "aspect": 1.8182,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    3
+   ],
+   "palette": {
+    "red": 0.338,
+    "blue": 0.338,
+    "white": 0.321
+   },
+   "twins": [
+    "hr",
+    "fr",
+    "lu",
+    "nl"
+   ],
+   "similar": [
+    "eg",
+    "ye",
+    "do",
+    "sv",
+    "iq",
+    "md",
+    "ni",
+    "ru",
+    "ht",
+    "hu",
+    "ro",
+    "ad",
+    "at",
+    "ir",
+    "ls"
+   ],
+   "nearest": [
+    [
+     "nl",
+     74
+    ],
+    [
+     "fr",
+     72
+    ],
+    [
+     "hr",
+     71
+    ],
+    [
+     "eg",
+     60
+    ],
+    [
+     "lu",
+     58
+    ],
+    [
+     "ye",
+     56
+    ],
+    [
+     "do",
+     54
+    ],
+    [
+     "sv",
+     54
+    ]
+   ]
+  },
+  {
+   "code": "pe",
+   "name": "Peru",
+   "file": "flags/pe.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    22
+   ],
+   "palette": {
+    "red": 0.667,
+    "white": 0.333
+   },
+   "twins": [
+    "at",
+    "ca"
+   ],
+   "similar": [
+    "fr",
+    "lb",
+    "ye",
+    "dk",
+    "hu",
+    "it",
+    "bh",
+    "lu",
+    "nl"
+   ],
+   "nearest": [
+    [
+     "at",
+     84
+    ],
+    [
+     "fr",
+     58
+    ],
+    [
+     "lb",
+     56
+    ],
+    [
+     "ye",
+     56
+    ],
+    [
+     "dk",
+     55
+    ],
+    [
+     "hu",
+     55
+    ],
+    [
+     "it",
+     55
+    ],
+    [
+     "bh",
+     54
+    ]
+   ]
+  },
+  {
+   "code": "ph",
+   "name": "Philippines",
+   "file": "flags/ph.svg",
+   "width": 180.0,
+   "height": 90.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [
+    13
+   ],
+   "palette": {
+    "red": 0.391,
+    "yellow": 0.041,
+    "blue": 0.391,
+    "white": 0.175
+   },
+   "twins": [
+    "cu",
+    "cz"
+   ],
+   "similar": [
+    "li"
+   ],
+   "nearest": [
+    [
+     "li",
+     56
+    ],
+    [
+     "ht",
+     49
+    ],
+    [
+     "ki",
+     49
+    ],
+    [
+     "cl",
+     47
+    ],
+    [
+     "hr",
+     47
+    ],
+    [
+     "sk",
+     47
+    ],
+    [
+     "py",
+     46
+    ],
+    [
+     "my",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "pl",
+   "name": "Poland",
+   "file": "flags/pl.svg",
+   "width": 8.0,
+   "height": 5.0,
+   "aspect": 1.6,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    1
+   ],
+   "palette": {
+    "red": 0.5,
+    "white": 0.5
+   },
+   "twins": [
+    "id",
+    "mt",
+    "mc",
+    "sg"
+   ],
+   "similar": [
+    "cl",
+    "lb"
+   ],
+   "nearest": [
+    [
+     "mc",
+     90
+    ],
+    [
+     "id",
+     78
+    ],
+    [
+     "mt",
+     77
+    ],
+    [
+     "sg",
+     72
+    ],
+    [
+     "cl",
+     58
+    ],
+    [
+     "cz",
+     49
+    ],
+    [
+     "np",
+     48
+    ],
+    [
+     "dk",
+     47
+    ]
+   ]
+  },
+  {
+   "code": "pt",
+   "name": "Portugal",
+   "file": "flags/pt.svg",
+   "width": 600.0,
+   "height": 400.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.567,
+    "yellow": 0.05,
+    "green": 0.348
+   },
+   "twins": [],
+   "similar": [
+    "bf",
+    "bo",
+    "sn",
+    "mx",
+    "cm"
+   ],
+   "nearest": [
+    [
+     "bf",
+     54
+    ],
+    [
+     "bo",
+     51
+    ],
+    [
+     "sn",
+     49
+    ],
+    [
+     "et",
+     47
+    ],
+    [
+     "gh",
+     47
+    ],
+    [
+     "mx",
+     47
+    ],
+    [
+     "bj",
+     45
+    ],
+    [
+     "kg",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "qa",
+   "name": "Qatar",
+   "file": "flags/qa.svg",
+   "width": 75.0,
+   "height": 18.0,
+   "aspect": 4.1667,
+   "status": "UN member",
+   "family": "B",
+   "lookalike_sets": [
+    20
+   ],
+   "palette": {
+    "maroon": 0.667,
+    "white": 0.333
+   },
+   "twins": [
+    "bh"
+   ],
+   "similar": [],
+   "nearest": [
+    [
+     "lv",
+     49
+    ],
+    [
+     "bh",
+     47
+    ],
+    [
+     "rs",
+     42
+    ],
+    [
+     "mg",
+     37
+    ],
+    [
+     "ru",
+     37
+    ],
+    [
+     "bg",
+     35
+    ],
+    [
+     "ee",
+     35
+    ],
+    [
+     "at",
+     34
+    ]
+   ]
+  },
+  {
+   "code": "cg",
+   "name": "Republic of the Congo",
+   "file": "flags/cg.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.329,
+    "yellow": 0.325,
+    "green": 0.338
+   },
+   "twins": [],
+   "similar": [
+    "gw",
+    "ml",
+    "sn",
+    "bj",
+    "gn",
+    "bo",
+    "kn"
+   ],
+   "nearest": [
+    [
+     "gw",
+     52
+    ],
+    [
+     "ml",
+     52
+    ],
+    [
+     "sn",
+     52
+    ],
+    [
+     "bj",
+     51
+    ],
+    [
+     "gn",
+     51
+    ],
+    [
+     "bo",
+     50
+    ],
+    [
+     "gh",
+     49
+    ],
+    [
+     "et",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "ro",
+   "name": "Romania",
+   "file": "flags/ro.svg",
+   "width": 3.0,
+   "height": 2.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    0
+   ],
+   "palette": {
+    "red": 0.333,
+    "yellow": 0.333,
+    "blue": 0.333
+   },
+   "twins": [
+    "ad",
+    "td",
+    "md"
+   ],
+   "similar": [
+    "be",
+    "fr",
+    "gn",
+    "am",
+    "ml",
+    "nl",
+    "py",
+    "sn"
+   ],
+   "nearest": [
+    [
+     "td",
+     88
+    ],
+    [
+     "ad",
+     67
+    ],
+    [
+     "md",
+     67
+    ],
+    [
+     "be",
+     65
+    ],
+    [
+     "fr",
+     58
+    ],
+    [
+     "gn",
+     58
+    ],
+    [
+     "am",
+     56
+    ],
+    [
+     "ml",
+     55
+    ]
+   ]
+  },
+  {
+   "code": "ru",
+   "name": "Russia",
+   "file": "flags/ru.svg",
+   "width": 9.0,
+   "height": 6.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    4
+   ],
+   "palette": {
+    "red": 0.325,
+    "blue": 0.325,
+    "white": 0.325
+   },
+   "twins": [
+    "rs",
+    "sk",
+    "si"
+   ],
+   "similar": [
+    "am",
+    "nl",
+    "bg",
+    "fr",
+    "th",
+    "py",
+    "gm",
+    "hu",
+    "lu",
+    "at",
+    "ee",
+    "ve",
+    "ye",
+    "sl",
+    "hr"
+   ],
+   "nearest": [
+    [
+     "sk",
+     67
+    ],
+    [
+     "si",
+     61
+    ],
+    [
+     "am",
+     59
+    ],
+    [
+     "nl",
+     59
+    ],
+    [
+     "rs",
+     59
+    ],
+    [
+     "bg",
+     58
+    ],
+    [
+     "fr",
+     57
+    ],
+    [
+     "th",
+     55
+    ]
+   ]
+  },
+  {
+   "code": "rw",
+   "name": "Rwanda",
+   "file": "flags/rw.svg",
+   "width": 1560.0,
+   "height": 1040.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    32
+   ],
+   "palette": {
+    "yellow": 0.258,
+    "green": 0.263,
+    "lightblue": 0.48
+   },
+   "twins": [
+    "ga",
+    "sl"
+   ],
+   "similar": [],
+   "nearest": [
+    [
+     "ga",
+     42
+    ],
+    [
+     "dj",
+     38
+    ],
+    [
+     "bs",
+     37
+    ],
+    [
+     "mu",
+     37
+    ],
+    [
+     "tz",
+     36
+    ],
+    [
+     "fj",
+     35
+    ],
+    [
+     "tg",
+     35
+    ],
+    [
+     "tv",
+     35
+    ]
+   ]
+  },
+  {
+   "code": "kn",
+   "name": "Saint Kitts and Nevis",
+   "file": "flags/kn.svg",
+   "width": 75.0,
+   "height": 50.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [
+    33
+   ],
+   "palette": {
+    "red": 0.278,
+    "yellow": 0.112,
+    "green": 0.28,
+    "black": 0.297
+   },
+   "twins": [
+    "tt"
+   ],
+   "similar": [
+    "tz",
+    "cg"
+   ],
+   "nearest": [
+    [
+     "tz",
+     53
+    ],
+    [
+     "af",
+     48
+    ],
+    [
+     "ke",
+     47
+    ],
+    [
+     "vu",
+     47
+    ],
+    [
+     "ae",
+     45
+    ],
+    [
+     "cg",
+     44
+    ],
+    [
+     "mw",
+     43
+    ],
+    [
+     "jo",
+     42
+    ]
+   ]
+  },
+  {
+   "code": "lc",
+   "name": "Saint Lucia",
+   "file": "flags/lc.svg",
+   "width": 12.0,
+   "height": 6.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.069,
+    "lightblue": 0.861,
+    "white": 0.033,
+    "black": 0.036
+   },
+   "twins": [],
+   "similar": [
+    "fm",
+    "bw",
+    "so",
+    "gt",
+    "hn",
+    "kz",
+    "ar",
+    "pw"
+   ],
+   "nearest": [
+    [
+     "fm",
+     58
+    ],
+    [
+     "bw",
+     57
+    ],
+    [
+     "so",
+     57
+    ],
+    [
+     "gt",
+     55
+    ],
+    [
+     "hn",
+     55
+    ],
+    [
+     "kz",
+     55
+    ],
+    [
+     "ar",
+     54
+    ],
+    [
+     "sm",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "vc",
+   "name": "Saint Vincent and the Grenadines",
+   "file": "flags/vc.svg",
+   "width": 240.0,
+   "height": 160.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.438,
+    "green": 0.312,
+    "blue": 0.25
+   },
+   "twins": [],
+   "similar": [
+    "sn"
+   ],
+   "nearest": [
+    [
+     "bo",
+     46
+    ],
+    [
+     "et",
+     46
+    ],
+    [
+     "gh",
+     44
+    ],
+    [
+     "sn",
+     44
+    ],
+    [
+     "ec",
+     43
+    ],
+    [
+     "mu",
+     43
+    ],
+    [
+     "ad",
+     42
+    ],
+    [
+     "md",
+     42
+    ]
+   ]
+  },
+  {
+   "code": "ws",
+   "name": "Samoa",
+   "file": "flags/ws.svg",
+   "width": 288.0,
+   "height": 144.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "S",
+   "lookalike_sets": [
+    35
+   ],
+   "palette": {
+    "red": 0.75,
+    "blue": 0.238
+   },
+   "twins": [
+    "tw"
+   ],
+   "similar": [
+    "li",
+    "to",
+    "cl"
+   ],
+   "nearest": [
+    [
+     "tw",
+     66
+    ],
+    [
+     "li",
+     57
+    ],
+    [
+     "to",
+     55
+    ],
+    [
+     "mn",
+     48
+    ],
+    [
+     "cn",
+     46
+    ],
+    [
+     "tl",
+     46
+    ],
+    [
+     "tr",
+     46
+    ],
+    [
+     "cl",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "sm",
+   "name": "San Marino",
+   "file": "flags/sm.svg",
+   "width": 800.0,
+   "height": 600.0,
+   "aspect": 1.3333,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.032,
+    "green": 0.036,
+    "lightblue": 0.457,
+    "white": 0.454
+   },
+   "twins": [],
+   "similar": [
+    "gt",
+    "ar",
+    "hn",
+    "dz",
+    "bw"
+   ],
+   "nearest": [
+    [
+     "gt",
+     59
+    ],
+    [
+     "ar",
+     57
+    ],
+    [
+     "hn",
+     56
+    ],
+    [
+     "dz",
+     50
+    ],
+    [
+     "lc",
+     49
+    ],
+    [
+     "kz",
+     46
+    ],
+    [
+     "fm",
+     46
+    ],
+    [
+     "so",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "sa",
+   "name": "Saudi Arabia",
+   "file": "flags/sa.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [],
+   "palette": {
+    "green": 0.952,
+    "white": 0.038
+   },
+   "twins": [],
+   "similar": [
+    "bd",
+    "pk",
+    "dm",
+    "br"
+   ],
+   "nearest": [
+    [
+     "bd",
+     54
+    ],
+    [
+     "pk",
+     54
+    ],
+    [
+     "dm",
+     51
+    ],
+    [
+     "br",
+     48
+    ],
+    [
+     "tm",
+     48
+    ],
+    [
+     "ng",
+     45
+    ],
+    [
+     "dz",
+     41
+    ],
+    [
+     "af",
+     37
+    ]
+   ]
+  },
+  {
+   "code": "sn",
+   "name": "Senegal",
+   "file": "flags/sn.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "V",
+   "lookalike_sets": [
+    23
+   ],
+   "palette": {
+    "red": 0.333,
+    "yellow": 0.312,
+    "green": 0.355
+   },
+   "twins": [
+    "bo",
+    "cm",
+    "et",
+    "gh",
+    "gn",
+    "ml"
+   ],
+   "similar": [
+    "mx",
+    "bf",
+    "bj",
+    "gw",
+    "cg",
+    "ir",
+    "it",
+    "be",
+    "pt",
+    "ad",
+    "md",
+    "td",
+    "ro",
+    "vc"
+   ],
+   "nearest": [
+    [
+     "bo",
+     81
+    ],
+    [
+     "gh",
+     75
+    ],
+    [
+     "gn",
+     71
+    ],
+    [
+     "ml",
+     68
+    ],
+    [
+     "et",
+     63
+    ],
+    [
+     "cm",
+     57
+    ],
+    [
+     "mx",
+     56
+    ],
+    [
+     "bf",
+     55
+    ]
+   ]
+  },
+  {
+   "code": "rs",
+   "name": "Serbia",
+   "file": "flags/rs.svg",
+   "width": 1350.0,
+   "height": 900.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    4
+   ],
+   "palette": {
+    "red": 0.319,
+    "maroon": 0.033,
+    "blue": 0.241,
+    "white": 0.375
+   },
+   "twins": [
+    "ru",
+    "sk",
+    "si"
+   ],
+   "similar": [
+    "cz",
+    "th",
+    "us",
+    "cr",
+    "nl",
+    "bg",
+    "py",
+    "sg",
+    "hr",
+    "hu",
+    "mc"
+   ],
+   "nearest": [
+    [
+     "sk",
+     66
+    ],
+    [
+     "ru",
+     59
+    ],
+    [
+     "cz",
+     53
+    ],
+    [
+     "th",
+     52
+    ],
+    [
+     "us",
+     50
+    ],
+    [
+     "cr",
+     49
+    ],
+    [
+     "my",
+     49
+    ],
+    [
+     "nl",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "sc",
+   "name": "Seychelles",
+   "file": "flags/sc.svg",
+   "width": 6.0,
+   "height": 3.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.326,
+    "yellow": 0.163,
+    "green": 0.167,
+    "blue": 0.163,
+    "white": 0.167
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "cf",
+     44
+    ],
+    [
+     "ki",
+     44
+    ],
+    [
+     "na",
+     43
+    ],
+    [
+     "gq",
+     42
+    ],
+    [
+     "my",
+     42
+    ],
+    [
+     "us",
+     42
+    ],
+    [
+     "km",
+     41
+    ],
+    [
+     "za",
+     41
+    ]
+   ]
+  },
+  {
+   "code": "sl",
+   "name": "Sierra Leone",
+   "file": "flags/sl.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    32
+   ],
+   "palette": {
+    "green": 0.338,
+    "blue": 0.325,
+    "white": 0.325
+   },
+   "twins": [
+    "ga",
+    "ls",
+    "rw",
+    "uz"
+   ],
+   "similar": [
+    "nl",
+    "it",
+    "ng",
+    "hu",
+    "ie",
+    "ci",
+    "ee",
+    "bg",
+    "ir",
+    "ni",
+    "ne",
+    "ru",
+    "py",
+    "gm",
+    "sy"
+   ],
+   "nearest": [
+    [
+     "uz",
+     73
+    ],
+    [
+     "ls",
+     64
+    ],
+    [
+     "nl",
+     54
+    ],
+    [
+     "it",
+     53
+    ],
+    [
+     "ng",
+     53
+    ],
+    [
+     "hu",
+     51
+    ],
+    [
+     "ie",
+     51
+    ],
+    [
+     "ci",
+     50
+    ]
+   ]
+  },
+  {
+   "code": "sg",
+   "name": "Singapore",
+   "file": "flags/sg.svg",
+   "width": 54.0,
+   "height": 36.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    1
+   ],
+   "palette": {
+    "red": 0.469,
+    "white": 0.528
+   },
+   "twins": [
+    "id",
+    "mt",
+    "mc",
+    "pl"
+   ],
+   "similar": [
+    "cl",
+    "bh",
+    "cz",
+    "sk",
+    "rs",
+    "li"
+   ],
+   "nearest": [
+    [
+     "mt",
+     75
+    ],
+    [
+     "mc",
+     75
+    ],
+    [
+     "pl",
+     72
+    ],
+    [
+     "id",
+     65
+    ],
+    [
+     "cl",
+     64
+    ],
+    [
+     "bh",
+     51
+    ],
+    [
+     "cz",
+     51
+    ],
+    [
+     "to",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "sk",
+   "name": "Slovakia",
+   "file": "flags/sk.svg",
+   "width": 10800.0,
+   "height": 7200.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    4
+   ],
+   "palette": {
+    "red": 0.384,
+    "blue": 0.258,
+    "white": 0.331
+   },
+   "twins": [
+    "ru",
+    "rs",
+    "si"
+   ],
+   "similar": [
+    "cz",
+    "cr",
+    "bg",
+    "nl",
+    "hr",
+    "py",
+    "sg",
+    "th",
+    "gm",
+    "ht"
+   ],
+   "nearest": [
+    [
+     "ru",
+     67
+    ],
+    [
+     "rs",
+     66
+    ],
+    [
+     "si",
+     58
+    ],
+    [
+     "cz",
+     52
+    ],
+    [
+     "cr",
+     50
+    ],
+    [
+     "bg",
+     49
+    ],
+    [
+     "cl",
+     48
+    ],
+    [
+     "ki",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "si",
+   "name": "Slovenia",
+   "file": "flags/si.svg",
+   "width": 240.0,
+   "height": 120.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    4
+   ],
+   "palette": {
+    "red": 0.327,
+    "blue": 0.334,
+    "white": 0.312
+   },
+   "twins": [
+    "ru",
+    "rs",
+    "sk"
+   ],
+   "similar": [
+    "nl",
+    "th",
+    "cr"
+   ],
+   "nearest": [
+    [
+     "ru",
+     61
+    ],
+    [
+     "sk",
+     58
+    ],
+    [
+     "rs",
+     49
+    ],
+    [
+     "nl",
+     48
+    ],
+    [
+     "fr",
+     46
+    ],
+    [
+     "th",
+     46
+    ],
+    [
+     "cr",
+     45
+    ],
+    [
+     "py",
+     43
+    ]
+   ]
+  },
+  {
+   "code": "sb",
+   "name": "Solomon Islands",
+   "file": "flags/sb.svg",
+   "width": 200.0,
+   "height": 100.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.098,
+    "green": 0.451,
+    "blue": 0.413
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "na",
+     40
+    ],
+    [
+     "mh",
+     39
+    ],
+    [
+     "uz",
+     39
+    ],
+    [
+     "km",
+     38
+    ],
+    [
+     "ls",
+     37
+    ],
+    [
+     "gy",
+     36
+    ],
+    [
+     "vc",
+     36
+    ],
+    [
+     "za",
+     36
+    ]
+   ]
+  },
+  {
+   "code": "so",
+   "name": "Somalia",
+   "file": "flags/so.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    28
+   ],
+   "palette": {
+    "lightblue": 0.958,
+    "white": 0.042
+   },
+   "twins": [
+    "fm"
+   ],
+   "similar": [
+    "gt",
+    "lc",
+    "ar",
+    "kz",
+    "bw",
+    "pw"
+   ],
+   "nearest": [
+    [
+     "gt",
+     60
+    ],
+    [
+     "fm",
+     58
+    ],
+    [
+     "lc",
+     57
+    ],
+    [
+     "ar",
+     53
+    ],
+    [
+     "kz",
+     52
+    ],
+    [
+     "bw",
+     50
+    ],
+    [
+     "hn",
+     48
+    ],
+    [
+     "pw",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "za",
+   "name": "South Africa",
+   "file": "flags/za.svg",
+   "width": 90.0,
+   "height": 60.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.212,
+    "yellow": 0.055,
+    "green": 0.312,
+    "blue": 0.212,
+    "white": 0.116,
+    "black": 0.089
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "na",
+     47
+    ],
+    [
+     "gm",
+     45
+    ],
+    [
+     "gq",
+     43
+    ],
+    [
+     "uz",
+     42
+    ],
+    [
+     "ki",
+     41
+    ],
+    [
+     "kw",
+     41
+    ],
+    [
+     "sc",
+     41
+    ],
+    [
+     "ae",
+     41
+    ]
+   ]
+  },
+  {
+   "code": "kr",
+   "name": "South Korea",
+   "file": "flags/kr.svg",
+   "width": 144.0,
+   "height": 96.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.061,
+    "blue": 0.064,
+    "white": 0.787,
+    "black": 0.079
+   },
+   "twins": [],
+   "similar": [
+    "cy",
+    "jp"
+   ],
+   "nearest": [
+    [
+     "cy",
+     59
+    ],
+    [
+     "jp",
+     59
+    ],
+    [
+     "ge",
+     49
+    ],
+    [
+     "uy",
+     46
+    ],
+    [
+     "fi",
+     45
+    ],
+    [
+     "il",
+     42
+    ],
+    [
+     "pa",
+     41
+    ],
+    [
+     "lr",
+     40
+    ]
+   ]
+  },
+  {
+   "code": "ss",
+   "name": "South Sudan",
+   "file": "flags/ss.svg",
+   "width": 1140.0,
+   "height": 570.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [
+    17
+   ],
+   "palette": {
+    "red": 0.188,
+    "green": 0.263,
+    "lightblue": 0.201,
+    "white": 0.072,
+    "black": 0.261
+   },
+   "twins": [
+    "ke",
+    "mw"
+   ],
+   "similar": [
+    "jo",
+    "af",
+    "ps",
+    "ae",
+    "mz",
+    "kw"
+   ],
+   "nearest": [
+    [
+     "jo",
+     56
+    ],
+    [
+     "ke",
+     56
+    ],
+    [
+     "af",
+     55
+    ],
+    [
+     "ps",
+     51
+    ],
+    [
+     "ae",
+     50
+    ],
+    [
+     "mz",
+     49
+    ],
+    [
+     "mw",
+     46
+    ],
+    [
+     "kw",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "es",
+   "name": "Spain",
+   "file": "flags/es.svg",
+   "width": 750.0,
+   "height": 500.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.522,
+    "yellow": 0.451
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "mk",
+     49
+    ],
+    [
+     "me",
+     44
+    ],
+    [
+     "pt",
+     42
+    ],
+    [
+     "ad",
+     41
+    ],
+    [
+     "ec",
+     41
+    ],
+    [
+     "gh",
+     41
+    ],
+    [
+     "tl",
+     41
+    ],
+    [
+     "bo",
+     40
+    ]
+   ]
+  },
+  {
+   "code": "lk",
+   "name": "Sri Lanka",
+   "file": "flags/lk.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "O",
+   "lookalike_sets": [],
+   "palette": {
+    "maroon": 0.323,
+    "orange": 0.131,
+    "yellow": 0.436,
+    "green": 0.103
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "bt",
+     40
+    ],
+    [
+     "tg",
+     38
+    ],
+    [
+     "gd",
+     36
+    ],
+    [
+     "mk",
+     36
+    ],
+    [
+     "zw",
+     36
+    ],
+    [
+     "bn",
+     35
+    ],
+    [
+     "jm",
+     35
+    ],
+    [
+     "cm",
+     34
+    ]
+   ]
+  },
+  {
+   "code": "sd",
+   "name": "Sudan",
+   "file": "flags/sd.svg",
+   "width": 1200.0,
+   "height": 600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [
+    19
+   ],
+   "palette": {
+    "red": 0.288,
+    "green": 0.167,
+    "white": 0.234,
+    "black": 0.299
+   },
+   "twins": [
+    "jo",
+    "kw",
+    "ps",
+    "ae"
+   ],
+   "similar": [
+    "ye",
+    "iq",
+    "eg",
+    "hu",
+    "gq"
+   ],
+   "nearest": [
+    [
+     "ye",
+     67
+    ],
+    [
+     "kw",
+     63
+    ],
+    [
+     "iq",
+     61
+    ],
+    [
+     "eg",
+     60
+    ],
+    [
+     "ps",
+     60
+    ],
+    [
+     "hu",
+     54
+    ],
+    [
+     "jo",
+     53
+    ],
+    [
+     "ae",
+     52
+    ]
+   ]
+  },
+  {
+   "code": "sr",
+   "name": "Suriname",
+   "file": "flags/sr.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.368,
+    "green": 0.4,
+    "white": 0.2
+   },
+   "twins": [],
+   "similar": [
+    "bi",
+    "ke",
+    "ir",
+    "tj",
+    "mr",
+    "hu",
+    "bg",
+    "az",
+    "mw"
+   ],
+   "nearest": [
+    [
+     "bi",
+     52
+    ],
+    [
+     "ke",
+     50
+    ],
+    [
+     "ir",
+     49
+    ],
+    [
+     "tj",
+     49
+    ],
+    [
+     "mr",
+     48
+    ],
+    [
+     "hu",
+     47
+    ],
+    [
+     "bg",
+     46
+    ],
+    [
+     "it",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "se",
+   "name": "Sweden",
+   "file": "flags/se.svg",
+   "width": 8.0,
+   "height": 5.0,
+   "aspect": 1.6,
+   "status": "UN member",
+   "family": "X",
+   "lookalike_sets": [
+    6
+   ],
+   "palette": {
+    "yellow": 0.293,
+    "blue": 0.693
+   },
+   "twins": [
+    "dk",
+    "fi",
+    "is",
+    "no"
+   ],
+   "similar": [
+    "bb"
+   ],
+   "nearest": [
+    [
+     "is",
+     58
+    ],
+    [
+     "bb",
+     50
+    ],
+    [
+     "xk",
+     47
+    ],
+    [
+     "ba",
+     44
+    ],
+    [
+     "nr",
+     44
+    ],
+    [
+     "cv",
+     43
+    ],
+    [
+     "ni",
+     42
+    ],
+    [
+     "sv",
+     40
+    ]
+   ]
+  },
+  {
+   "code": "ch",
+   "name": "Switzerland",
+   "file": "flags/ch.svg",
+   "width": 32.0,
+   "height": 32.0,
+   "aspect": 1.0,
+   "status": "UN member",
+   "family": "X",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.809,
+    "white": 0.191
+   },
+   "twins": [
+    "tn"
+   ],
+   "similar": [
+    "al",
+    "kg",
+    "vn",
+    "dk",
+    "tr",
+    "ca",
+    "no"
+   ],
+   "nearest": [
+    [
+     "al",
+     63
+    ],
+    [
+     "tn",
+     62
+    ],
+    [
+     "kg",
+     61
+    ],
+    [
+     "vn",
+     61
+    ],
+    [
+     "dk",
+     54
+    ],
+    [
+     "tr",
+     54
+    ],
+    [
+     "ca",
+     52
+    ],
+    [
+     "me",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "sy",
+   "name": "Syria",
+   "file": "flags/sy.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    18
+   ],
+   "palette": {
+    "red": 0.039,
+    "green": 0.338,
+    "white": 0.284,
+    "black": 0.338
+   },
+   "twins": [
+    "eg",
+    "iq",
+    "ye"
+   ],
+   "similar": [
+    "af",
+    "ps",
+    "ae",
+    "jo",
+    "ke",
+    "in",
+    "ir",
+    "hu",
+    "ls",
+    "sl"
+   ],
+   "nearest": [
+    [
+     "af",
+     60
+    ],
+    [
+     "ps",
+     57
+    ],
+    [
+     "ae",
+     55
+    ],
+    [
+     "jo",
+     54
+    ],
+    [
+     "ke",
+     51
+    ],
+    [
+     "iq",
+     49
+    ],
+    [
+     "eg",
+     48
+    ],
+    [
+     "mx",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "st",
+   "name": "São Tomé and Príncipe",
+   "file": "flags/st.svg",
+   "width": 168.0,
+   "height": 84.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.123,
+    "yellow": 0.308,
+    "green": 0.535,
+    "black": 0.031
+   },
+   "twins": [],
+   "similar": [
+    "gy"
+   ],
+   "nearest": [
+    [
+     "gy",
+     49
+    ],
+    [
+     "tg",
+     48
+    ],
+    [
+     "gh",
+     47
+    ],
+    [
+     "br",
+     46
+    ],
+    [
+     "bo",
+     45
+    ],
+    [
+     "sn",
+     45
+    ],
+    [
+     "cm",
+     44
+    ],
+    [
+     "mr",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "tw",
+   "name": "Taiwan",
+   "file": "flags/tw.svg",
+   "width": 120.0,
+   "height": 80.0,
+   "aspect": 1.5,
+   "status": "partially recognised",
+   "family": "S",
+   "lookalike_sets": [
+    35
+   ],
+   "palette": {
+    "red": 0.75,
+    "blue": 0.218
+   },
+   "twins": [
+    "ws"
+   ],
+   "similar": [
+    "to",
+    "li",
+    "cl"
+   ],
+   "nearest": [
+    [
+     "ws",
+     66
+    ],
+    [
+     "to",
+     52
+    ],
+    [
+     "li",
+     50
+    ],
+    [
+     "cn",
+     49
+    ],
+    [
+     "tr",
+     46
+    ],
+    [
+     "cl",
+     45
+    ],
+    [
+     "mn",
+     44
+    ],
+    [
+     "al",
+     43
+    ]
+   ]
+  },
+  {
+   "code": "tj",
+   "name": "Tajikistan",
+   "file": "flags/tj.svg",
+   "width": 560.0,
+   "height": 280.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    25
+   ],
+   "palette": {
+    "red": 0.287,
+    "green": 0.287,
+    "white": 0.411
+   },
+   "twins": [
+    "bg",
+    "hu",
+    "ir",
+    "it",
+    "mx"
+   ],
+   "similar": [
+    "gq",
+    "in",
+    "lb",
+    "kw",
+    "ne",
+    "eg",
+    "ie",
+    "ls",
+    "ci",
+    "mg",
+    "ye",
+    "bo",
+    "sr",
+    "gh",
+    "iq"
+   ],
+   "nearest": [
+    [
+     "ir",
+     77
+    ],
+    [
+     "hu",
+     64
+    ],
+    [
+     "it",
+     64
+    ],
+    [
+     "mx",
+     63
+    ],
+    [
+     "gq",
+     58
+    ],
+    [
+     "in",
+     57
+    ],
+    [
+     "lb",
+     54
+    ],
+    [
+     "kw",
+     53
+    ]
+   ]
+  },
+  {
+   "code": "tz",
+   "name": "Tanzania",
+   "file": "flags/tz.svg",
+   "width": 72.0,
+   "height": 48.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.119,
+    "green": 0.3,
+    "lightblue": 0.288,
+    "black": 0.293
+   },
+   "twins": [],
+   "similar": [
+    "kn"
+   ],
+   "nearest": [
+    [
+     "kn",
+     53
+    ],
+    [
+     "ss",
+     38
+    ],
+    [
+     "ga",
+     37
+    ],
+    [
+     "jm",
+     37
+    ],
+    [
+     "af",
+     36
+    ],
+    [
+     "rw",
+     36
+    ],
+    [
+     "sy",
+     36
+    ],
+    [
+     "dj",
+     35
+    ]
+   ]
+  },
+  {
+   "code": "th",
+   "name": "Thailand",
+   "file": "flags/th.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    31
+   ],
+   "palette": {
+    "red": 0.325,
+    "blue": 0.325,
+    "white": 0.35
+   },
+   "twins": [
+    "cr"
+   ],
+   "similar": [
+    "ru",
+    "nl",
+    "gb",
+    "us",
+    "fr",
+    "my",
+    "rs",
+    "lr",
+    "py",
+    "ee",
+    "sk",
+    "si",
+    "bg",
+    "hr",
+    "la"
+   ],
+   "nearest": [
+    [
+     "ru",
+     55
+    ],
+    [
+     "nl",
+     53
+    ],
+    [
+     "gb",
+     53
+    ],
+    [
+     "us",
+     53
+    ],
+    [
+     "fr",
+     52
+    ],
+    [
+     "my",
+     52
+    ],
+    [
+     "rs",
+     52
+    ],
+    [
+     "cr",
+     50
+    ]
+   ]
+  },
+  {
+   "code": "tl",
+   "name": "Timor-Leste",
+   "file": "flags/tl.svg",
+   "width": 36.0,
+   "height": 18.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.746,
+    "yellow": 0.081,
+    "black": 0.147
+   },
+   "twins": [],
+   "similar": [
+    "cn",
+    "to",
+    "tr"
+   ],
+   "nearest": [
+    [
+     "cn",
+     52
+    ],
+    [
+     "to",
+     52
+    ],
+    [
+     "tr",
+     52
+    ],
+    [
+     "by",
+     47
+    ],
+    [
+     "mk",
+     47
+    ],
+    [
+     "bh",
+     46
+    ],
+    [
+     "me",
+     46
+    ],
+    [
+     "ws",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "tg",
+   "name": "Togo",
+   "file": "flags/tg.svg",
+   "width": 809.016,
+   "height": 500.0,
+   "aspect": 1.618,
+   "status": "UN member",
+   "family": "S",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.193,
+    "yellow": 0.325,
+    "green": 0.45
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "gy",
+     49
+    ],
+    [
+     "st",
+     48
+    ],
+    [
+     "zw",
+     48
+    ],
+    [
+     "bj",
+     46
+    ],
+    [
+     "gh",
+     45
+    ],
+    [
+     "gn",
+     45
+    ],
+    [
+     "cg",
+     45
+    ],
+    [
+     "sn",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "to",
+   "name": "Tonga",
+   "file": "flags/to.svg",
+   "width": 96.0,
+   "height": 48.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "S",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.831,
+    "white": 0.169
+   },
+   "twins": [],
+   "similar": [
+    "cn",
+    "tr",
+    "ws",
+    "bh",
+    "tw",
+    "tl",
+    "dk",
+    "cl"
+   ],
+   "nearest": [
+    [
+     "cn",
+     58
+    ],
+    [
+     "tr",
+     56
+    ],
+    [
+     "ws",
+     55
+    ],
+    [
+     "bh",
+     52
+    ],
+    [
+     "tw",
+     52
+    ],
+    [
+     "tl",
+     52
+    ],
+    [
+     "dk",
+     50
+    ],
+    [
+     "sg",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "tt",
+   "name": "Trinidad and Tobago",
+   "file": "flags/tt.svg",
+   "width": 30.0,
+   "height": 18.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "D",
+   "lookalike_sets": [
+    33
+   ],
+   "palette": {
+    "red": 0.691,
+    "white": 0.101,
+    "black": 0.204
+   },
+   "twins": [
+    "kn"
+   ],
+   "similar": [],
+   "nearest": [
+    [
+     "ma",
+     48
+    ],
+    [
+     "dk",
+     46
+    ],
+    [
+     "tn",
+     46
+    ],
+    [
+     "al",
+     45
+    ],
+    [
+     "ag",
+     44
+    ],
+    [
+     "ws",
+     44
+    ],
+    [
+     "tl",
+     44
+    ],
+    [
+     "to",
+     44
+    ]
+   ]
+  },
+  {
+   "code": "tn",
+   "name": "Tunisia",
+   "file": "flags/tn.svg",
+   "width": 120.0,
+   "height": 80.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    10
+   ],
+   "palette": {
+    "red": 0.906,
+    "white": 0.091
+   },
+   "twins": [
+    "al",
+    "kg",
+    "ma",
+    "ch",
+    "tr",
+    "vn"
+   ],
+   "similar": [
+    "me",
+    "cn",
+    "dk",
+    "mk",
+    "mv"
+   ],
+   "nearest": [
+    [
+     "kg",
+     73
+    ],
+    [
+     "tr",
+     69
+    ],
+    [
+     "vn",
+     69
+    ],
+    [
+     "al",
+     66
+    ],
+    [
+     "ma",
+     65
+    ],
+    [
+     "me",
+     62
+    ],
+    [
+     "ch",
+     62
+    ],
+    [
+     "cn",
+     59
+    ]
+   ]
+  },
+  {
+   "code": "tr",
+   "name": "Turkey",
+   "file": "flags/tr.svg",
+   "width": 90000.0,
+   "height": 60000.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    10
+   ],
+   "palette": {
+    "red": 0.94,
+    "white": 0.059
+   },
+   "twins": [
+    "cn",
+    "tn"
+   ],
+   "similar": [
+    "al",
+    "kg",
+    "ma",
+    "vn",
+    "to",
+    "ch",
+    "me",
+    "tl",
+    "dk",
+    "mk"
+   ],
+   "nearest": [
+    [
+     "tn",
+     69
+    ],
+    [
+     "cn",
+     67
+    ],
+    [
+     "al",
+     61
+    ],
+    [
+     "kg",
+     59
+    ],
+    [
+     "ma",
+     59
+    ],
+    [
+     "vn",
+     58
+    ],
+    [
+     "to",
+     56
+    ],
+    [
+     "ch",
+     54
+    ]
+   ]
+  },
+  {
+   "code": "tm",
+   "name": "Turkmenistan",
+   "file": "flags/tm.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "B",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.068,
+    "green": 0.838
+   },
+   "twins": [],
+   "similar": [
+    "zm"
+   ],
+   "nearest": [
+    [
+     "zm",
+     57
+    ],
+    [
+     "sa",
+     48
+    ],
+    [
+     "bd",
+     44
+    ],
+    [
+     "br",
+     41
+    ],
+    [
+     "dm",
+     41
+    ],
+    [
+     "ng",
+     41
+    ],
+    [
+     "pk",
+     41
+    ],
+    [
+     "gy",
+     40
+    ]
+   ]
+  },
+  {
+   "code": "tv",
+   "name": "Tuvalu",
+   "file": "flags/tv.svg",
+   "width": 120.0,
+   "height": 60.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "E",
+   "lookalike_sets": [
+    5
+   ],
+   "palette": {
+    "red": 0.088,
+    "yellow": 0.032,
+    "lightblue": 0.714,
+    "blue": 0.066,
+    "white": 0.081
+   },
+   "twins": [
+    "au",
+    "fj",
+    "nz"
+   ],
+   "similar": [],
+   "nearest": [
+    [
+     "fj",
+     73
+    ],
+    [
+     "bw",
+     47
+    ],
+    [
+     "ar",
+     45
+    ],
+    [
+     "gt",
+     45
+    ],
+    [
+     "hn",
+     44
+    ],
+    [
+     "so",
+     44
+    ],
+    [
+     "fm",
+     43
+    ],
+    [
+     "lc",
+     43
+    ]
+   ]
+  },
+  {
+   "code": "ug",
+   "name": "Uganda",
+   "file": "flags/ug.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    26
+   ],
+   "palette": {
+    "red": 0.302,
+    "yellow": 0.338,
+    "white": 0.039,
+    "black": 0.307
+   },
+   "twins": [
+    "be",
+    "de"
+   ],
+   "similar": [
+    "eg",
+    "bo",
+    "ec",
+    "gh"
+   ],
+   "nearest": [
+    [
+     "de",
+     49
+    ],
+    [
+     "be",
+     45
+    ],
+    [
+     "eg",
+     45
+    ],
+    [
+     "bo",
+     44
+    ],
+    [
+     "cm",
+     44
+    ],
+    [
+     "ec",
+     44
+    ],
+    [
+     "gh",
+     44
+    ],
+    [
+     "ao",
+     43
+    ]
+   ]
+  },
+  {
+   "code": "ua",
+   "name": "Ukraine",
+   "file": "flags/ua.svg",
+   "width": 1200.0,
+   "height": 800.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.5,
+    "blue": 0.487
+   },
+   "twins": [],
+   "similar": [
+    "co",
+    "ec"
+   ],
+   "nearest": [
+    [
+     "co",
+     53
+    ],
+    [
+     "ec",
+     45
+    ],
+    [
+     "mu",
+     42
+    ],
+    [
+     "bb",
+     38
+    ],
+    [
+     "vc",
+     38
+    ],
+    [
+     "md",
+     37
+    ],
+    [
+     "se",
+     37
+    ],
+    [
+     "ba",
+     35
+    ]
+   ]
+  },
+  {
+   "code": "ae",
+   "name": "United Arab Emirates",
+   "file": "flags/ae.svg",
+   "width": 12.0,
+   "height": 6.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "B",
+   "lookalike_sets": [
+    19
+   ],
+   "palette": {
+    "red": 0.25,
+    "green": 0.253,
+    "white": 0.244,
+    "black": 0.253
+   },
+   "twins": [
+    "jo",
+    "kw",
+    "ps",
+    "sd"
+   ],
+   "similar": [
+    "sy",
+    "ye",
+    "af",
+    "hu",
+    "bg",
+    "it",
+    "ke",
+    "ss"
+   ],
+   "nearest": [
+    [
+     "jo",
+     68
+    ],
+    [
+     "ps",
+     68
+    ],
+    [
+     "kw",
+     56
+    ],
+    [
+     "sy",
+     55
+    ],
+    [
+     "sd",
+     52
+    ],
+    [
+     "ye",
+     52
+    ],
+    [
+     "af",
+     51
+    ],
+    [
+     "hu",
+     51
+    ]
+   ]
+  },
+  {
+   "code": "gb",
+   "name": "United Kingdom",
+   "file": "flags/gb.svg",
+   "width": 60.0,
+   "height": 30.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "E",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.362,
+    "blue": 0.267,
+    "white": 0.33
+   },
+   "twins": [],
+   "similar": [
+    "us",
+    "my",
+    "th",
+    "lr"
+   ],
+   "nearest": [
+    [
+     "us",
+     57
+    ],
+    [
+     "my",
+     54
+    ],
+    [
+     "th",
+     53
+    ],
+    [
+     "lr",
+     52
+    ],
+    [
+     "ge",
+     49
+    ],
+    [
+     "cr",
+     48
+    ],
+    [
+     "cu",
+     48
+    ],
+    [
+     "ki",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "us",
+   "name": "United States",
+   "file": "flags/us.svg",
+   "width": 7410.0,
+   "height": 3900.0,
+   "aspect": 1.9,
+   "status": "UN member",
+   "family": "S",
+   "lookalike_sets": [
+    7
+   ],
+   "palette": {
+    "red": 0.365,
+    "maroon": 0.04,
+    "blue": 0.17,
+    "white": 0.399
+   },
+   "twins": [
+    "lr",
+    "my"
+   ],
+   "similar": [
+    "gb",
+    "np",
+    "th",
+    "ki",
+    "rs",
+    "gr",
+    "uy",
+    "cl"
+   ],
+   "nearest": [
+    [
+     "lr",
+     59
+    ],
+    [
+     "gb",
+     57
+    ],
+    [
+     "my",
+     56
+    ],
+    [
+     "np",
+     53
+    ],
+    [
+     "th",
+     53
+    ],
+    [
+     "ki",
+     50
+    ],
+    [
+     "rs",
+     50
+    ],
+    [
+     "do",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "uy",
+   "name": "Uruguay",
+   "file": "flags/uy.svg",
+   "width": 945.0,
+   "height": 630.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "S",
+   "lookalike_sets": [
+    8
+   ],
+   "palette": {
+    "yellow": 0.037,
+    "lightblue": 0.042,
+    "blue": 0.345,
+    "white": 0.566
+   },
+   "twins": [
+    "gr"
+   ],
+   "similar": [
+    "il",
+    "fi",
+    "us",
+    "my",
+    "lr"
+   ],
+   "nearest": [
+    [
+     "il",
+     59
+    ],
+    [
+     "gr",
+     55
+    ],
+    [
+     "fi",
+     53
+    ],
+    [
+     "us",
+     47
+    ],
+    [
+     "kr",
+     46
+    ],
+    [
+     "cu",
+     45
+    ],
+    [
+     "my",
+     45
+    ],
+    [
+     "th",
+     45
+    ]
+   ]
+  },
+  {
+   "code": "uz",
+   "name": "Uzbekistan",
+   "file": "flags/uz.svg",
+   "width": 1000.0,
+   "height": 500.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [],
+   "palette": {
+    "green": 0.312,
+    "blue": 0.311,
+    "white": 0.331
+   },
+   "twins": [
+    "ls",
+    "sl"
+   ],
+   "similar": [
+    "hu",
+    "nl",
+    "it",
+    "ng",
+    "ee",
+    "bg",
+    "ir",
+    "ni",
+    "py",
+    "ru",
+    "tj",
+    "gm"
+   ],
+   "nearest": [
+    [
+     "sl",
+     73
+    ],
+    [
+     "ls",
+     67
+    ],
+    [
+     "hu",
+     53
+    ],
+    [
+     "nl",
+     53
+    ],
+    [
+     "it",
+     51
+    ],
+    [
+     "ng",
+     51
+    ],
+    [
+     "ee",
+     48
+    ],
+    [
+     "fr",
+     48
+    ]
+   ]
+  },
+  {
+   "code": "vu",
+   "name": "Vanuatu",
+   "file": "flags/vu.svg",
+   "width": 950.0,
+   "height": 570.0,
+   "aspect": 1.6667,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.312,
+    "yellow": 0.106,
+    "green": 0.319,
+    "black": 0.26
+   },
+   "twins": [],
+   "similar": [
+    "kw",
+    "jo",
+    "gy",
+    "mz",
+    "zw"
+   ],
+   "nearest": [
+    [
+     "kw",
+     49
+    ],
+    [
+     "af",
+     48
+    ],
+    [
+     "bf",
+     48
+    ],
+    [
+     "ly",
+     48
+    ],
+    [
+     "mw",
+     48
+    ],
+    [
+     "jo",
+     47
+    ],
+    [
+     "kn",
+     47
+    ],
+    [
+     "gh",
+     46
+    ]
+   ]
+  },
+  {
+   "code": "va",
+   "name": "Vatican City",
+   "file": "flags/va.svg",
+   "width": 1000.0,
+   "height": 1000.0,
+   "aspect": 1.0,
+   "status": "observer",
+   "family": "V",
+   "lookalike_sets": [],
+   "palette": {
+    "yellow": 0.53,
+    "white": 0.454
+   },
+   "twins": [],
+   "similar": [],
+   "nearest": [
+    [
+     "bn",
+     43
+    ],
+    [
+     "bt",
+     40
+    ],
+    [
+     "cy",
+     38
+    ],
+    [
+     "es",
+     35
+    ],
+    [
+     "dz",
+     34
+    ],
+    [
+     "co",
+     34
+    ],
+    [
+     "ec",
+     34
+    ],
+    [
+     "mm",
+     34
+    ]
+   ]
+  },
+  {
+   "code": "ve",
+   "name": "Venezuela",
+   "file": "flags/ve.svg",
+   "width": 180.0,
+   "height": 120.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    15
+   ],
+   "palette": {
+    "red": 0.325,
+    "yellow": 0.338,
+    "blue": 0.31
+   },
+   "twins": [
+    "am",
+    "co",
+    "ec"
+   ],
+   "similar": [
+    "ad",
+    "lt",
+    "md",
+    "ru",
+    "mm",
+    "gm"
+   ],
+   "nearest": [
+    [
+     "am",
+     70
+    ],
+    [
+     "ad",
+     52
+    ],
+    [
+     "ec",
+     51
+    ],
+    [
+     "lt",
+     50
+    ],
+    [
+     "md",
+     50
+    ],
+    [
+     "td",
+     49
+    ],
+    [
+     "ro",
+     49
+    ],
+    [
+     "ru",
+     49
+    ]
+   ]
+  },
+  {
+   "code": "vn",
+   "name": "Vietnam",
+   "file": "flags/vn.svg",
+   "width": 30.0,
+   "height": 20.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "C",
+   "lookalike_sets": [
+    27
+   ],
+   "palette": {
+    "red": 0.926,
+    "yellow": 0.064
+   },
+   "twins": [
+    "al",
+    "cn",
+    "kg",
+    "ma",
+    "tn"
+   ],
+   "similar": [
+    "me",
+    "ch",
+    "tr",
+    "mk"
+   ],
+   "nearest": [
+    [
+     "kg",
+     88
+    ],
+    [
+     "al",
+     73
+    ],
+    [
+     "tn",
+     69
+    ],
+    [
+     "me",
+     63
+    ],
+    [
+     "ch",
+     61
+    ],
+    [
+     "ma",
+     59
+    ],
+    [
+     "tr",
+     58
+    ],
+    [
+     "cn",
+     54
+    ]
+   ]
+  },
+  {
+   "code": "ye",
+   "name": "Yemen",
+   "file": "flags/ye.svg",
+   "width": 900.0,
+   "height": 600.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "H",
+   "lookalike_sets": [
+    18
+   ],
+   "palette": {
+    "red": 0.338,
+    "white": 0.325,
+    "black": 0.338
+   },
+   "twins": [
+    "eg",
+    "iq",
+    "sy"
+   ],
+   "similar": [
+    "fr",
+    "hu",
+    "sd",
+    "nl",
+    "lu",
+    "at",
+    "be",
+    "it",
+    "py",
+    "pe",
+    "kw",
+    "ae",
+    "ir",
+    "mx",
+    "bg"
+   ],
+   "nearest": [
+    [
+     "eg",
+     88
+    ],
+    [
+     "iq",
+     85
+    ],
+    [
+     "fr",
+     70
+    ],
+    [
+     "hu",
+     67
+    ],
+    [
+     "sd",
+     67
+    ],
+    [
+     "nl",
+     65
+    ],
+    [
+     "lu",
+     62
+    ],
+    [
+     "at",
+     61
+    ]
+   ]
+  },
+  {
+   "code": "zm",
+   "name": "Zambia",
+   "file": "flags/zm.svg",
+   "width": 83328.0,
+   "height": 55552.0,
+   "aspect": 1.5,
+   "status": "UN member",
+   "family": "O",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.074,
+    "orange": 0.092,
+    "green": 0.745,
+    "black": 0.069
+   },
+   "twins": [],
+   "similar": [
+    "tm"
+   ],
+   "nearest": [
+    [
+     "tm",
+     57
+    ],
+    [
+     "bd",
+     37
+    ],
+    [
+     "dm",
+     37
+    ],
+    [
+     "gy",
+     37
+    ],
+    [
+     "st",
+     37
+    ],
+    [
+     "sa",
+     36
+    ],
+    [
+     "tg",
+     36
+    ],
+    [
+     "vu",
+     36
+    ]
+   ]
+  },
+  {
+   "code": "zw",
+   "name": "Zimbabwe",
+   "file": "flags/zw.svg",
+   "width": 25200.0,
+   "height": 12600.0,
+   "aspect": 2.0,
+   "status": "UN member",
+   "family": "T",
+   "lookalike_sets": [],
+   "palette": {
+    "red": 0.219,
+    "yellow": 0.266,
+    "green": 0.257,
+    "white": 0.134,
+    "black": 0.105
+   },
+   "twins": [],
+   "similar": [
+    "mz",
+    "km",
+    "vu",
+    "gy"
+   ],
+   "nearest": [
+    [
+     "mz",
+     50
+    ],
+    [
+     "tg",
+     48
+    ],
+    [
+     "km",
+     45
+    ],
+    [
+     "mm",
+     45
+    ],
+    [
+     "sr",
+     45
+    ],
+    [
+     "vu",
+     45
+    ],
+    [
+     "gy",
+     44
+    ],
+    [
+     "gd",
+     43
+    ]
+   ]
+  }
+ ]
+}

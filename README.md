@@ -9,8 +9,9 @@ Live at https://hamdaniozair-ctrl.github.io/rocket-projects/
 | [Cipher 26](cipher-26/) | 26 cards and a set of rules. Exactly one group of four cards fits every rule: type its letters in alphabetical order as fast as you can. |
 | [Loop 12](loop-12/) | Draw one closed fence loop along the grid lines so every number shows how many of its square's sides are fences. Easy 5×5, Medium 8×8, Hard 12×12. (It used to be called Loop 20; `loop-20/` forwards old links.) |
 | [Janggi 5](janggi-5/) | A 5×5 strategy game against the computer (Medium or Hard). Arrange five movement cards in a secret order, then capture the enemy King or reach its starting square. |
+| [Flags 15](flags-15/) | A flag memory game with 3 rounds. Each round, 10 flags flash by 3 times. Then you find 5 of them among 25 within 30 seconds, and each round's wrong answers look more alike. |
 
-In Cipher 26 and Loop 12 a wrong answer adds 10 seconds. In Janggi 5 only wins count, timed on the player's own turns. The fastest times go on a top 10 with three-letter initials.
+In Cipher 26 and Loop 12 a wrong answer adds 10 seconds. In Janggi 5 only wins count, timed on the player's own turns. The fastest times go on a top 10 with three-letter initials. Flags 15 ranks by flags found (out of 15), and ties go to the fastest total answer time.
 
 ## Files
 
@@ -26,6 +27,7 @@ In Cipher 26 and Loop 12 a wrong answer adds 10 seconds. In Janggi 5 only wins c
 | `*/supabase-setup.sql` | Creates each game's tables and their access rules |
 | `janggi-5/` | Janggi 5: `engine.js` rules, `ai.js` computer players (Medium, Hard), `ai-worker.js` runs them in the background, `opening-book.js` Hard's opening mix, `app.js` runs the page, `RULES.md` the rules, `tests/` the tests |
 | `janggi-5/solver/` | Offline tools: the C solver (`build.sh` compiles it and checks it against `engine.js`) and `make-opening-book.js` |
+| `flags-15/` | Flags 15: `app.js` runs the page, `generator.js` picks each round's flags and decoys, `flags/` holds the 197 flag images and `data/` their similarity data. `dev/` has the tools that rebuild that data and two test pages. See `flags-15/README.md` |
 | `janggi-5/dev/server.py` | Local test server: serves the site on port 8027 and saves test notes to `janggi-5/test-notes/` (git-ignored) |
 
 ## Tests
@@ -48,6 +50,12 @@ After changing `ai.js`'s position scoring, rebuild the opening mix (takes about 
 cd janggi-5 && /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc engine.js ai.js solver/make-opening-book.js -- 8 > opening-book.js
 ```
 
+Flags 15's round generator tests:
+
+```bash
+flags-15/tests/run.sh
+```
+
 ## Run it locally
 
 ```bash
@@ -65,6 +73,10 @@ With `config.js` empty, scores are kept in each player's own browser. To share t
 ## Updating Janggi 5
 
 Raise `APP_VERSION` in `janggi-5/app.js` whenever `ai.js` changes how the computer plays, so the saved queries can compare old and new versions. Also raise the `?v=` numbers in `janggi-5/index.html`, `app.js` and `ai-worker.js` for files you change.
+
+## Updating Flags 15
+
+Raise `APP_VERSION` in `flags-15/app.js` when the timings, rules or generator change, so the saved queries (18–20) can compare versions. Also raise the `?v=` numbers in `flags-15/index.html` for files you change.
 
 ## Updating Loop 12
 

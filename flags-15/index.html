@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flags 15</title>
+  <meta name="description" content="Watch 10 flags flash by, then find 5 of them among 25. Three rounds, lookalikes get sneakier. A flag memory game.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M7 4v25' stroke='%23e8eaf6' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M8 5h18l-4 6 4 6H8z' fill='%23ffd23f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+  <header class="topbar">
+    <a class="home-link" href="../">◀ All games</a>
+    <div class="logo">FLAGS<em>15</em></div>
+    <div class="hud">
+      <div class="hud-item">
+        <span class="hud-label">Round</span>
+        <span id="hud-round" class="hud-value small">–</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Score</span>
+        <span id="hud-score" class="hud-value small">0 / 15</span>
+      </div>
+      <div class="hud-item">
+        <span class="hud-label">Answer time</span>
+        <span id="hud-time" class="hud-value timer">00:00.0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel stage-panel">
+      <!-- One screen at a time; app.js shows the right one. -->
+
+      <div id="scr-start" class="screen start">
+        <div id="start-art" class="start-art" aria-hidden="true"></div>
+        <p class="start-line">Watch <b>10 flags</b> flash by. Find <b>5</b> of them among <b>25</b>.<br>Three rounds. The lookalikes get sneakier.</p>
+        <button type="button" id="start-btn" class="btn primary big">Press start</button>
+        <button type="button" class="link-btn" data-tutorial>How to play</button>
+      </div>
+
+      <div id="scr-intro" class="screen intro" hidden>
+        <p id="intro-round" class="intro-round"></p>
+        <p id="intro-level" class="intro-level"></p>
+        <p id="intro-text" class="intro-text"></p>
+        <ol class="intro-steps">
+          <li><span><b>10 flags</b>, under a second each</span></li>
+          <li><span>The same order plays <b>3 times</b></span></li>
+          <li><span>Then pick the <b>5</b> you saw, in <b>30s</b></span></li>
+        </ol>
+        <button type="button" id="ready-btn" class="btn primary">Ready</button>
+        <p id="loading" class="hint" role="status"></p>
+      </div>
+
+      <div id="scr-watch" class="screen watch" hidden>
+        <div class="watch-top">
+          <span id="watch-pass" class="watch-pass"></span>
+          <span id="watch-dots" class="watch-dots" aria-hidden="true"></span>
+        </div>
+        <div id="stage" class="stage" aria-live="off"></div>
+      </div>
+
+      <div id="scr-pick" class="screen pick" hidden>
+        <div class="pick-top">
+          <span id="pick-msg" class="pick-msg">Pick the 5 flags you saw</span>
+          <span id="pick-count" class="pick-count">0 / 5</span>
+        </div>
+        <div class="timebar" aria-hidden="true"><div id="timebar-fill"></div></div>
+        <div id="grid" class="grid" role="group" aria-label="25 flags: pick 5"></div>
+        <div class="pick-actions">
+          <button type="button" id="submit-btn" class="btn primary" disabled>Submit</button>
+          <p id="round-result" class="round-result" role="status"></p>
+          <button type="button" id="next-btn" class="btn primary" hidden>Next round</button>
+        </div>
+        <div id="sequence-recap" class="recap" hidden></div>
+      </div>
+
+      <div id="scr-end" class="screen end" hidden>
+        <p class="end-label">Final score</p>
+        <p id="end-score" class="end-score"></p>
+        <div id="end-rounds" class="end-rounds"></div>
+        <p id="end-detail" class="end-detail"></p>
+        <div id="initials-wrap" class="initials-wrap" hidden>
+          <p class="field-label">You made the top 10! Enter your initials</p>
+          <div class="initials">
+            <input class="initial" aria-label="Initial 1" autocapitalize="characters" spellcheck="false">
+            <input class="initial" aria-label="Initial 2" autocapitalize="characters" spellcheck="false">
+            <input class="initial" aria-label="Initial 3" autocapitalize="characters" spellcheck="false">
+          </div>
+          <button type="button" id="save-score" class="btn primary" disabled>Save score</button>
+          <p id="save-msg" class="msg bad" role="status"></p>
+        </div>
+        <button type="button" id="again-btn" class="btn primary">Play again</button>
+      </div>
+    </section>
+
+    <aside class="side">
+      <section class="panel">
+        <h2>How to play <button type="button" class="link-btn small" data-tutorial>walkthrough</button></h2>
+        <ol class="rules">
+          <li><span><b>10 flags</b> flash up one at a time. The same order plays <b>3 times</b>.</span></li>
+          <li><span>Then <b>25 flags</b> appear. Pick the <b>5</b> that were in the sequence within <b>30 seconds</b>.</span></li>
+          <li><span><b>1 point</b> per flag found. 3 rounds, so <b>15</b> is perfect.</span></li>
+          <li><span>Each round the wrong flags look <b>more like</b> the right ones. Round 3 is full of near-twins.</span></li>
+        </ol>
+      </section>
+
+      <section class="panel">
+        <h2>Top 10</h2>
+        <ol id="leaderboard" class="leaderboard"></ol>
+        <p class="hint small">Most flags found. Ties go to the fastest total answer time.</p>
+      </section>
+    </aside>
+  </main>
+
+  <!-- First-visit walkthrough (filled in by app.js) -->
+  <dialog id="tutorial" class="tutorial" aria-labelledby="tut-title">
+    <button type="button" id="tut-skip" class="tut-skip">Skip</button>
+    <div id="tut-pic" class="tut-pic" aria-hidden="true"></div>
+    <p id="tut-step" class="tut-step"></p>
+    <h2 id="tut-title" class="tut-title"></h2>
+    <p id="tut-text" class="tut-text"></p>
+    <div id="tut-dots" class="tut-dots" aria-hidden="true"></div>
+    <div class="tut-actions">
+      <button type="button" id="tut-back" class="btn ghost">Back</button>
+      <button type="button" id="tut-next" class="btn primary">Next</button>
+    </div>
+  </dialog>
+
+  <!-- Bump ?v= when these files change so browsers fetch the new copies. -->
+  <script src="../config.js"></script>
+  <script src="../site.js?v=1"></script>
+  <script src="data/flags-data.js?v=1"></script>
+  <script src="generator.js?v=1"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>

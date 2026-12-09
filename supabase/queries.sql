@@ -172,3 +172,55 @@ limit 100;
 
 -- 17. Delete a bad top-10 score.
 -- delete from public.janggi_scores where id = 0;
+
+
+-- ===================== Flags 15 =====================
+-- Needs flags-15/supabase-setup.sql to have been run.
+
+-- 18. Average score per round, by version and flash time. Round 1 should score
+--     highest and round 3 lowest. If everyone gets 5/5, the flash is too slow.
+select app_version, flash_ms, count(*) as games,
+       round(avg(score), 2) as avg_total,
+       round(avg((select count(*) from jsonb_array_elements_text(record->'rounds'->0->'picks') as p(code)
+                  where (record->'rounds'->0->'targets') ? p.code)), 2) as avg_round1,
+       round(avg((select count(*) from jsonb_array_elements_text(record->'rounds'->1->'picks') as p(code)
+                  where (record->'rounds'->1->'targets') ? p.code)), 2) as avg_round2,
+       round(avg((select count(*) from jsonb_array_elements_text(record->'rounds'->2->'picks') as p(code)
+                  where (record->'rounds'->2->'targets') ? p.code)), 2) as avg_round3,
+       round(avg(ms) / 1000.0, 1) as avg_answer_secs
+from public.flags_games
+group by app_version, flash_ms
+order by app_version, flash_ms;
+
+
+-- 19. Decoys that fool people most: wrong picks, and the round they were in.
+select r.ord as round, p.code as wrong_pick, count(*) as times_picked
+from public.flags_games g,
+     jsonb_array_elements(g.record->'rounds') with ordinality as r(round, ord),
+     jsonb_array_elements_text(r.round->'picks') as p(code)
+where not (r.round->'targets') ? p.code
+group by r.ord, p.code
+order by times_picked desc
+limit 30;
+
+
+-- 20. Target flags people miss most (shown in the sequence, in the grid, not picked).
+select t.code as missed_flag, count(*) as times_missed
+from public.flags_games g,
+     jsonb_array_elements(g.record->'rounds') as r(round),
+     jsonb_array_elements_text(r.round->'targets') as t(code)
+where not (r.round->'picks') ? t.code
+group by t.code
+order by times_missed desc
+limit 30;
+
+
+-- 21. Flags 15 top 10, as shown on the page.
+select name, score, round(ms / 1000.0, 1) as answer_secs, created_at at time zone 'UTC' as played, id
+from public.flags_scores
+order by score desc, ms, created_at
+limit 10;
+
+
+-- 22. Delete a bad Flags 15 top-10 score (id from query 21).
+-- delete from public.flags_scores where id = 0;

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flags catalogue preview (dev)</title>
+<style>
+  :root { --bg:#f6f5f1; --ink:#1d1d1b; --muted:#6b6a65; --line:#dcdad3; --card:#fff; --accent:#c2410c; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:20px 28px 0; }
+  h1 { margin:0 0 4px; font-size:22px; }
+  .sub { color:var(--muted); margin:0 0 14px; }
+  nav { display:flex; gap:4px; border-bottom:1px solid var(--line); padding:0 28px; position:sticky; top:0; background:var(--bg); z-index:2; }
+  nav button { border:0; background:none; padding:10px 14px; font:inherit; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; }
+  nav button.on { color:var(--ink); border-bottom-color:var(--accent); font-weight:600; }
+  main { padding:20px 28px 60px; }
+  .row { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin-bottom:12px; }
+  .row h3 { margin:0 0 10px; font-size:14px; font-weight:600; }
+  .row h3 small { color:var(--muted); font-weight:400; margin-left:6px; }
+  .flags { display:flex; flex-wrap:wrap; gap:14px 16px; align-items:flex-end; }
+  figure { margin:0; cursor:pointer; text-align:center; }
+  figure img { display:block; height:var(--h,56px); width:auto; box-shadow:0 0 0 1px rgba(0,0,0,.14); }
+  figure figcaption { font-size:11.5px; color:var(--muted); margin-top:4px; max-width:120px; }
+  figure .score { color:var(--accent); font-weight:600; }
+  figure:hover img { box-shadow:0 0 0 2px var(--accent); }
+  .controls { display:flex; gap:16px; align-items:center; margin-bottom:16px; color:var(--muted); font-size:13px; flex-wrap:wrap; }
+  .hero { display:flex; gap:20px; align-items:center; margin-bottom:16px; }
+  .hero img { height:120px; box-shadow:0 0 0 1px rgba(0,0,0,.14); }
+  .chip { display:inline-block; padding:1px 8px; border-radius:10px; background:#eee; margin-right:4px; font-size:12px; }
+  .pal span { display:inline-block; width:14px; height:14px; vertical-align:-2px; border:1px solid #0002; margin-right:2px; }
+  input[type=search] { font:inherit; padding:6px 10px; border:1px solid var(--line); border-radius:6px; width:220px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Flags 15 · catalogue preview</h1>
+  <p class="sub" id="summary"></p>
+</header>
+<nav id="tabs">
+  <button data-tab="look" class="on">Lookalike sets (hard)</button>
+  <button data-tab="fam">Design families (medium)</button>
+  <button data-tab="explore">Explore one flag</button>
+  <button data-tab="all">All flags</button>
+</nav>
+<main id="main"></main>
+
+<script src="../data/flags-data.js"></script>
+<script>
+const D = window.FLAG_DATA;
+const byCode = Object.fromEntries(D.flags.map(f => [f.code, f]));
+const idx = Object.fromEntries(D.codes.map((c, i) => [c, i]));
+const score = (a, b) => D.score[idx[a]][idx[b]];
+const SWATCH = { red:"#ce1126", maroon:"#80142a", orange:"#ff8200", yellow:"#fcd116", green:"#008751",
+                 lightblue:"#64aae1", blue:"#0038a8", white:"#fff", black:"#000" };
+const main = document.getElementById('main');
+let current = 'look', explored = 'ro';
+
+document.getElementById('summary').textContent =
+  `${D.count} flags (193 UN members + Vatican City, Palestine, Kosovo, Taiwan) · original SVGs at native proportions · ` +
+  `${D.lookalike_sets.length} lookalike sets · ${Object.keys(D.families).length} design families`;
+
+function fig(code, extra = '', h) {
+  const f = byCode[code];
+  return `<figure data-code="${code}" title="${f.name} · ${f.width}×${f.height} (${f.aspect}:1)" ${h ? `style="--h:${h}px"` : ''}>
+    <img src="../${f.file}" alt="${f.name}" loading="lazy"><figcaption>${f.name}${extra}</figcaption></figure>`;
+}
+
+function renderLook() {
+  main.innerHTML = `<div class="controls">Near-twins used for Round 3 decoys. Click any flag to explore its neighbours.</div>` +
+    D.lookalike_sets.map(s => `<div class="row"><h3>${s.label}<small>${s.codes.length} flags</small></h3>
+      <div class="flags">${s.codes.map(c => fig(c)).join('')}</div></div>`).join('');
+}
+
+function renderFam() {
+  main.innerHTML = `<div class="controls">Each flag has one main design pattern. Within a family, flags are ordered by colour (palette) so similar colours sit together.</div>` +
+    Object.entries(D.families).map(([k, name]) => {
+      const members = D.flags.filter(f => f.family === k);
+      // greedy chain: start with first, always append the most similar remaining
+      const left = members.map(f => f.code), out = [left.shift()];
+      while (left.length) {
+        const last = out[out.length - 1];
+        left.sort((a, b) => score(last, b) - score(last, a));
+        out.push(left.shift());
+      }
+      return `<div class="row"><h3>${name}<small>${members.length} flags</small></h3>
+        <div class="flags">${out.map(c => fig(c, '', 44)).join('')}</div></div>`;
+    }).join('');
+}
+
+function renderExplore() {
+  const f = byCode[explored];
+  const sets = f.lookalike_sets.map(i => D.lookalike_sets[i].label);
+  const pal = Object.entries(f.palette).sort((a, b) => b[1] - a[1])
+    .map(([n, v]) => `<span style="background:${SWATCH[n]}"></span>${n} ${Math.round(v * 100)}%`).join(' &nbsp; ');
+  const opts = D.flags.slice().sort((a, b) => a.name.localeCompare(b.name))
+    .map(x => `<option value="${x.code}" ${x.code === explored ? 'selected' : ''}>${x.name}</option>`).join('');
+  main.innerHTML = `
+    <div class="controls"><label>Flag <select id="pick">${opts}</select></label></div>
+    <div class="hero"><img src="../${f.file}" alt="">
+      <div><h2 style="margin:0 0 6px">${f.name} <span class="chip">${f.code}</span></h2>
+        <div>Family: <b>${D.families[f.family]}</b></div>
+        <div>Lookalike sets: ${sets.length ? sets.map(s => `<span class="chip">${s}</span>`).join('') : '<i>none</i>'}</div>
+        <div>Size: ${f.width} × ${f.height} (aspect ${f.aspect}:1)</div>
+        <div class="pal">Colours: ${pal}</div></div></div>
+    <div class="row"><h3>Twins (Round 3 decoys)<small>score = computed similarity 0–100</small></h3>
+      <div class="flags">${f.twins.map(c => fig(c, ` <span class="score">${score(f.code, c)}</span>`)).join('') || '<i>none — this flag has no near-twin</i>'}</div></div>
+    <div class="row"><h3>Similar (Round 2 decoys)</h3>
+      <div class="flags">${f.similar.map(c => fig(c, ` <span class="score">${score(f.code, c)}</span>`)).join('') || '<i>none</i>'}</div></div>
+    <div class="row"><h3>Nearest 8 by computed score only</h3>
+      <div class="flags">${f.nearest.map(([c, s]) => fig(c, ` <span class="score">${s}</span>`)).join('')}</div></div>`;
+  document.getElementById('pick').onchange = e => { explored = e.target.value; renderExplore(); };
+}
+
+function renderAll() {
+  main.innerHTML = `<div class="controls"><input type="search" id="q" placeholder="Filter by name…">
+    <span>All shown at the same height, so widths show each flag's true proportions.</span></div>
+    <div class="row"><div class="flags" id="grid"></div></div>`;
+  const grid = document.getElementById('grid');
+  const draw = q => grid.innerHTML = D.flags.slice().sort((a, b) => a.name.localeCompare(b.name))
+    .filter(f => f.name.toLowerCase().includes(q)).map(f => fig(f.code, '', 50)).join('');
+  draw('');
+  document.getElementById('q').oninput = e => draw(e.target.value.toLowerCase());
+}
+
+const R = { look: renderLook, fam: renderFam, explore: renderExplore, all: renderAll };
+function show(tab) {
+  current = tab;
+  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
+  R[tab](); window.scrollTo(0, 0);
+}
+document.getElementById('tabs').onclick = e => { if (e.target.dataset.tab) show(e.target.dataset.tab); };
+main.addEventListener('click', e => {
+  const f = e.target.closest('figure'); if (!f) return;
+  explored = f.dataset.code; show('explore');
+});
+show('look');
+</script>
+</body>
+</html>
