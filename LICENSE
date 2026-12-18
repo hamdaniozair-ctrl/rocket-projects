@@ -1,0 +1,24 @@
+Copyright (c) 2026 Ozair Hamdani. All rights reserved.
+
+This repository holds the games published at
+https://hamdaniozair-ctrl.github.io/rocket-projects/ (Rocket Projects):
+their code, puzzles, rules, rule catalogues, generators, solvers, artwork,
+text and data.
+
+You may play the games on that website. No other right is granted.
+Without written permission from the copyright holder you may not copy,
+modify, adapt, translate, republish, host, mirror, sell or otherwise
+distribute any part of this repository, or use it to make a similar game
+or product, in whole or in part.
+
+Third-party material keeps its own terms and is not covered by the
+reservation above:
+- flags-15/flags/: flag images from flagcdn.com (Wikimedia Commons
+  artwork; most flags are in the public domain).
+- Fonts (Inter, Press Start 2P) are loaded from Google Fonts under the
+  SIL Open Font License.
+- Real company names on the learning pages are named for reference only
+  and belong to their owners.
+
+To ask for permission, use the "Message the developer" button on the
+website.

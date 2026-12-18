@@ -1,0 +1,2 @@
+/*! Rocket Projects © 2026 Ozair Hamdani. All rights reserved. Playing is free; copying, modifying or republishing this code is not allowed. See LICENSE. */
+importScripts("engine.js?v=2","ai.js?v=1","opening-book.js?v=1"),self.onmessage=function(n){const{id:s,kind:r,view:o,level:t}=n.data;try{const e=self.Janggi5AI,i=r==="order"?e.chooseArrangement(o,t):e.chooseMove(o,t);self.postMessage({id:s,result:i})}catch(e){self.postMessage({id:s,error:String(e&&e.stack?e.stack:e)})}};
